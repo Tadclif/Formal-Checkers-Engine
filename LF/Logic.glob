@@ -1,0 +1,1704 @@
+DIGEST f23a75933d90dd04ea9b7f788bd29d59
+FLF.Logic
+R134:136 Coq.Init.Nat <> <> lib
+R162:168 LF.Tactics <> <> lib
+R1016:1018 Coq.Init.Datatypes <> nat ind
+binder 1010:1010 <> n:1
+binder 1012:1012 <> m:2
+R1026:1028 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1022:1024 LF.Basics <> ::nat_scope:x_'+'_x not
+R1021:1021 LF.Logic <> n:1 var
+R1025:1025 LF.Logic <> m:2 var
+R1030:1032 LF.Basics <> ::nat_scope:x_'+'_x not
+R1029:1029 LF.Logic <> m:2 var
+R1033:1033 LF.Logic <> n:1 var
+R1279:1281 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1300:1302 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1331:1333 Coq.Init.Datatypes <> nat ind
+binder 1327:1327 <> n:3
+R1337:1339 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1336:1336 LF.Logic <> n:3 var
+prf 1676:1688 <> plus_2_2_is_4
+R1699:1701 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1695:1697 LF.Basics <> ::nat_scope:x_'+'_x not
+def 1928:1937 <> plus_claim
+R1954:1956 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1950:1952 LF.Basics <> ::nat_scope:x_'+'_x not
+R1966:1975 LF.Logic <> plus_claim def
+prf 2139:2156 <> plus_claim_is_true
+R2162:2171 LF.Logic <> plus_claim def
+def 2496:2503 <> is_three
+R2510:2512 Coq.Init.Datatypes <> nat ind
+binder 2506:2506 <> n:4
+R2528:2530 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2527:2527 LF.Logic <> n:4 var
+R2554:2557 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2551:2553 Coq.Init.Datatypes <> nat ind
+R2540:2547 LF.Logic <> is_three def
+def 2795:2803 <> injective
+binder 2806:2806 <> A:5
+binder 2808:2808 <> B:6
+R2817:2820 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2816:2816 LF.Logic <> A:5 var
+R2821:2821 LF.Logic <> B:6 var
+binder 2812:2812 <> f:7
+R2849:2849 LF.Logic <> A:5 var
+binder 2843:2843 <> x:8
+binder 2845:2845 <> y:9
+R2861:2864 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2855:2857 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2852:2852 LF.Logic <> f:7 var
+R2854:2854 LF.Logic <> x:8 var
+R2858:2858 LF.Logic <> f:7 var
+R2860:2860 LF.Logic <> y:9 var
+R2866:2868 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2865:2865 LF.Logic <> x:8 var
+R2869:2869 LF.Logic <> y:9 var
+prf 2879:2886 <> succ_inj
+R2890:2898 LF.Logic <> injective def
+R2900:2900 Coq.Init.Datatypes <> S constr
+binder 3290:3290 <> A:10
+R3301:3304 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3300:3300 LF.Logic <> A:10 var
+R3306:3309 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3305:3305 LF.Logic <> A:10 var
+R3278:3279 Coq.Init.Logic <> eq ind
+def 3895:3905 <> and_example
+R3918:3921 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R3914:3916 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3910:3912 LF.Basics <> ::nat_scope:x_'+'_x not
+R3927:3929 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3923:3925 LF.Basics <> ::nat_scope:x_'*'_x not
+binder 4379:4379 <> A:11
+binder 4381:4381 <> B:12
+R4392:4395 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4391:4391 LF.Logic <> A:11 var
+R4397:4400 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4396:4396 LF.Logic <> B:12 var
+R4402:4405 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4401:4401 LF.Logic <> A:11 var
+R4406:4406 LF.Logic <> B:12 var
+R4365:4368 Coq.Init.Logic <> conj constr
+def 4635:4646 <> and_example'
+R4659:4662 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4655:4657 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4651:4653 LF.Basics <> ::nat_scope:x_'+'_x not
+R4668:4670 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4664:4666 LF.Basics <> ::nat_scope:x_'*'_x not
+R4689:4692 Coq.Init.Logic <> conj constr
+R4689:4692 Coq.Init.Logic <> conj constr
+def 4828:4836 <> plus_is_O
+R4855:4857 Coq.Init.Datatypes <> nat ind
+binder 4849:4849 <> n:13
+binder 4851:4851 <> m:14
+R4869:4872 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4865:4867 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4861:4863 LF.Basics <> ::nat_scope:x_'+'_x not
+R4860:4860 LF.Logic <> n:13 var
+R4864:4864 LF.Logic <> m:14 var
+R4878:4881 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4874:4876 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4873:4873 LF.Logic <> n:13 var
+R4883:4885 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4882:4882 LF.Logic <> m:14 var
+prf 5494:5505 <> and_example2
+R5524:5526 Coq.Init.Datatypes <> nat ind
+binder 5518:5518 <> n:15
+binder 5520:5520 <> m:16
+R5543:5546 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5534:5537 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5530:5532 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5529:5529 LF.Logic <> n:15 var
+R5539:5541 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5538:5538 LF.Logic <> m:16 var
+R5552:5554 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5548:5550 LF.Basics <> ::nat_scope:x_'+'_x not
+R5547:5547 LF.Logic <> n:15 var
+R5551:5551 LF.Logic <> m:16 var
+prf 5806:5818 <> and_example2'
+R5837:5839 Coq.Init.Datatypes <> nat ind
+binder 5831:5831 <> n:17
+binder 5833:5833 <> m:18
+R5856:5859 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5847:5850 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5843:5845 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5842:5842 LF.Logic <> n:17 var
+R5852:5854 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5851:5851 LF.Logic <> m:18 var
+R5865:5867 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5861:5863 LF.Basics <> ::nat_scope:x_'+'_x not
+R5860:5860 LF.Logic <> n:17 var
+R5864:5864 LF.Logic <> m:18 var
+prf 6146:6159 <> and_example2''
+R6178:6180 Coq.Init.Datatypes <> nat ind
+binder 6172:6172 <> n:19
+binder 6174:6174 <> m:20
+R6188:6191 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6184:6186 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6183:6183 LF.Logic <> n:19 var
+R6197:6200 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6193:6195 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6192:6192 LF.Logic <> m:20 var
+R6206:6208 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6202:6204 LF.Basics <> ::nat_scope:x_'+'_x not
+R6201:6201 LF.Logic <> n:19 var
+R6205:6205 LF.Logic <> m:20 var
+prf 6574:6585 <> and_example3
+R6604:6606 Coq.Init.Datatypes <> nat ind
+binder 6598:6598 <> n:21
+binder 6600:6600 <> m:22
+R6618:6621 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6614:6616 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6610:6612 LF.Basics <> ::nat_scope:x_'+'_x not
+R6609:6609 LF.Logic <> n:21 var
+R6613:6613 LF.Logic <> m:22 var
+R6627:6629 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6623:6625 LF.Basics <> ::nat_scope:x_'*'_x not
+R6622:6622 LF.Logic <> n:21 var
+R6626:6626 LF.Logic <> m:22 var
+R6688:6696 LF.Logic <> plus_is_O ex
+R6688:6696 LF.Logic <> plus_is_O ex
+prf 7065:7069 <> proj1
+binder 7080:7080 <> P:23
+binder 7082:7082 <> Q:24
+R7100:7103 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7095:7098 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7094:7094 LF.Logic <> P:23 var
+R7099:7099 LF.Logic <> Q:24 var
+R7104:7104 LF.Logic <> P:23 var
+prf 7240:7244 <> proj2
+binder 7255:7255 <> P:25
+binder 7257:7257 <> Q:26
+R7275:7278 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7270:7273 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7269:7269 LF.Logic <> P:25 var
+R7274:7274 LF.Logic <> Q:26 var
+R7279:7279 LF.Logic <> Q:26 var
+prf 7592:7601 <> and_commut
+binder 7612:7612 <> P:27
+binder 7614:7614 <> Q:28
+R7632:7635 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7627:7630 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7626:7626 LF.Logic <> P:27 var
+R7631:7631 LF.Logic <> Q:28 var
+R7637:7640 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7636:7636 LF.Logic <> Q:28 var
+R7641:7641 LF.Logic <> P:27 var
+prf 8006:8014 <> and_assoc
+binder 8025:8025 <> P:29
+binder 8027:8027 <> Q:30
+binder 8029:8029 <> R:31
+R8054:8057 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8042:8046 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8053:8053 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8041:8041 LF.Logic <> P:29 var
+R8048:8051 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8047:8047 LF.Logic <> Q:30 var
+R8052:8052 LF.Logic <> R:31 var
+R8058:8058 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8065:8069 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8060:8063 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8059:8059 LF.Logic <> P:29 var
+R8064:8064 LF.Logic <> Q:30 var
+R8070:8070 LF.Logic <> R:31 var
+R8404:8407 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8412:8415 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8394:8396 Coq.Init.Logic <> and ind
+prf 8973:8983 <> factor_is_O
+R9001:9003 Coq.Init.Datatypes <> nat ind
+binder 8995:8995 <> n:32
+binder 8997:8997 <> m:33
+R9020:9023 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9011:9014 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R9007:9009 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9006:9006 LF.Logic <> n:32 var
+R9016:9018 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9015:9015 LF.Logic <> m:33 var
+R9029:9031 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9025:9027 LF.Basics <> ::nat_scope:x_'*'_x not
+R9024:9024 LF.Logic <> n:32 var
+R9028:9028 LF.Logic <> m:33 var
+R9246:9253 Coq.Init.Peano <> mult_n_O thm
+R9246:9253 Coq.Init.Peano <> mult_n_O thm
+R9246:9253 Coq.Init.Peano <> mult_n_O thm
+prf 10019:10028 <> or_intro_l
+binder 10039:10039 <> A:34
+binder 10041:10041 <> B:35
+R10052:10055 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10051:10051 LF.Logic <> A:34 var
+R10057:10060 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R10056:10056 LF.Logic <> A:34 var
+R10061:10061 LF.Logic <> B:35 var
+prf 10219:10230 <> zero_or_succ
+R10247:10249 Coq.Init.Datatypes <> nat ind
+binder 10243:10243 <> n:36
+R10257:10260 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R10253:10255 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10252:10252 LF.Logic <> n:36 var
+R10262:10264 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10261:10261 LF.Logic <> n:36 var
+R10265:10265 Coq.Init.Datatypes <> S constr
+R10268:10271 Coq.Init.Peano <> pred abbrev
+R10273:10273 LF.Logic <> n:36 var
+prf 10435:10443 <> mult_is_O
+binder 10456:10456 <> n:37
+binder 10458:10458 <> m:38
+R10470:10473 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10466:10468 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10462:10464 LF.Basics <> ::nat_scope:x_'*'_x not
+R10461:10461 LF.Logic <> n:37 var
+R10465:10465 LF.Logic <> m:38 var
+R10479:10482 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R10475:10477 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10474:10474 LF.Logic <> n:37 var
+R10484:10486 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10483:10483 LF.Logic <> m:38 var
+prf 10723:10731 <> or_commut
+binder 10742:10742 <> P:39
+binder 10744:10744 <> Q:40
+R10762:10766 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10757:10760 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R10756:10756 LF.Logic <> P:39 var
+R10761:10761 LF.Logic <> Q:40 var
+R10768:10771 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R10767:10767 LF.Logic <> Q:40 var
+R10772:10772 LF.Logic <> P:39 var
+mod 11847:11859 <> NotPlayground
+def 11874:11876 NotPlayground not
+binder 11879:11879 <> P:41
+R11891:11894 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11890:11890 LF.Logic <> P:41 var
+R11895:11899 Coq.Init.Logic <> False ind
+R11919:11922 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11909:11911 LF.Logic NotPlayground not def
+R11949:11951 LF.Logic NotPlayground not def
+not 11939:11939 NotPlayground ::type_scope:'~'_x
+R11975:11987 LF.Logic NotPlayground <> mod
+prf 12198:12215 <> ex_falso_quodlibet
+binder 12227:12227 <> P:42
+R12243:12246 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12238:12242 Coq.Init.Logic <> False ind
+R12247:12247 LF.Logic <> P:42 var
+prf 12809:12827 <> not_implies_our_not
+binder 12839:12839 <> P:43
+R12853:12857 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12881:12881 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12850:12851 Coq.Init.Logic <> ::type_scope:'~'_x not
+R12852:12852 LF.Logic <> P:43 var
+binder 12866:12866 <> Q:44
+R12876:12879 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12875:12875 LF.Logic <> P:43 var
+R12880:12880 LF.Logic <> Q:44 var
+R12919:12921 Coq.Init.Logic <> not def
+R13106:13107 Coq.Init.Logic <> ::type_scope:'~'_x not
+R13113:13113 Coq.Init.Logic <> ::type_scope:'~'_x not
+R13109:13111 Coq.Init.Logic <> ::type_scope:x_'='_x not
+not 13093:13093 <> ::type_scope:x_'<>'_x
+prf 13160:13171 <> zero_not_one
+R13176:13179 LF.Logic <> ::type_scope:x_'<>'_x not
+R13449:13451 Coq.Init.Logic <> not def
+prf 14098:14106 <> not_False
+R14112:14113 Coq.Init.Logic <> ::type_scope:'~'_x not
+R14114:14118 Coq.Init.Logic <> False ind
+R14137:14139 Coq.Init.Logic <> not def
+prf 14178:14207 <> contradiction_implies_anything
+binder 14218:14218 <> P:45
+binder 14220:14220 <> Q:46
+R14232:14232 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14240:14244 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14234:14237 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14233:14233 LF.Logic <> P:45 var
+R14238:14238 Coq.Init.Logic <> ::type_scope:'~'_x not
+R14239:14239 LF.Logic <> P:45 var
+R14245:14245 LF.Logic <> Q:46 var
+R14309:14311 Coq.Init.Logic <> not def
+prf 14368:14377 <> double_neg
+binder 14388:14388 <> P:47
+R14401:14404 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14400:14400 LF.Logic <> P:47 var
+R14405:14405 Coq.Init.Logic <> ::type_scope:'~'_x not
+R14406:14406 Coq.Init.Logic <> ::type_scope:'~'_x not
+R14407:14407 LF.Logic <> P:47 var
+R14462:14464 Coq.Init.Logic <> not def
+def 14882:14917 <> manual_grade_for_double_neg_informal
+R14921:14926 Coq.Init.Datatypes <> option ind
+R14932:14932 LF.Poly <> ::type_scope:x_'*'_x not
+R14929:14931 Coq.Init.Datatypes <> nat ind
+R14933:14938 Coq.Strings.String <> string ind
+R14944:14947 Coq.Init.Datatypes <> None constr
+prf 15044:15057 <> contrapositive
+binder 15069:15069 <> P:48
+binder 15071:15071 <> Q:49
+R15084:15084 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15091:15096 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15105:15105 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15086:15089 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15085:15085 LF.Logic <> P:48 var
+R15090:15090 LF.Logic <> Q:49 var
+R15099:15102 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15097:15097 Coq.Init.Logic <> ::type_scope:'~'_x not
+R15098:15098 LF.Logic <> Q:49 var
+R15103:15103 Coq.Init.Logic <> ::type_scope:'~'_x not
+R15104:15104 LF.Logic <> P:48 var
+prf 15263:15285 <> not_both_true_and_false
+binder 15296:15296 <> P:50
+R15308:15310 Coq.Init.Logic <> ::type_scope:'~'_x not
+R15318:15318 Coq.Init.Logic <> ::type_scope:'~'_x not
+R15312:15315 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R15311:15311 LF.Logic <> P:50 var
+R15316:15316 Coq.Init.Logic <> ::type_scope:'~'_x not
+R15317:15317 LF.Logic <> P:50 var
+def 15834:15866 <> manual_grade_for_not_PNP_informal
+R15870:15875 Coq.Init.Datatypes <> option ind
+R15881:15881 LF.Poly <> ::type_scope:x_'*'_x not
+R15878:15880 Coq.Init.Datatypes <> nat ind
+R15882:15887 Coq.Strings.String <> string ind
+R15893:15896 Coq.Init.Datatypes <> None constr
+prf 16312:16327 <> de_morgan_not_or
+binder 16339:16339 <> P:51
+binder 16341:16341 <> Q:52
+R16366:16369 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16356:16358 Coq.Init.Logic <> ::type_scope:'~'_x not
+R16365:16365 Coq.Init.Logic <> ::type_scope:'~'_x not
+R16360:16363 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R16359:16359 LF.Logic <> P:51 var
+R16364:16364 LF.Logic <> Q:52 var
+R16372:16375 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16370:16370 Coq.Init.Logic <> ::type_scope:'~'_x not
+R16371:16371 LF.Logic <> P:51 var
+R16376:16376 Coq.Init.Logic <> ::type_scope:'~'_x not
+R16377:16377 LF.Logic <> Q:52 var
+prf 16701:16712 <> not_S_pred_n
+R16716:16717 Coq.Init.Logic <> ::type_scope:'~'_x not
+R16748:16748 Coq.Init.Logic <> ::type_scope:'~'_x not
+R16729:16731 Coq.Init.Datatypes <> nat ind
+binder 16725:16725 <> n:53
+R16744:16746 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16734:16734 Coq.Init.Datatypes <> S constr
+R16737:16740 Coq.Init.Peano <> pred abbrev
+R16742:16742 LF.Logic <> n:53 var
+R16747:16747 LF.Logic <> n:53 var
+prf 17323:17339 <> not_true_is_false
+R17354:17357 LF.Basics <> bool ind
+binder 17350:17350 <> b:54
+R17371:17374 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17363:17366 LF.Logic <> ::type_scope:x_'<>'_x not
+R17362:17362 LF.Logic <> b:54 var
+R17367:17370 LF.Basics <> true constr
+R17376:17378 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17375:17375 LF.Logic <> b:54 var
+R17379:17383 LF.Basics <> false constr
+R17456:17458 Coq.Init.Logic <> not def
+R17476:17493 LF.Logic <> ex_falso_quodlibet thm
+R17476:17493 LF.Logic <> ex_falso_quodlibet thm
+prf 17704:17721 <> not_true_is_false'
+R17736:17739 LF.Basics <> bool ind
+binder 17732:17732 <> b:55
+R17753:17756 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17745:17748 LF.Logic <> ::type_scope:x_'<>'_x not
+R17744:17744 LF.Logic <> b:55 var
+R17749:17752 LF.Basics <> true constr
+R17758:17760 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17757:17757 LF.Logic <> b:55 var
+R17761:17765 LF.Basics <> false constr
+R17867:17869 Coq.Init.Logic <> not def
+prf 18287:18298 <> True_is_true
+R18302:18305 Coq.Init.Logic <> True ind
+R18321:18321 Coq.Init.Logic <> I constr
+R18321:18321 Coq.Init.Logic <> I constr
+def 19241:19247 <> disc_fn
+R19253:19255 Coq.Init.Datatypes <> nat ind
+binder 19250:19250 <> n:56
+R19276:19276 LF.Logic <> n:56 var
+R19287:19287 Coq.Init.Datatypes <> O constr
+R19292:19295 Coq.Init.Logic <> True ind
+R19301:19301 Coq.Init.Datatypes <> S constr
+R19308:19312 Coq.Init.Logic <> False ind
+prf 19330:19341 <> disc_example
+binder 19352:19352 <> n:58
+R19355:19357 Coq.Init.Logic <> ::type_scope:'~'_x not
+R19365:19365 Coq.Init.Logic <> ::type_scope:'~'_x not
+R19359:19361 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19358:19358 Coq.Init.Datatypes <> O constr
+R19362:19362 Coq.Init.Datatypes <> S constr
+R19364:19364 LF.Logic <> n:58 var
+R19408:19414 LF.Logic <> disc_fn def
+R19416:19416 Coq.Init.Datatypes <> O constr
+R19408:19414 LF.Logic <> disc_fn def
+R19416:19416 Coq.Init.Datatypes <> O constr
+R19435:19435 Coq.Init.Logic <> I constr
+R19435:19435 Coq.Init.Logic <> I constr
+prf 19962:19976 <> nil_is_not_cons
+binder 19987:19987 <> X:59
+R19994:19994 LF.Logic <> X:59 var
+binder 19990:19990 <> x:60
+R20003:20006 LF.Poly <> list ind
+R20008:20008 LF.Logic <> X:59 var
+binder 19998:19999 <> xs:61
+R20012:20014 Coq.Init.Logic <> ::type_scope:'~'_x not
+R20028:20028 Coq.Init.Logic <> ::type_scope:'~'_x not
+R20018:20020 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20015:20017 LF.Poly <> nil constr
+R20022:20025 LF.Poly <> :::x_'::'_x not
+R20021:20021 LF.Logic <> x:60 var
+R20026:20027 LF.Logic <> xs:61 var
+mod 20366:20378 <> IffPlayground
+def 20393:20395 IffPlayground iff
+binder 20398:20398 <> P:62
+binder 20400:20400 <> Q:63
+R20413:20413 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20420:20425 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20432:20432 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20415:20418 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20414:20414 LF.Logic <> P:62 var
+R20419:20419 LF.Logic <> Q:63 var
+R20427:20430 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20426:20426 LF.Logic <> Q:63 var
+R20431:20431 LF.Logic <> P:62 var
+R20459:20461 LF.Logic IffPlayground iff def
+not 20445:20445 IffPlayground ::type_scope:x_'<->'_x
+R20563:20575 LF.Logic IffPlayground <> mod
+prf 20587:20593 <> iff_sym
+binder 20604:20604 <> P:64
+binder 20606:20606 <> Q:65
+R20618:20618 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20626:20631 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20639:20639 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20620:20624 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R20619:20619 LF.Logic <> P:64 var
+R20625:20625 LF.Logic <> Q:65 var
+R20633:20637 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R20632:20632 LF.Logic <> Q:65 var
+R20638:20638 LF.Logic <> P:64 var
+prf 20767:20784 <> not_true_iff_false
+binder 20795:20795 <> b:66
+R20809:20813 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R20801:20804 LF.Logic <> ::type_scope:x_'<>'_x not
+R20800:20800 LF.Logic <> b:66 var
+R20805:20808 LF.Basics <> true constr
+R20815:20817 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20814:20814 LF.Logic <> b:66 var
+R20818:20822 LF.Basics <> false constr
+R20894:20910 LF.Logic <> not_true_is_false thm
+R20894:20910 LF.Logic <> not_true_is_false thm
+prf 21148:21165 <> apply_iff_example1
+binder 21177:21177 <> P:67
+binder 21179:21179 <> Q:68
+binder 21181:21181 <> R:69
+R21191:21191 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21199:21203 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21193:21197 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R21192:21192 LF.Logic <> P:67 var
+R21198:21198 LF.Logic <> Q:68 var
+R21204:21204 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21211:21216 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21223:21223 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21206:21209 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21205:21205 LF.Logic <> Q:68 var
+R21210:21210 LF.Logic <> R:69 var
+R21218:21221 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21217:21217 LF.Logic <> P:67 var
+R21222:21222 LF.Logic <> R:69 var
+prf 21302:21319 <> apply_iff_example2
+binder 21331:21331 <> P:70
+binder 21333:21333 <> Q:71
+binder 21335:21335 <> R:72
+R21345:21345 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21353:21357 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21347:21351 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R21346:21346 LF.Logic <> P:70 var
+R21352:21352 LF.Logic <> Q:71 var
+R21358:21358 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21365:21370 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21377:21377 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21360:21363 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21359:21359 LF.Logic <> P:70 var
+R21364:21364 LF.Logic <> R:72 var
+R21372:21375 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21371:21371 LF.Logic <> Q:71 var
+R21376:21376 LF.Logic <> R:72 var
+prf 21652:21659 <> iff_refl
+binder 21670:21670 <> P:73
+R21683:21687 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R21682:21682 LF.Logic <> P:73 var
+R21688:21688 LF.Logic <> P:73 var
+prf 21752:21760 <> iff_trans
+binder 21771:21771 <> P:74
+binder 21773:21773 <> Q:75
+binder 21775:21775 <> R:76
+R21787:21787 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21795:21799 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21789:21793 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R21788:21788 LF.Logic <> P:74 var
+R21794:21794 LF.Logic <> Q:75 var
+R21800:21800 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21808:21813 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21821:21821 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21802:21806 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R21801:21801 LF.Logic <> Q:75 var
+R21807:21807 LF.Logic <> R:76 var
+R21815:21819 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R21814:21814 LF.Logic <> P:74 var
+R21820:21820 LF.Logic <> R:76 var
+prf 22042:22064 <> or_distributes_over_and
+binder 22075:22075 <> P:77
+binder 22077:22077 <> Q:78
+binder 22079:22079 <> R:79
+R22104:22108 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R22092:22096 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R22103:22103 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R22091:22091 LF.Logic <> P:77 var
+R22098:22101 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22097:22097 LF.Logic <> Q:78 var
+R22102:22102 LF.Logic <> R:79 var
+R22109:22109 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22116:22121 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22128:22128 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22111:22114 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R22110:22110 LF.Logic <> P:77 var
+R22115:22115 LF.Logic <> Q:78 var
+R22123:22126 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R22122:22122 LF.Logic <> P:77 var
+R22127:22127 LF.Logic <> R:79 var
+R22983:22996 Coq.Setoids.Setoid <> <> lib
+prf 23822:23829 <> mul_eq_0
+binder 23840:23840 <> n:80
+binder 23842:23842 <> m:81
+R23854:23858 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R23850:23852 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23846:23848 LF.Basics <> ::nat_scope:x_'*'_x not
+R23845:23845 LF.Logic <> n:80 var
+R23849:23849 LF.Logic <> m:81 var
+R23864:23867 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R23860:23862 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23859:23859 LF.Logic <> n:80 var
+R23869:23871 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23868:23868 LF.Logic <> m:81 var
+R23901:23909 LF.Logic <> mult_is_O thm
+R23901:23909 LF.Logic <> mult_is_O thm
+R23922:23932 LF.Logic <> factor_is_O thm
+R23922:23932 LF.Logic <> factor_is_O thm
+prf 23949:23956 <> or_assoc
+binder 23969:23969 <> P:82
+binder 23971:23971 <> Q:83
+binder 23973:23973 <> R:84
+R23996:24000 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R23984:23988 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R23995:23995 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R23983:23983 LF.Logic <> P:82 var
+R23990:23993 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R23989:23989 LF.Logic <> Q:83 var
+R23994:23994 LF.Logic <> R:84 var
+R24001:24001 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24008:24012 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24003:24006 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24002:24002 LF.Logic <> P:82 var
+R24007:24007 LF.Logic <> Q:83 var
+R24013:24013 LF.Logic <> R:84 var
+prf 24395:24410 <> mul_eq_0_ternary
+binder 24423:24423 <> n:85
+binder 24425:24425 <> m:86
+binder 24427:24427 <> p:87
+R24443:24447 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R24439:24441 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24435:24437 LF.Basics <> ::nat_scope:x_'*'_x not
+R24431:24433 LF.Basics <> ::nat_scope:x_'*'_x not
+R24430:24430 LF.Logic <> n:85 var
+R24434:24434 LF.Logic <> m:86 var
+R24438:24438 LF.Logic <> p:87 var
+R24453:24456 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24449:24451 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24448:24448 LF.Logic <> n:85 var
+R24462:24465 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24458:24460 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24457:24457 LF.Logic <> m:86 var
+R24467:24469 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24466:24466 LF.Logic <> p:87 var
+R24506:24513 LF.Logic <> mul_eq_0 thm
+R24506:24513 LF.Logic <> mul_eq_0 thm
+R24506:24513 LF.Logic <> mul_eq_0 thm
+R24524:24531 LF.Logic <> mul_eq_0 thm
+R24524:24531 LF.Logic <> mul_eq_0 thm
+R24524:24531 LF.Logic <> mul_eq_0 thm
+R24542:24549 LF.Logic <> or_assoc thm
+R24542:24549 LF.Logic <> or_assoc thm
+R24542:24549 LF.Logic <> or_assoc thm
+def 25415:25418 <> Even
+binder 25420:25420 <> x:88
+R25425:25431 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25439:25440 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25436:25438 Coq.Init.Datatypes <> nat ind
+binder 25432:25432 <> n:89
+R25442:25444 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25441:25441 LF.Logic <> x:88 var
+R25445:25450 LF.Induction <> double def
+R25452:25452 LF.Logic <> n:89 var
+R25471:25474 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25468:25470 Coq.Init.Datatypes <> nat ind
+R25461:25464 LF.Logic <> Even def
+prf 25488:25499 <> four_is_Even
+R25503:25506 LF.Logic <> Even def
+R25527:25530 LF.Logic <> Even def
+prf 25756:25771 <> exists_example_2
+binder 25782:25782 <> n:90
+R25787:25787 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25807:25814 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25834:25834 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25788:25794 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25796:25797 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25795:25795 <> m:91
+R25799:25801 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25798:25798 LF.Logic <> n:90 var
+R25803:25805 LF.Basics <> ::nat_scope:x_'+'_x not
+R25806:25806 LF.Logic <> m:91 var
+R25815:25821 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25823:25824 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25822:25822 <> o:92
+R25826:25828 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25825:25825 LF.Logic <> n:90 var
+R25830:25832 LF.Basics <> ::nat_scope:x_'+'_x not
+R25833:25833 LF.Logic <> o:92 var
+R25938:25940 LF.Basics <> ::nat_scope:x_'+'_x not
+R25938:25940 LF.Basics <> ::nat_scope:x_'+'_x not
+prf 26218:26232 <> dist_not_exists
+binder 26244:26244 <> X:93
+R26258:26261 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26257:26257 LF.Logic <> X:93 var
+binder 26253:26253 <> P:94
+R26271:26271 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26285:26289 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 26279:26279 <> x:95
+R26282:26282 LF.Logic <> P:94 var
+R26284:26284 LF.Logic <> x:95 var
+R26290:26292 Coq.Init.Logic <> ::type_scope:'~'_x not
+R26308:26308 Coq.Init.Logic <> ::type_scope:'~'_x not
+R26293:26299 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R26301:26302 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 26300:26300 <> x:96
+R26303:26304 Coq.Init.Logic <> ::type_scope:'~'_x not
+R26305:26305 LF.Logic <> P:94 var
+R26307:26307 LF.Logic <> x:96 var
+prf 26521:26534 <> dist_exists_or
+binder 26546:26546 <> X:97
+R26562:26565 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26561:26561 LF.Logic <> X:97 var
+binder 26555:26555 <> P:98
+binder 26557:26557 <> Q:99
+R26575:26575 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R26596:26601 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R26576:26582 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R26584:26585 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 26583:26583 <> x:100
+R26589:26592 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R26586:26586 LF.Logic <> P:98 var
+R26588:26588 LF.Logic <> x:100 var
+R26593:26593 LF.Logic <> Q:99 var
+R26595:26595 LF.Logic <> x:100 var
+R26602:26602 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R26616:26621 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R26635:26635 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R26603:26609 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R26611:26612 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 26610:26610 <> x:101
+R26613:26613 LF.Logic <> P:98 var
+R26615:26615 LF.Logic <> x:101 var
+R26622:26628 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R26630:26631 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 26629:26629 <> x:102
+R26632:26632 LF.Logic <> Q:99 var
+R26634:26634 LF.Logic <> x:102 var
+def 28019:28020 <> In
+binder 28023:28023 <> A:103
+R28038:28038 LF.Logic <> A:103 var
+binder 28034:28034 <> x:104
+R28046:28049 LF.Poly <> list ind
+R28051:28051 LF.Logic <> A:103 var
+binder 28042:28042 <> l:105
+R28072:28072 LF.Logic <> l:105 var
+R28083:28084 LF.Poly <> :::'['_']' not
+R28089:28093 Coq.Init.Logic <> False ind
+R28101:28104 LF.Poly <> :::x_'::'_x not
+R28117:28120 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R28113:28115 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28116:28116 LF.Logic <> x:104 var
+R28121:28122 LF.Logic <> In:106 def
+R28124:28124 LF.Logic <> x:104 var
+def 28258:28269 <> In_example_1
+R28273:28274 LF.Logic <> In def
+R28278:28278 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28280:28281 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28283:28284 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28286:28287 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28289:28290 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28292:28292 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 28389:28400 <> In_example_2
+binder 28413:28413 <> n:108
+R28427:28432 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R28416:28417 LF.Logic <> In def
+R28421:28421 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28423:28424 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28426:28426 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28419:28419 LF.Logic <> n:108 var
+R28433:28439 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R28442:28443 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 28440:28441 <> n':109
+R28445:28447 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28444:28444 LF.Logic <> n:108 var
+R28449:28451 LF.Basics <> ::nat_scope:x_'*'_x not
+R28452:28453 LF.Logic <> n':109 var
+prf 28782:28787 <> In_map
+binder 28801:28801 <> A:110
+binder 28803:28803 <> B:111
+R28819:28822 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R28818:28818 LF.Logic <> A:110 var
+R28823:28823 LF.Logic <> B:111 var
+binder 28814:28814 <> f:112
+R28831:28834 LF.Poly <> list ind
+R28836:28836 LF.Logic <> A:110 var
+binder 28827:28827 <> l:113
+R28844:28844 LF.Logic <> A:110 var
+binder 28840:28840 <> x:114
+R28863:28875 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R28857:28858 LF.Logic <> In def
+R28862:28862 LF.Logic <> l:113 var
+R28860:28860 LF.Logic <> x:114 var
+R28876:28877 LF.Logic <> In def
+R28886:28888 LF.Poly <> map def
+R28892:28892 LF.Logic <> l:113 var
+R28890:28890 LF.Logic <> f:112 var
+R28880:28880 LF.Logic <> f:112 var
+R28882:28882 LF.Logic <> x:114 var
+prf 29767:29776 <> In_map_iff
+binder 29790:29790 <> A:115
+binder 29792:29792 <> B:116
+R29808:29811 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29807:29807 LF.Logic <> A:115 var
+R29812:29812 LF.Logic <> B:116 var
+binder 29803:29803 <> f:117
+R29820:29823 LF.Poly <> list ind
+R29825:29825 LF.Logic <> A:115 var
+binder 29816:29816 <> l:118
+R29833:29833 LF.Logic <> B:116 var
+binder 29829:29829 <> y:119
+R29860:29873 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R29846:29847 LF.Logic <> In def
+R29852:29854 LF.Poly <> map def
+R29858:29858 LF.Logic <> l:118 var
+R29856:29856 LF.Logic <> f:117 var
+R29849:29849 LF.Logic <> y:119 var
+R29874:29880 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R29882:29883 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 29881:29881 <> x:120
+R29891:29894 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R29887:29889 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29884:29884 LF.Logic <> f:117 var
+R29886:29886 LF.Logic <> x:120 var
+R29890:29890 LF.Logic <> y:119 var
+R29895:29896 LF.Logic <> In def
+R29900:29900 LF.Logic <> l:118 var
+R29898:29898 LF.Logic <> x:120 var
+prf 30680:30689 <> In_app_iff
+binder 30700:30700 <> A:121
+binder 30702:30702 <> l:122
+binder 30704:30705 <> l':123
+R30710:30710 LF.Logic <> A:121 var
+binder 30708:30708 <> a:124
+R30728:30732 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R30716:30717 LF.Logic <> In def
+R30723:30724 LF.Poly <> :::x_'++'_x not
+R30722:30722 LF.Logic <> l:122 var
+R30725:30726 LF.Logic <> l':123 var
+R30719:30719 LF.Logic <> a:124 var
+R30739:30742 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R30733:30734 LF.Logic <> In def
+R30738:30738 LF.Logic <> l:122 var
+R30736:30736 LF.Logic <> a:124 var
+R30743:30744 LF.Logic <> In def
+R30748:30749 LF.Logic <> l':123 var
+R30746:30746 LF.Logic <> a:124 var
+R30912:30919 LF.Logic <> or_assoc thm
+R30912:30919 LF.Logic <> or_assoc thm
+R30912:30919 LF.Logic <> or_assoc thm
+def 31847:31849 <> All
+binder 31852:31852 <> T:125
+R31861:31864 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31860:31860 LF.Logic <> T:125 var
+binder 31856:31856 <> P:126
+R31876:31879 LF.Poly <> list ind
+R31881:31881 LF.Logic <> T:125 var
+binder 31872:31872 <> l:127
+R31901:31901 LF.Logic <> l:127 var
+R31911:31913 LF.Poly <> nil constr
+R31918:31921 Coq.Init.Logic <> True ind
+R31927:31930 LF.Poly <> :::x_'::'_x not
+R31936:31936 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R31940:31945 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R31953:31953 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R31937:31937 LF.Logic <> P:126 var
+R31946:31948 LF.Logic <> All:128 def
+R31952:31952 LF.Logic <> l:127 var
+R31950:31950 LF.Logic <> P:126 var
+prf 31968:31973 <> All_In
+binder 31986:31986 <> T:130
+R31994:31997 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31993:31993 LF.Logic <> T:130 var
+binder 31989:31989 <> P:131
+R32009:32012 LF.Poly <> list ind
+R32014:32014 LF.Logic <> T:130 var
+binder 32005:32005 <> l:132
+R32022:32022 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R32046:32055 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+binder 32030:32030 <> x:133
+R32039:32042 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32033:32034 LF.Logic <> In def
+R32038:32038 LF.Logic <> l:132 var
+R32036:32036 LF.Logic <> x:133 var
+R32043:32043 LF.Logic <> P:131 var
+R32045:32045 LF.Logic <> x:133 var
+R32056:32058 LF.Logic <> All def
+R32062:32062 LF.Logic <> l:132 var
+R32060:32060 LF.Logic <> P:131 var
+def 32786:32801 <> combine_odd_even
+R32820:32823 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32817:32819 Coq.Init.Datatypes <> nat ind
+binder 32804:32807 <> Podd:134
+binder 32809:32813 <> Peven:135
+R32835:32838 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32832:32834 Coq.Init.Datatypes <> nat ind
+binder 32853:32853 <> n:136
+R32861:32863 LF.Basics <> odd def
+R32865:32865 LF.Logic <> n:136 var
+R32884:32888 LF.Logic <> Peven:135 var
+R32890:32890 LF.Logic <> n:136 var
+R32872:32875 LF.Logic <> Podd:134 var
+R32877:32877 LF.Logic <> n:136 var
+prf 32962:32983 <> combine_odd_even_intro
+R33013:33016 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33010:33012 Coq.Init.Datatypes <> nat ind
+binder 32997:33000 <> Podd:137
+binder 33002:33006 <> Peven:138
+R33028:33030 Coq.Init.Datatypes <> nat ind
+binder 33024:33024 <> n:139
+R33038:33038 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33061:33069 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33051:33054 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33044:33046 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33039:33041 LF.Basics <> odd def
+R33043:33043 LF.Logic <> n:139 var
+R33047:33050 LF.Basics <> true constr
+R33055:33058 LF.Logic <> Podd:137 var
+R33060:33060 LF.Logic <> n:139 var
+R33070:33070 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33095:33103 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33084:33087 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33076:33078 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33071:33073 LF.Basics <> odd def
+R33075:33075 LF.Logic <> n:139 var
+R33079:33083 LF.Basics <> false constr
+R33088:33092 LF.Logic <> Peven:138 var
+R33094:33094 LF.Logic <> n:139 var
+R33104:33119 LF.Logic <> combine_odd_even def
+R33121:33124 LF.Logic <> Podd:137 var
+R33126:33130 LF.Logic <> Peven:138 var
+R33132:33132 LF.Logic <> n:139 var
+R33185:33200 LF.Logic <> combine_odd_even def
+R33215:33217 LF.Basics <> odd def
+R33215:33217 LF.Basics <> odd def
+prf 33302:33326 <> combine_odd_even_elim_odd
+R33356:33359 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33353:33355 Coq.Init.Datatypes <> nat ind
+binder 33340:33343 <> Podd:140
+binder 33345:33349 <> Peven:141
+R33371:33373 Coq.Init.Datatypes <> nat ind
+binder 33367:33367 <> n:142
+R33410:33417 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33381:33396 LF.Logic <> combine_odd_even def
+R33398:33401 LF.Logic <> Podd:140 var
+R33403:33407 LF.Logic <> Peven:141 var
+R33409:33409 LF.Logic <> n:142 var
+R33430:33437 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33423:33425 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33418:33420 LF.Basics <> odd def
+R33422:33422 LF.Logic <> n:142 var
+R33426:33429 LF.Basics <> true constr
+R33438:33441 LF.Logic <> Podd:140 var
+R33443:33443 LF.Logic <> n:142 var
+R33492:33507 LF.Logic <> combine_odd_even def
+prf 33561:33586 <> combine_odd_even_elim_even
+R33616:33619 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33613:33615 Coq.Init.Datatypes <> nat ind
+binder 33600:33603 <> Podd:143
+binder 33605:33609 <> Peven:144
+R33631:33633 Coq.Init.Datatypes <> nat ind
+binder 33627:33627 <> n:145
+R33670:33677 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33641:33656 LF.Logic <> combine_odd_even def
+R33658:33661 LF.Logic <> Podd:143 var
+R33663:33667 LF.Logic <> Peven:144 var
+R33669:33669 LF.Logic <> n:145 var
+R33691:33698 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33683:33685 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33678:33680 LF.Basics <> odd def
+R33682:33682 LF.Logic <> n:145 var
+R33686:33690 LF.Basics <> false constr
+R33699:33703 LF.Logic <> Peven:144 var
+R33705:33705 LF.Logic <> n:145 var
+R33755:33770 LF.Logic <> combine_odd_even def
+R34487:34490 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34484:34486 Coq.Init.Datatypes <> nat ind
+R34494:34497 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34491:34493 Coq.Init.Datatypes <> nat ind
+R34498:34500 Coq.Init.Datatypes <> nat ind
+R34477:34480 Coq.Init.Peano <> plus abbrev
+binder 34523:34523 <> X:146
+R34532:34535 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34526:34529 LF.Poly <> list ind
+R34531:34531 LF.Logic <> X:146 var
+R34536:34539 LF.Poly <> list ind
+R34541:34541 LF.Logic <> X:146 var
+R34510:34512 LF.Poly <> rev def
+R34669:34671 Coq.Init.Datatypes <> nat ind
+binder 34663:34663 <> n:147
+binder 34665:34665 <> m:148
+R34679:34681 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34675:34677 LF.Basics <> ::nat_scope:x_'+'_x not
+R34674:34674 LF.Logic <> n:147 var
+R34678:34678 LF.Logic <> m:148 var
+R34683:34685 LF.Basics <> ::nat_scope:x_'+'_x not
+R34682:34682 LF.Logic <> m:148 var
+R34686:34686 LF.Logic <> n:147 var
+R34638:34645 LF.Induction <> add_comm thm
+R34726:34728 Coq.Init.Datatypes <> nat ind
+binder 34720:34720 <> n:149
+binder 34722:34722 <> m:150
+R34736:34739 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34732:34734 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34731:34731 LF.Logic <> n:149 var
+R34735:34735 LF.Logic <> m:150 var
+R34745:34747 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34741:34743 LF.Basics <> ::nat_scope:x_'+'_x not
+R34740:34740 LF.Logic <> n:149 var
+R34744:34744 LF.Logic <> n:149 var
+R34749:34751 LF.Basics <> ::nat_scope:x_'+'_x not
+R34748:34748 LF.Logic <> m:150 var
+R34752:34752 LF.Logic <> m:150 var
+R34695:34709 LF.Basics <> plus_id_example thm
+prf 36093:36101 <> add_comm3
+binder 36114:36114 <> x:151
+binder 36116:36116 <> y:152
+binder 36118:36118 <> z:153
+R36132:36134 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36122:36125 LF.Basics <> ::nat_scope:x_'+'_x not
+R36131:36131 LF.Basics <> ::nat_scope:x_'+'_x not
+R36121:36121 LF.Logic <> x:151 var
+R36127:36129 LF.Basics <> ::nat_scope:x_'+'_x not
+R36126:36126 LF.Logic <> y:152 var
+R36130:36130 LF.Logic <> z:153 var
+R36135:36135 LF.Basics <> ::nat_scope:x_'+'_x not
+R36141:36144 LF.Basics <> ::nat_scope:x_'+'_x not
+R36137:36139 LF.Basics <> ::nat_scope:x_'+'_x not
+R36136:36136 LF.Logic <> z:153 var
+R36140:36140 LF.Logic <> y:152 var
+R36145:36145 LF.Logic <> x:151 var
+R36408:36415 LF.Induction <> add_comm thm
+R36408:36415 LF.Induction <> add_comm thm
+R36408:36415 LF.Induction <> add_comm thm
+R36428:36435 LF.Induction <> add_comm thm
+R36428:36435 LF.Induction <> add_comm thm
+R36428:36435 LF.Induction <> add_comm thm
+prf 36717:36731 <> add_comm3_take2
+binder 36744:36744 <> x:154
+binder 36746:36746 <> y:155
+binder 36748:36748 <> z:156
+R36762:36764 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36752:36755 LF.Basics <> ::nat_scope:x_'+'_x not
+R36761:36761 LF.Basics <> ::nat_scope:x_'+'_x not
+R36751:36751 LF.Logic <> x:154 var
+R36757:36759 LF.Basics <> ::nat_scope:x_'+'_x not
+R36756:36756 LF.Logic <> y:155 var
+R36760:36760 LF.Logic <> z:156 var
+R36765:36765 LF.Basics <> ::nat_scope:x_'+'_x not
+R36771:36774 LF.Basics <> ::nat_scope:x_'+'_x not
+R36767:36769 LF.Basics <> ::nat_scope:x_'+'_x not
+R36766:36766 LF.Logic <> z:156 var
+R36770:36770 LF.Logic <> y:155 var
+R36775:36775 LF.Logic <> x:154 var
+R36811:36818 LF.Induction <> add_comm thm
+R36811:36818 LF.Induction <> add_comm thm
+R36811:36818 LF.Induction <> add_comm thm
+R36840:36842 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36836:36838 LF.Basics <> ::nat_scope:x_'+'_x not
+R36844:36846 LF.Basics <> ::nat_scope:x_'+'_x not
+R36840:36842 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36836:36838 LF.Basics <> ::nat_scope:x_'+'_x not
+R36844:36846 LF.Basics <> ::nat_scope:x_'+'_x not
+R36865:36872 LF.Induction <> add_comm thm
+R36865:36872 LF.Induction <> add_comm thm
+R36865:36872 LF.Induction <> add_comm thm
+prf 37130:37144 <> add_comm3_take3
+binder 37157:37157 <> x:157
+binder 37159:37159 <> y:158
+binder 37161:37161 <> z:159
+R37175:37177 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37165:37168 LF.Basics <> ::nat_scope:x_'+'_x not
+R37174:37174 LF.Basics <> ::nat_scope:x_'+'_x not
+R37164:37164 LF.Logic <> x:157 var
+R37170:37172 LF.Basics <> ::nat_scope:x_'+'_x not
+R37169:37169 LF.Logic <> y:158 var
+R37173:37173 LF.Logic <> z:159 var
+R37178:37178 LF.Basics <> ::nat_scope:x_'+'_x not
+R37184:37187 LF.Basics <> ::nat_scope:x_'+'_x not
+R37180:37182 LF.Basics <> ::nat_scope:x_'+'_x not
+R37179:37179 LF.Logic <> z:159 var
+R37183:37183 LF.Logic <> y:158 var
+R37188:37188 LF.Logic <> x:157 var
+R37224:37231 LF.Induction <> add_comm thm
+R37224:37231 LF.Induction <> add_comm thm
+R37224:37231 LF.Induction <> add_comm thm
+R37245:37252 LF.Induction <> add_comm thm
+R37245:37252 LF.Induction <> add_comm thm
+R37245:37252 LF.Induction <> add_comm thm
+prf 37358:37372 <> add_comm3_take4
+binder 37385:37385 <> x:160
+binder 37387:37387 <> y:161
+binder 37389:37389 <> z:162
+R37403:37405 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37393:37396 LF.Basics <> ::nat_scope:x_'+'_x not
+R37402:37402 LF.Basics <> ::nat_scope:x_'+'_x not
+R37392:37392 LF.Logic <> x:160 var
+R37398:37400 LF.Basics <> ::nat_scope:x_'+'_x not
+R37397:37397 LF.Logic <> y:161 var
+R37401:37401 LF.Logic <> z:162 var
+R37406:37406 LF.Basics <> ::nat_scope:x_'+'_x not
+R37412:37415 LF.Basics <> ::nat_scope:x_'+'_x not
+R37408:37410 LF.Basics <> ::nat_scope:x_'+'_x not
+R37407:37407 LF.Logic <> z:162 var
+R37411:37411 LF.Logic <> y:161 var
+R37416:37416 LF.Logic <> x:160 var
+R37453:37460 LF.Induction <> add_comm thm
+R37466:37468 LF.Basics <> ::nat_scope:x_'+'_x not
+R37453:37460 LF.Induction <> add_comm thm
+R37466:37468 LF.Basics <> ::nat_scope:x_'+'_x not
+R37453:37460 LF.Induction <> add_comm thm
+R37466:37468 LF.Basics <> ::nat_scope:x_'+'_x not
+R37485:37492 LF.Induction <> add_comm thm
+R37485:37492 LF.Induction <> add_comm thm
+R37485:37492 LF.Induction <> add_comm thm
+prf 37715:37724 <> in_not_nil
+binder 37737:37737 <> A:163
+R37744:37744 LF.Logic <> A:163 var
+binder 37740:37740 <> x:164
+R37752:37755 LF.Poly <> list ind
+R37757:37757 LF.Logic <> A:163 var
+binder 37748:37748 <> l:165
+R37767:37770 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37761:37762 LF.Logic <> In def
+R37766:37766 LF.Logic <> l:165 var
+R37764:37764 LF.Logic <> x:164 var
+R37772:37775 LF.Logic <> ::type_scope:x_'<>'_x not
+R37771:37771 LF.Logic <> l:165 var
+R37776:37777 LF.Poly <> :::'['_']' not
+R37812:37814 Coq.Init.Logic <> not def
+prf 38227:38239 <> in_not_nil_42
+R38256:38259 LF.Poly <> list ind
+R38261:38263 Coq.Init.Datatypes <> nat ind
+binder 38252:38252 <> l:166
+R38273:38276 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38266:38267 LF.Logic <> In def
+R38272:38272 LF.Logic <> l:166 var
+R38278:38281 LF.Logic <> ::type_scope:x_'<>'_x not
+R38277:38277 LF.Logic <> l:166 var
+R38282:38283 LF.Poly <> :::'['_']' not
+R38320:38329 LF.Logic <> in_not_nil thm
+R38320:38329 LF.Logic <> in_not_nil thm
+prf 38430:38448 <> in_not_nil_42_take2
+R38465:38468 LF.Poly <> list ind
+R38470:38472 Coq.Init.Datatypes <> nat ind
+binder 38461:38461 <> l:167
+R38482:38485 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38475:38476 LF.Logic <> In def
+R38481:38481 LF.Logic <> l:167 var
+R38487:38490 LF.Logic <> ::type_scope:x_'<>'_x not
+R38486:38486 LF.Logic <> l:167 var
+R38491:38492 LF.Poly <> :::'['_']' not
+R38524:38533 LF.Logic <> in_not_nil thm
+R38524:38533 LF.Logic <> in_not_nil thm
+prf 38604:38622 <> in_not_nil_42_take3
+R38639:38642 LF.Poly <> list ind
+R38644:38646 Coq.Init.Datatypes <> nat ind
+binder 38635:38635 <> l:168
+R38656:38659 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38649:38650 LF.Logic <> In def
+R38655:38655 LF.Logic <> l:168 var
+R38661:38664 LF.Logic <> ::type_scope:x_'<>'_x not
+R38660:38660 LF.Logic <> l:168 var
+R38665:38666 LF.Poly <> :::'['_']' not
+R38698:38707 LF.Logic <> in_not_nil thm
+R38698:38707 LF.Logic <> in_not_nil thm
+prf 38794:38812 <> in_not_nil_42_take4
+R38829:38832 LF.Poly <> list ind
+R38834:38836 Coq.Init.Datatypes <> nat ind
+binder 38825:38825 <> l:169
+R38846:38849 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38839:38840 LF.Logic <> In def
+R38845:38845 LF.Logic <> l:169 var
+R38851:38854 LF.Logic <> ::type_scope:x_'<>'_x not
+R38850:38850 LF.Logic <> l:169 var
+R38855:38856 LF.Poly <> :::'['_']' not
+R38889:38898 LF.Logic <> in_not_nil thm
+R38900:38902 Coq.Init.Datatypes <> nat ind
+R38889:38898 LF.Logic <> in_not_nil thm
+R38900:38902 Coq.Init.Datatypes <> nat ind
+prf 39047:39065 <> in_not_nil_42_take5
+R39082:39085 LF.Poly <> list ind
+R39087:39089 Coq.Init.Datatypes <> nat ind
+binder 39078:39078 <> l:170
+R39099:39102 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39092:39093 LF.Logic <> In def
+R39098:39098 LF.Logic <> l:170 var
+R39104:39107 LF.Logic <> ::type_scope:x_'<>'_x not
+R39103:39103 LF.Logic <> l:170 var
+R39108:39109 LF.Poly <> :::'['_']' not
+R39142:39151 LF.Logic <> in_not_nil thm
+R39142:39151 LF.Logic <> in_not_nil thm
+def 39763:39782 <> lemma_application_ex
+R39800:39802 Coq.Init.Datatypes <> nat ind
+binder 39796:39796 <> n:171
+R39811:39814 LF.Poly <> list ind
+R39816:39818 Coq.Init.Datatypes <> nat ind
+binder 39806:39807 <> ns:172
+R39856:39863 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39826:39827 LF.Logic <> In def
+R39832:39834 LF.Poly <> map def
+R39853:39854 LF.Logic <> ns:172 var
+binder 39841:39841 <> m:173
+R39847:39849 LF.Basics <> ::nat_scope:x_'*'_x not
+R39846:39846 LF.Logic <> m:173 var
+R39829:39829 LF.Logic <> n:171 var
+R39865:39867 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39864:39864 LF.Logic <> n:171 var
+R39907:39911 LF.Logic <> proj1 thm
+R39918:39927 LF.Logic <> In_map_iff thm
+R39907:39911 LF.Logic <> proj1 thm
+R39918:39927 LF.Logic <> In_map_iff thm
+R39979:39985 LF.Induction <> mul_0_r thm
+R39979:39985 LF.Induction <> mul_0_r thm
+R39979:39985 LF.Induction <> mul_0_r thm
+def 42395:42406 <> even_42_bool
+R42417:42419 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42410:42413 LF.Basics <> even def
+R42420:42423 LF.Basics <> true constr
+def 42527:42538 <> even_42_prop
+R42542:42545 LF.Logic <> Even def
+R42565:42568 LF.Logic <> Even def
+prf 42837:42847 <> even_double
+binder 42858:42858 <> k:174
+R42876:42878 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42861:42864 LF.Basics <> even def
+R42867:42872 LF.Induction <> double def
+R42874:42874 LF.Logic <> k:174 var
+R42879:42882 LF.Basics <> true constr
+prf 43042:43057 <> even_double_conv
+binder 43068:43068 <> n:175
+R43071:43077 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R43079:43082 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 43078:43078 <> k:176
+R43084:43086 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43083:43083 LF.Logic <> n:175 var
+R43090:43093 LF.Basics <> even def
+R43095:43095 LF.Logic <> n:175 var
+R43116:43116 Coq.Init.Datatypes <> S constr
+R43119:43124 LF.Induction <> double def
+R43126:43126 LF.Logic <> k:176 var
+R43102:43107 LF.Induction <> double def
+R43109:43109 LF.Logic <> k:176 var
+R43243:43248 LF.Induction <> even_S thm
+R43243:43248 LF.Induction <> even_S thm
+R43243:43248 LF.Induction <> even_S thm
+R43265:43268 LF.Basics <> even def
+R43265:43268 LF.Basics <> even def
+R43347:43347 Coq.Init.Datatypes <> S constr
+R43347:43347 Coq.Init.Datatypes <> S constr
+prf 43438:43451 <> even_bool_prop
+binder 43462:43462 <> n:177
+R43480:43484 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R43473:43475 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43467:43470 LF.Basics <> even def
+R43472:43472 LF.Logic <> n:177 var
+R43476:43479 LF.Basics <> true constr
+R43485:43488 LF.Logic <> Even def
+R43490:43490 LF.Logic <> n:177 var
+R43543:43558 LF.Logic <> even_double_conv thm
+R43543:43558 LF.Logic <> even_double_conv thm
+R43661:43671 LF.Logic <> even_double thm
+R43661:43671 LF.Logic <> even_double thm
+prf 44057:44062 <> eqb_eq
+R44081:44083 Coq.Init.Datatypes <> nat ind
+binder 44073:44074 <> n1:178
+binder 44076:44077 <> n2:179
+R44103:44107 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R44096:44098 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44090:44093 LF.Basics <> ::nat_scope:x_'=?'_x not
+R44088:44089 LF.Logic <> n1:178 var
+R44094:44095 LF.Logic <> n2:179 var
+R44099:44102 LF.Basics <> true constr
+R44110:44112 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44108:44109 LF.Logic <> n1:178 var
+R44113:44114 LF.Logic <> n2:179 var
+R44157:44164 LF.Tactics <> eqb_true thm
+R44157:44164 LF.Tactics <> eqb_true thm
+R44200:44207 LF.Induction <> eqb_refl thm
+R44200:44207 LF.Induction <> eqb_refl thm
+R44200:44207 LF.Induction <> eqb_refl thm
+def 44599:44611 <> is_even_prime
+binder 44613:44613 <> n:180
+R44624:44626 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44623:44623 LF.Logic <> n:180 var
+R44646:44650 LF.Basics <> false constr
+R44634:44637 LF.Basics <> true constr
+def 45387:45399 <> is_even_prime
+binder 45401:45401 <> n:181
+R45412:45415 LF.Basics <> ::nat_scope:x_'=?'_x not
+R45411:45411 LF.Logic <> n:181 var
+R45435:45439 LF.Basics <> false constr
+R45423:45426 LF.Basics <> true constr
+def 46369:46377 <> even_1000
+R46381:46384 LF.Logic <> Even def
+R46493:46496 LF.Logic <> Even def
+def 46710:46719 <> even_1000'
+R46732:46734 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R46723:46726 LF.Basics <> even def
+R46735:46738 LF.Basics <> true constr
+def 46969:46979 <> even_1000''
+R46983:46986 LF.Logic <> Even def
+R47007:47020 LF.Logic <> even_bool_prop thm
+R47007:47020 LF.Logic <> even_bool_prop thm
+def 47587:47599 <> not_even_1001
+R47612:47614 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R47603:47606 LF.Basics <> even def
+R47615:47619 LF.Basics <> false constr
+def 47829:47842 <> not_even_1001'
+R47846:47847 Coq.Init.Logic <> ::type_scope:'~'_x not
+R47857:47857 Coq.Init.Logic <> ::type_scope:'~'_x not
+R47848:47851 LF.Logic <> Even def
+R48198:48211 LF.Logic <> even_bool_prop thm
+R48198:48211 LF.Logic <> even_bool_prop thm
+R48198:48211 LF.Logic <> even_bool_prop thm
+R48223:48225 Coq.Init.Logic <> not def
+prf 48642:48657 <> plus_eqb_example
+R48676:48678 Coq.Init.Datatypes <> nat ind
+binder 48668:48668 <> n:182
+binder 48670:48670 <> m:183
+binder 48672:48672 <> p:184
+R48696:48699 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R48689:48691 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R48684:48687 LF.Basics <> ::nat_scope:x_'=?'_x not
+R48683:48683 LF.Logic <> n:182 var
+R48688:48688 LF.Logic <> m:183 var
+R48692:48695 LF.Basics <> true constr
+R48714:48716 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R48705:48708 LF.Basics <> ::nat_scope:x_'=?'_x not
+R48701:48703 LF.Basics <> ::nat_scope:x_'+'_x not
+R48700:48700 LF.Logic <> n:182 var
+R48704:48704 LF.Logic <> p:184 var
+R48710:48712 LF.Basics <> ::nat_scope:x_'+'_x not
+R48709:48709 LF.Logic <> m:183 var
+R48713:48713 LF.Logic <> p:184 var
+R48717:48720 LF.Basics <> true constr
+R48782:48787 LF.Logic <> eqb_eq thm
+R48782:48787 LF.Logic <> eqb_eq thm
+R48782:48787 LF.Logic <> eqb_eq thm
+R48818:48823 LF.Logic <> eqb_eq thm
+R48818:48823 LF.Logic <> eqb_eq thm
+R48818:48823 LF.Logic <> eqb_eq thm
+prf 49357:49369 <> andb_true_iff
+R49386:49389 LF.Basics <> bool ind
+binder 49380:49381 <> b1:185
+binder 49383:49384 <> b2:186
+R49409:49413 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R49402:49404 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49396:49399 LF.Basics <> :::x_'&&'_x not
+R49394:49395 LF.Logic <> b1:185 var
+R49400:49401 LF.Logic <> b2:186 var
+R49405:49408 LF.Basics <> true constr
+R49423:49426 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R49416:49418 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49414:49415 LF.Logic <> b1:185 var
+R49419:49422 LF.Basics <> true constr
+R49429:49431 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49427:49428 LF.Logic <> b2:186 var
+R49432:49435 LF.Basics <> true constr
+prf 49654:49665 <> orb_true_iff
+binder 49676:49677 <> b1:187
+binder 49679:49680 <> b2:188
+R49700:49704 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R49693:49695 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49687:49690 LF.Basics <> :::x_'||'_x not
+R49685:49686 LF.Logic <> b1:187 var
+R49691:49692 LF.Logic <> b2:188 var
+R49696:49699 LF.Basics <> true constr
+R49714:49717 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R49707:49709 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49705:49706 LF.Logic <> b1:187 var
+R49710:49713 LF.Basics <> true constr
+R49720:49722 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49718:49719 LF.Logic <> b2:188 var
+R49723:49726 LF.Basics <> true constr
+prf 50224:50230 <> eqb_neq
+R50247:50249 Coq.Init.Datatypes <> nat ind
+binder 50241:50241 <> x:189
+binder 50243:50243 <> y:190
+R50268:50272 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R50260:50262 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R50255:50258 LF.Basics <> ::nat_scope:x_'=?'_x not
+R50254:50254 LF.Logic <> x:189 var
+R50259:50259 LF.Logic <> y:190 var
+R50263:50267 LF.Basics <> false constr
+R50274:50277 LF.Logic <> ::type_scope:x_'<>'_x not
+R50273:50273 LF.Logic <> x:189 var
+R50278:50278 LF.Logic <> y:190 var
+R50361:50368 LF.Induction <> eqb_refl thm
+R50361:50368 LF.Induction <> eqb_refl thm
+R50361:50368 LF.Induction <> eqb_refl thm
+R50423:50426 LF.Basics <> ::nat_scope:x_'=?'_x not
+R50423:50426 LF.Basics <> ::nat_scope:x_'=?'_x not
+R50452:50457 LF.Logic <> eqb_eq thm
+R50452:50457 LF.Logic <> eqb_eq thm
+def 50913:50920 <> eqb_list
+binder 50923:50923 <> A:191
+R50941:50944 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R50940:50940 LF.Logic <> A:191 var
+R50946:50949 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R50945:50945 LF.Logic <> A:191 var
+R50950:50953 LF.Basics <> bool ind
+binder 50934:50936 <> eqb:192
+R50983:50986 LF.Poly <> list ind
+R50988:50988 LF.Logic <> A:191 var
+binder 50975:50976 <> l1:193
+binder 50978:50979 <> l2:194
+R50993:50996 LF.Basics <> bool ind
+R51013:51014 LF.Logic <> l2:194 var
+R51009:51010 LF.Logic <> l1:193 var
+R51025:51026 LF.Poly <> :::'['_']' not
+R51029:51030 LF.Poly <> :::'['_']' not
+R51035:51038 LF.Basics <> true constr
+R51046:51049 LF.Poly <> :::x_'::'_x not
+R51057:51060 LF.Poly <> :::x_'::'_x not
+R51077:51080 LF.Basics <> :::x_'&&'_x not
+R51068:51070 LF.Logic <> eqb:192 var
+R51081:51088 LF.Logic <> eqb_list:195 def
+R51090:51092 LF.Logic <> eqb:192 var
+R51114:51118 LF.Basics <> false constr
+prf 51136:51152 <> eqb_list_true_iff
+binder 51165:51165 <> A:198
+R51175:51178 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R51174:51174 LF.Logic <> A:198 var
+R51180:51183 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R51179:51179 LF.Logic <> A:198 var
+R51184:51187 LF.Basics <> bool ind
+binder 51168:51170 <> eqb:199
+R51195:51195 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R51238:51246 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 51203:51204 <> a1:200
+binder 51206:51207 <> a2:201
+R51226:51230 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R51219:51221 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R51210:51212 LF.Logic <> eqb:199 var
+R51217:51218 LF.Logic <> a2:201 var
+R51214:51215 LF.Logic <> a1:200 var
+R51222:51225 LF.Basics <> true constr
+R51233:51235 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R51231:51232 LF.Logic <> a1:200 var
+R51236:51237 LF.Logic <> a2:201 var
+binder 51254:51255 <> l1:202
+binder 51257:51258 <> l2:203
+R51286:51290 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R51279:51281 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R51261:51268 LF.Logic <> eqb_list def
+R51277:51278 LF.Logic <> l2:203 var
+R51274:51275 LF.Logic <> l1:202 var
+R51270:51272 LF.Logic <> eqb:199 var
+R51282:51285 LF.Basics <> true constr
+R51293:51295 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R51291:51292 LF.Logic <> l1:202 var
+R51296:51297 LF.Logic <> l2:203 var
+R51663:51675 LF.Logic <> andb_true_iff thm
+R51663:51675 LF.Logic <> andb_true_iff thm
+def 52329:52335 <> forallb
+binder 52338:52338 <> X:204
+R52357:52360 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R52356:52356 LF.Logic <> X:204 var
+R52361:52364 LF.Basics <> bool ind
+binder 52349:52352 <> test:205
+R52372:52375 LF.Poly <> list ind
+R52377:52377 LF.Logic <> X:204 var
+binder 52368:52368 <> l:206
+R52382:52385 LF.Basics <> bool ind
+R52398:52398 LF.Logic <> l:206 var
+R52409:52410 LF.Poly <> :::'['_']' not
+R52415:52418 LF.Basics <> true constr
+R52425:52428 LF.Poly <> :::x_'::'_x not
+R52440:52443 LF.Basics <> :::x_'&&'_x not
+R52434:52437 LF.Logic <> test:205 var
+R52444:52450 LF.Logic <> forallb:207 def
+R52452:52455 LF.Logic <> test:205 var
+prf 52473:52488 <> forallb_true_iff
+binder 52500:52500 <> X:209
+binder 52502:52505 <> test:210
+R52511:52514 LF.Poly <> list ind
+R52516:52516 LF.Logic <> X:209 var
+binder 52508:52508 <> l:211
+R52543:52549 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R52536:52538 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R52522:52528 LF.Logic <> forallb def
+R52535:52535 LF.Logic <> l:211 var
+R52530:52533 LF.Logic <> test:210 var
+R52539:52542 LF.Basics <> true constr
+R52550:52552 LF.Logic <> All def
+R52579:52579 LF.Logic <> l:211 var
+binder 52559:52559 <> x:212
+R52570:52572 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R52564:52567 LF.Logic <> test:210 var
+R52569:52569 LF.Logic <> x:212 var
+R52573:52576 LF.Basics <> true constr
+R52737:52749 LF.Logic <> andb_true_iff thm
+R52737:52749 LF.Logic <> andb_true_iff thm
+def 54555:54575 <> function_equality_ex1
+R54581:54581 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R54596:54600 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R54622:54622 Coq.Init.Logic <> ::type_scope:x_'='_x not
+binder 54586:54586 <> x:213
+R54592:54594 LF.Basics <> ::nat_scope:x_'+'_x not
+R54595:54595 LF.Logic <> x:213 var
+binder 54605:54605 <> x:214
+R54610:54610 LF.Basics <> ::nat_scope:x_'+'_x not
+R54617:54620 LF.Basics <> ::nat_scope:x_'+'_x not
+R54611:54614 Coq.Init.Peano <> pred abbrev
+R54621:54621 LF.Logic <> x:214 var
+def 55610:55630 <> function_equality_ex2
+R55636:55636 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R55654:55658 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R55676:55676 Coq.Init.Logic <> ::type_scope:x_'='_x not
+binder 55641:55641 <> x:215
+R55646:55649 Coq.Init.Peano <> plus abbrev
+R55651:55651 LF.Logic <> x:215 var
+binder 55663:55663 <> x:216
+R55668:55671 Coq.Init.Peano <> plus abbrev
+R55675:55675 LF.Logic <> x:216 var
+R55719:55726 LF.Induction <> add_comm thm
+R55719:55726 LF.Induction <> add_comm thm
+ax 55861:55885 <> functional_extensionality
+binder 55897:55897 <> X:217
+binder 55899:55899 <> Y:218
+R55952:55955 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R55951:55951 LF.Logic <> X:217 var
+R55956:55956 LF.Logic <> Y:218 var
+binder 55945:55945 <> f:219
+binder 55947:55947 <> g:220
+R55962:55962 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R55986:55990 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R55973:55973 LF.Logic <> X:217 var
+binder 55971:55971 <> x:221
+R55980:55982 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R55977:55977 LF.Logic <> f:219 var
+R55979:55979 LF.Logic <> x:221 var
+R55983:55983 LF.Logic <> g:220 var
+R55985:55985 LF.Logic <> x:221 var
+R55992:55994 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R55991:55991 LF.Logic <> f:219 var
+R55995:55995 LF.Logic <> g:220 var
+def 56305:56325 <> function_equality_ex2
+R56331:56331 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R56349:56353 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R56371:56371 Coq.Init.Logic <> ::type_scope:x_'='_x not
+binder 56336:56336 <> x:223
+R56341:56344 Coq.Init.Peano <> plus abbrev
+R56346:56346 LF.Logic <> x:223 var
+binder 56358:56358 <> x:224
+R56363:56366 Coq.Init.Peano <> plus abbrev
+R56370:56370 LF.Logic <> x:224 var
+R56389:56413 LF.Logic <> functional_extensionality prfax
+R56389:56413 LF.Logic <> functional_extensionality prfax
+R56434:56441 LF.Induction <> add_comm thm
+R56434:56441 LF.Induction <> add_comm thm
+def 57941:57950 <> rev_append
+binder 57953:57953 <> X:225
+R57965:57968 LF.Poly <> list ind
+R57970:57970 LF.Logic <> X:225 var
+binder 57957:57958 <> l1:226
+binder 57960:57961 <> l2:227
+R57975:57978 LF.Poly <> list ind
+R57980:57980 LF.Logic <> X:225 var
+R57993:57994 LF.Logic <> l1:226 var
+R58005:58006 LF.Poly <> :::'['_']' not
+R58011:58012 LF.Logic <> l2:227 var
+R58019:58022 LF.Poly <> :::x_'::'_x not
+R58030:58039 LF.Logic <> rev_append:228 def
+R58047:58050 LF.Poly <> :::x_'::'_x not
+R58051:58052 LF.Logic <> l2:227 var
+def 58074:58079 <> tr_rev
+binder 58082:58082 <> X:230
+R58090:58093 LF.Poly <> list ind
+R58095:58095 LF.Logic <> X:230 var
+binder 58086:58086 <> l:231
+R58100:58103 LF.Poly <> list ind
+R58105:58105 LF.Logic <> X:230 var
+R58112:58121 LF.Logic <> rev_append def
+R58125:58126 LF.Poly <> :::'['_']' not
+R58123:58123 LF.Logic <> l:231 var
+prf 58495:58510 <> rev_append_assoc
+binder 58522:58522 <> X:232
+R58535:58538 LF.Poly <> list ind
+R58540:58540 LF.Logic <> X:232 var
+binder 58525:58526 <> l1:233
+binder 58528:58529 <> l2:234
+binder 58531:58532 <> l3:235
+R58570:58576 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R58564:58567 LF.Poly <> :::x_'++'_x not
+R58548:58557 LF.Logic <> rev_append def
+R58562:58563 LF.Logic <> l2:234 var
+R58559:58560 LF.Logic <> l1:233 var
+R58568:58569 LF.Logic <> l3:235 var
+R58577:58586 LF.Logic <> rev_append def
+R58594:58597 LF.Poly <> :::x_'++'_x not
+R58592:58593 LF.Logic <> l2:234 var
+R58598:58599 LF.Logic <> l3:235 var
+R58588:58589 LF.Logic <> l1:233 var
+prf 58727:58740 <> tr_rev_correct
+binder 58750:58750 <> X:236
+R58762:58764 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R58754:58759 LF.Logic <> tr_rev def
+R58761:58761 LF.Logic <> X:236 var
+R58766:58768 LF.Poly <> rev def
+R58770:58770 LF.Logic <> X:236 var
+R58800:58824 LF.Logic <> functional_extensionality prfax
+R58800:58824 LF.Logic <> functional_extensionality prfax
+R58910:58915 LF.Logic <> tr_rev def
+R58930:58945 LF.Logic <> rev_append_assoc thm
+R58930:58945 LF.Logic <> rev_append_assoc thm
+R58930:58945 LF.Logic <> rev_append_assoc thm
+def 59411:59425 <> excluded_middle
+binder 59437:59437 <> P:237
+R59450:59453 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R59449:59449 LF.Logic <> P:237 var
+R59454:59455 Coq.Init.Logic <> ::type_scope:'~'_x not
+R59456:59456 LF.Logic <> P:237 var
+prf 60225:60250 <> restricted_excluded_middle
+binder 60261:60261 <> P:238
+binder 60263:60263 <> b:239
+R60268:60268 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R60283:60287 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R60270:60274 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R60269:60269 LF.Logic <> P:238 var
+R60276:60278 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R60275:60275 LF.Logic <> b:239 var
+R60279:60282 LF.Basics <> true constr
+R60289:60292 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R60288:60288 LF.Logic <> P:238 var
+R60293:60294 Coq.Init.Logic <> ::type_scope:'~'_x not
+R60295:60295 LF.Logic <> P:238 var
+prf 60544:60572 <> restricted_excluded_middle_eq
+R60590:60592 Coq.Init.Datatypes <> nat ind
+binder 60584:60584 <> n:240
+binder 60586:60586 <> m:241
+R60603:60606 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R60599:60601 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R60598:60598 LF.Logic <> n:240 var
+R60602:60602 LF.Logic <> m:241 var
+R60608:60611 LF.Logic <> ::type_scope:x_'<>'_x not
+R60607:60607 LF.Logic <> n:240 var
+R60612:60612 LF.Logic <> m:241 var
+R60645:60670 LF.Logic <> restricted_excluded_middle thm
+R60674:60676 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R60682:60685 LF.Basics <> ::nat_scope:x_'=?'_x not
+R60645:60670 LF.Logic <> restricted_excluded_middle thm
+R60674:60676 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R60682:60685 LF.Basics <> ::nat_scope:x_'=?'_x not
+R60711:60716 LF.Logic <> eqb_eq thm
+R60711:60716 LF.Logic <> eqb_eq thm
+prf 65015:65041 <> excluded_middle_irrefutable
+binder 65052:65052 <> P:242
+R65065:65066 Coq.Init.Logic <> ::type_scope:'~'_x not
+R65067:65069 Coq.Init.Logic <> ::type_scope:'~'_x not
+R65078:65078 Coq.Init.Logic <> ::type_scope:'~'_x not
+R65071:65074 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R65070:65070 LF.Logic <> P:242 var
+R65075:65076 Coq.Init.Logic <> ::type_scope:'~'_x not
+R65077:65077 LF.Logic <> P:242 var
+R65109:65111 Coq.Init.Logic <> not def
+prf 65629:65643 <> not_exists_dist
+R65663:65668 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R65648:65662 LF.Logic <> excluded_middle def
+binder 65677:65677 <> X:243
+R65691:65694 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R65690:65690 LF.Logic <> X:243 var
+binder 65687:65687 <> P:244
+R65723:65727 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R65741:65741 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R65706:65707 Coq.Init.Logic <> ::type_scope:'~'_x not
+R65722:65722 Coq.Init.Logic <> ::type_scope:'~'_x not
+R65708:65714 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R65716:65717 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 65715:65715 <> x:245
+R65718:65718 Coq.Init.Logic <> ::type_scope:'~'_x not
+R65719:65719 LF.Logic <> P:244 var
+R65721:65721 LF.Logic <> x:245 var
+binder 65735:65735 <> x:246
+R65738:65738 LF.Logic <> P:244 var
+R65740:65740 LF.Logic <> x:246 var
+R65777:65779 Coq.Init.Logic <> not def
+def 66634:66639 <> peirce
+binder 66651:66651 <> P:247
+binder 66653:66653 <> Q:248
+R66664:66664 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66678:66682 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66665:66665 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66672:66676 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66667:66670 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66666:66666 LF.Logic <> P:247 var
+R66671:66671 LF.Logic <> Q:248 var
+R66677:66677 LF.Logic <> P:247 var
+R66683:66683 LF.Logic <> P:247 var
+def 66698:66724 <> double_negation_elimination
+binder 66736:66736 <> P:249
+R66749:66752 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66746:66746 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66747:66747 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66748:66748 LF.Logic <> P:249 var
+R66753:66753 LF.Logic <> P:249 var
+def 66768:66788 <> de_morgan_not_and_not
+binder 66800:66800 <> P:250
+binder 66802:66802 <> Q:251
+R66823:66826 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66812:66813 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66822:66822 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66816:66819 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R66814:66814 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66815:66815 LF.Logic <> P:250 var
+R66820:66820 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66821:66821 LF.Logic <> Q:251 var
+R66828:66831 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R66827:66827 LF.Logic <> P:250 var
+R66832:66832 LF.Logic <> Q:251 var
+def 66847:66859 <> implies_to_or
+binder 66871:66871 <> P:252
+binder 66873:66873 <> Q:253
+R66883:66883 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66890:66895 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66903:66903 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66885:66888 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66884:66884 LF.Logic <> P:252 var
+R66889:66889 LF.Logic <> Q:253 var
+R66898:66901 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R66896:66896 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66897:66897 LF.Logic <> P:252 var
+R66902:66902 LF.Logic <> Q:253 var
+def 66918:66939 <> consequentia_mirabilis
+binder 66951:66951 <> P:254
+R66961:66961 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66969:66973 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66964:66967 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66962:66962 Coq.Init.Logic <> ::type_scope:'~'_x not
+R66963:66963 LF.Logic <> P:254 var
+R66968:66968 LF.Logic <> P:254 var
+R66974:66974 LF.Logic <> P:254 var

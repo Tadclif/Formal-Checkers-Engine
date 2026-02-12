@@ -1,0 +1,1725 @@
+DIGEST bfcdceb8e306a09ad1d60fe2719be29e
+FLF.Poly
+R323:327 LF.Lists <> <> lib
+ind 1183:1190 <> boollist
+constr 1206:1213 <> bool_nil
+constr 1219:1227 <> bool_cons
+R1234:1237 LF.Basics <> bool ind
+binder 1230:1230 <> b:3
+R1245:1252 LF.Poly <> boollist:1 ind
+binder 1241:1241 <> l:4
+scheme 1183:1190 <> boollist_rect
+scheme 1183:1190 <> boollist_ind
+scheme 1183:1190 <> boollist_rec
+scheme 1183:1190 <> boollist_sind
+ind 1790:1793 <> list
+constr 1818:1820 <> nil
+constr 1826:1829 <> cons
+binder 1796:1796 <> X:5
+R1836:1836 LF.Poly <> X:5 var
+binder 1832:1832 <> x:8
+R1844:1847 LF.Poly <> list:6 ind
+R1849:1849 LF.Poly <> X:5 var
+binder 1840:1840 <> l:9
+scheme 1790:1793 <> list_rect
+scheme 1790:1793 <> list_ind
+scheme 1790:1793 <> list_rec
+scheme 1790:1793 <> list_sind
+R2629:2632 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2618:2621 LF.Poly <> list ind
+R3023:3026 LF.Poly <> list ind
+R3028:3030 Coq.Init.Datatypes <> nat ind
+R3012:3014 LF.Poly <> nil constr
+R3016:3018 Coq.Init.Datatypes <> nat ind
+R3238:3241 LF.Poly <> list ind
+R3243:3245 Coq.Init.Datatypes <> nat ind
+R3214:3217 LF.Poly <> cons constr
+R3219:3221 Coq.Init.Datatypes <> nat ind
+R3226:3228 LF.Poly <> nil constr
+R3230:3232 Coq.Init.Datatypes <> nat ind
+binder 3608:3608 <> X:10
+R3618:3621 LF.Poly <> list ind
+R3623:3623 LF.Poly <> X:10 var
+R3595:3597 LF.Poly <> nil constr
+binder 3864:3864 <> X:11
+R3875:3878 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3874:3874 LF.Poly <> X:11 var
+R3885:3888 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3879:3882 LF.Poly <> list ind
+R3884:3884 LF.Poly <> X:11 var
+R3889:3892 LF.Poly <> list ind
+R3894:3894 LF.Poly <> X:11 var
+R3850:3853 LF.Poly <> cons constr
+R4593:4596 LF.Poly <> list ind
+R4598:4600 Coq.Init.Datatypes <> nat ind
+R4550:4553 LF.Poly <> cons constr
+R4555:4557 Coq.Init.Datatypes <> nat ind
+R4562:4565 LF.Poly <> cons constr
+R4567:4569 Coq.Init.Datatypes <> nat ind
+R4574:4576 LF.Poly <> nil constr
+R4578:4580 Coq.Init.Datatypes <> nat ind
+def 4769:4774 <> repeat
+binder 4777:4777 <> X:12
+R4792:4792 LF.Poly <> X:12 var
+binder 4788:4788 <> x:13
+R4804:4806 Coq.Init.Datatypes <> nat ind
+binder 4796:4800 <> count:14
+R4811:4814 LF.Poly <> list ind
+R4816:4816 LF.Poly <> X:12 var
+R4829:4833 LF.Poly <> count:14 var
+R4849:4851 LF.Poly <> nil constr
+R4853:4853 LF.Poly <> X:12 var
+R4859:4859 Coq.Init.Datatypes <> S constr
+R4871:4874 LF.Poly <> cons constr
+R4876:4876 LF.Poly <> X:12 var
+R4878:4878 LF.Poly <> x:13 var
+R4881:4886 LF.Poly <> repeat:15 def
+R4890:4890 LF.Poly <> x:13 var
+R4888:4888 LF.Poly <> X:12 var
+def 5057:5068 <> test_repeat1
+R5088:5090 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5074:5079 LF.Poly <> repeat def
+R5081:5083 Coq.Init.Datatypes <> nat ind
+R5091:5094 LF.Poly <> cons constr
+R5096:5098 Coq.Init.Datatypes <> nat ind
+R5103:5106 LF.Poly <> cons constr
+R5108:5110 Coq.Init.Datatypes <> nat ind
+R5115:5117 LF.Poly <> nil constr
+R5119:5121 Coq.Init.Datatypes <> nat ind
+def 5280:5291 <> test_repeat2
+R5316:5318 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5297:5302 LF.Poly <> repeat def
+R5304:5307 LF.Basics <> bool ind
+R5309:5313 LF.Basics <> false constr
+R5319:5322 LF.Poly <> cons constr
+R5324:5327 LF.Basics <> bool ind
+R5329:5333 LF.Basics <> false constr
+R5336:5338 LF.Poly <> nil constr
+R5340:5343 LF.Basics <> bool ind
+mod 5507:5519 <> MumbleGrumble
+ind 5533:5538 MumbleGrumble mumble
+constr 5554:5554 MumbleGrumble a
+constr 5560:5560 MumbleGrumble b
+constr 5589:5589 MumbleGrumble c
+R5567:5572 LF.Poly <> mumble:17 ind
+binder 5563:5563 <> x:19
+R5580:5582 Coq.Init.Datatypes <> nat ind
+binder 5576:5576 <> y:20
+scheme 5533:5538 MumbleGrumble mumble_rect
+scheme 5533:5538 MumbleGrumble mumble_ind
+scheme 5533:5538 MumbleGrumble mumble_rec
+scheme 5533:5538 MumbleGrumble mumble_sind
+ind 5603:5609 MumbleGrumble grumble
+constr 5634:5634 MumbleGrumble d
+constr 5653:5653 MumbleGrumble e
+binder 5612:5612 <> X:21
+R5641:5646 LF.Poly MumbleGrumble mumble ind
+binder 5637:5637 <> m:24
+R5660:5660 LF.Poly <> X:21 var
+binder 5656:5656 <> x:25
+scheme 5603:5609 MumbleGrumble grumble_rect
+scheme 5603:5609 MumbleGrumble grumble_ind
+scheme 5603:5609 MumbleGrumble grumble_rec
+scheme 5603:5609 MumbleGrumble grumble_sind
+R5958:5970 LF.Poly MumbleGrumble <> mod
+def 6258:6264 <> repeat'
+binder 6266:6266 <> X:26
+binder 6268:6268 <> x:27
+binder 6270:6274 <> count:28
+R6278:6281 LF.Poly <> list ind
+R6283:6283 LF.Poly <> X:26 var
+R6296:6300 LF.Poly <> count:28 var
+R6323:6325 LF.Poly <> nil constr
+R6327:6327 LF.Poly <> X:26 var
+R6333:6333 Coq.Init.Datatypes <> S constr
+R6345:6348 LF.Poly <> cons constr
+R6350:6350 LF.Poly <> X:26 var
+R6352:6352 LF.Poly <> x:27 var
+R6355:6361 LF.Poly <> repeat':29 def
+R6365:6365 LF.Poly <> x:27 var
+R6363:6363 LF.Poly <> X:26 var
+binder 6486:6486 <> X:31
+R6497:6500 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6496:6496 LF.Poly <> X:31 var
+R6504:6507 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6501:6503 Coq.Init.Datatypes <> nat ind
+R6508:6511 LF.Poly <> list ind
+R6513:6513 LF.Poly <> X:31 var
+R6467:6473 LF.Poly <> repeat' def
+binder 6540:6540 <> X:32
+R6551:6554 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6550:6550 LF.Poly <> X:32 var
+R6558:6561 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6555:6557 Coq.Init.Datatypes <> nat ind
+R6562:6565 LF.Poly <> list ind
+R6567:6567 LF.Poly <> X:32 var
+R6522:6527 LF.Poly <> repeat def
+def 8791:8798 <> repeat''
+binder 8800:8800 <> X:33
+binder 8802:8802 <> x:34
+binder 8804:8808 <> count:35
+R8812:8815 LF.Poly <> list ind
+R8817:8817 LF.Poly <> X:33 var
+R8830:8834 LF.Poly <> count:35 var
+R8857:8859 LF.Poly <> nil constr
+R8867:8867 Coq.Init.Datatypes <> S constr
+R8879:8882 LF.Poly <> cons constr
+R8886:8886 LF.Poly <> x:34 var
+R8889:8896 LF.Poly <> repeat'':36 def
+R8900:8900 LF.Poly <> x:34 var
+def 9218:9224 <> list123
+R9231:9234 LF.Poly <> cons constr
+R9236:9238 Coq.Init.Datatypes <> nat ind
+R9243:9246 LF.Poly <> cons constr
+R9248:9250 Coq.Init.Datatypes <> nat ind
+R9255:9258 LF.Poly <> cons constr
+R9260:9262 Coq.Init.Datatypes <> nat ind
+R9267:9269 LF.Poly <> nil constr
+R9271:9273 Coq.Init.Datatypes <> nat ind
+def 9334:9341 <> list123'
+R9348:9351 LF.Poly <> cons constr
+R9358:9361 LF.Poly <> cons constr
+R9368:9371 LF.Poly <> cons constr
+R9378:9380 LF.Poly <> nil constr
+R9858:9860 LF.Poly <> nil constr
+R9858:9860 LF.Poly <> nil constr
+R9877:9880 LF.Poly <> cons constr
+R9877:9880 LF.Poly <> cons constr
+R9897:9902 LF.Poly <> repeat def
+R9897:9902 LF.Poly <> repeat def
+def 9999:10007 <> list123''
+R10012:10015 LF.Poly <> cons constr
+R10020:10023 LF.Poly <> cons constr
+R10028:10031 LF.Poly <> cons constr
+R10035:10037 LF.Poly <> nil constr
+def 10227:10235 <> repeat'''
+binder 10238:10238 <> X:38
+R10253:10253 LF.Poly <> X:38 var
+binder 10249:10249 <> x:39
+R10265:10267 Coq.Init.Datatypes <> nat ind
+binder 10257:10261 <> count:40
+R10272:10275 LF.Poly <> list ind
+R10277:10277 LF.Poly <> X:38 var
+R10290:10294 LF.Poly <> count:40 var
+R10317:10319 LF.Poly <> nil constr
+R10325:10325 Coq.Init.Datatypes <> S constr
+R10337:10340 LF.Poly <> cons constr
+R10345:10353 LF.Poly <> repeat''':41 def
+R10355:10355 LF.Poly <> x:39 var
+R10342:10342 LF.Poly <> x:39 var
+ind 10988:10992 <> list'
+constr 11017:11020 <> nil'
+constr 11026:11030 <> cons'
+binder 10995:10995 <> X:43
+R11037:11037 LF.Poly <> X:43 var
+binder 11033:11033 <> x:46
+R11045:11049 LF.Poly <> list':44 ind
+binder 11041:11041 <> l:47
+scheme 10988:10992 <> list'_rect
+scheme 10988:10992 <> list'_ind
+scheme 10988:10992 <> list'_rec
+scheme 10988:10992 <> list'_sind
+def 11486:11488 <> app
+binder 11491:11491 <> X:48
+R11510:11513 LF.Poly <> list ind
+R11515:11515 LF.Poly <> X:48 var
+binder 11502:11503 <> l1:49
+binder 11505:11506 <> l2:50
+R11520:11523 LF.Poly <> list ind
+R11525:11525 LF.Poly <> X:48 var
+R11538:11539 LF.Poly <> l1:49 var
+R11550:11552 LF.Poly <> nil constr
+R11562:11563 LF.Poly <> l2:50 var
+R11569:11572 LF.Poly <> cons constr
+R11581:11584 LF.Poly <> cons constr
+R11589:11591 LF.Poly <> app:51 def
+R11595:11596 LF.Poly <> l2:50 var
+def 11616:11618 <> rev
+binder 11621:11621 <> X:53
+R11632:11635 LF.Poly <> list ind
+R11637:11637 LF.Poly <> X:53 var
+binder 11630:11630 <> l:54
+R11642:11645 LF.Poly <> list ind
+R11647:11647 LF.Poly <> X:53 var
+R11660:11660 LF.Poly <> l:54 var
+R11671:11673 LF.Poly <> nil constr
+R11683:11685 LF.Poly <> nil constr
+R11691:11694 LF.Poly <> cons constr
+R11703:11705 LF.Poly <> app def
+R11716:11719 LF.Poly <> cons constr
+R11723:11725 LF.Poly <> nil constr
+R11708:11710 LF.Poly <> rev:55 def
+def 11745:11750 <> length
+binder 11753:11753 <> X:57
+R11768:11771 LF.Poly <> list ind
+R11773:11773 LF.Poly <> X:57 var
+binder 11764:11764 <> l:58
+R11778:11780 Coq.Init.Datatypes <> nat ind
+R11793:11793 LF.Poly <> l:58 var
+R11804:11806 LF.Poly <> nil constr
+R11817:11820 LF.Poly <> cons constr
+R11830:11830 Coq.Init.Datatypes <> S constr
+R11833:11838 LF.Poly <> length:59 def
+def 11860:11868 <> test_rev1
+R11899:11902 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11922:11922 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11874:11876 LF.Poly <> rev def
+R11879:11882 LF.Poly <> cons constr
+R11887:11890 LF.Poly <> cons constr
+R11894:11896 LF.Poly <> nil constr
+R11903:11906 LF.Poly <> cons constr
+R11911:11914 LF.Poly <> cons constr
+R11918:11920 LF.Poly <> nil constr
+def 11959:11967 <> test_rev2
+R11991:11993 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11972:11974 LF.Poly <> rev def
+R11977:11980 LF.Poly <> cons constr
+R11987:11989 LF.Poly <> nil constr
+R11982:11985 LF.Basics <> true constr
+R11994:11997 LF.Poly <> cons constr
+R12004:12006 LF.Poly <> nil constr
+R11999:12002 LF.Basics <> true constr
+def 12043:12054 <> test_length1
+R12094:12096 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12057:12062 LF.Poly <> length def
+R12065:12068 LF.Poly <> cons constr
+R12073:12076 LF.Poly <> cons constr
+R12081:12084 LF.Poly <> cons constr
+R12088:12090 LF.Poly <> nil constr
+def 12576:12580 <> mynil
+R12585:12587 LF.Poly <> nil constr
+def 13154:13158 <> mynil
+R13162:13165 LF.Poly <> list ind
+R13167:13169 Coq.Init.Datatypes <> nat ind
+R13174:13176 LF.Poly <> nil constr
+binder 13319:13319 <> X:61
+R13329:13332 LF.Poly <> list ind
+R13334:13334 LF.Poly <> X:61 var
+R13306:13308 LF.Poly <> nil constr
+def 13349:13354 <> mynil'
+R13360:13362 LF.Poly <> nil constr
+R13364:13366 Coq.Init.Datatypes <> nat ind
+R13648:13651 LF.Poly <> cons constr
+not 13635:13635 <> :::x_'::'_x
+R13733:13735 LF.Poly <> nil constr
+not 13724:13724 <> :::'['_']'
+R13768:13771 LF.Poly <> cons constr
+R13779:13782 LF.Poly <> cons constr
+R13786:13787 LF.Poly <> :::'['_']' not
+not 13747:13747 <> :::'['_x_';'_'..'_';'_x_']'
+R13817:13819 LF.Poly <> app def
+not 13804:13804 <> :::x_'++'_x
+def 13952:13961 <> list123'''
+R13966:13966 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R13968:13969 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R13971:13972 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R13974:13974 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+prf 14283:14291 <> app_nil_r
+binder 14303:14303 <> X:62
+R14321:14324 LF.Poly <> list ind
+R14326:14326 LF.Poly <> X:62 var
+binder 14319:14319 <> l:63
+R14338:14340 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14332:14335 LF.Poly <> :::x_'++'_x not
+R14331:14331 LF.Poly <> l:63 var
+R14336:14337 LF.Poly <> :::'['_']' not
+R14341:14341 LF.Poly <> l:63 var
+prf 14468:14476 <> app_assoc
+binder 14487:14487 <> A:64
+R14496:14499 LF.Poly <> list ind
+R14501:14501 LF.Poly <> A:64 var
+binder 14490:14490 <> l:65
+binder 14492:14492 <> m:66
+binder 14494:14494 <> n:67
+R14518:14520 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14508:14511 LF.Poly <> :::x_'++'_x not
+R14507:14507 LF.Poly <> l:65 var
+R14513:14516 LF.Poly <> :::x_'++'_x not
+R14512:14512 LF.Poly <> m:66 var
+R14517:14517 LF.Poly <> n:67 var
+R14521:14521 LF.Poly <> :::x_'++'_x not
+R14528:14532 LF.Poly <> :::x_'++'_x not
+R14523:14526 LF.Poly <> :::x_'++'_x not
+R14522:14522 LF.Poly <> l:65 var
+R14527:14527 LF.Poly <> m:66 var
+R14533:14533 LF.Poly <> n:67 var
+prf 14664:14673 <> app_length
+binder 14685:14685 <> X:68
+R14702:14705 LF.Poly <> list ind
+R14707:14707 LF.Poly <> X:68 var
+binder 14694:14695 <> l1:69
+binder 14697:14698 <> l2:70
+R14730:14732 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14713:14718 LF.Poly <> length def
+R14723:14726 LF.Poly <> :::x_'++'_x not
+R14721:14722 LF.Poly <> l1:69 var
+R14727:14728 LF.Poly <> l2:70 var
+R14742:14744 LF.Basics <> ::nat_scope:x_'+'_x not
+R14733:14738 LF.Poly <> length def
+R14740:14741 LF.Poly <> l1:69 var
+R14745:14750 LF.Poly <> length def
+R14752:14753 LF.Poly <> l2:70 var
+prf 15017:15029 <> rev_app_distr
+binder 15039:15039 <> X:71
+R15050:15053 LF.Poly <> list ind
+R15055:15055 LF.Poly <> X:71 var
+binder 15042:15043 <> l1:72
+binder 15045:15046 <> l2:73
+R15075:15077 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15061:15063 LF.Poly <> rev def
+R15068:15071 LF.Poly <> :::x_'++'_x not
+R15066:15067 LF.Poly <> l1:72 var
+R15072:15073 LF.Poly <> l2:73 var
+R15084:15087 LF.Poly <> :::x_'++'_x not
+R15078:15080 LF.Poly <> rev def
+R15082:15083 LF.Poly <> l2:73 var
+R15088:15090 LF.Poly <> rev def
+R15092:15093 LF.Poly <> l1:72 var
+R15173:15181 LF.Poly <> app_nil_r thm
+R15173:15181 LF.Poly <> app_nil_r thm
+R15173:15181 LF.Poly <> app_nil_r thm
+R15238:15246 LF.Poly <> app_assoc thm
+R15238:15246 LF.Poly <> app_assoc thm
+R15238:15246 LF.Poly <> app_assoc thm
+prf 15277:15290 <> rev_involutive
+binder 15301:15301 <> X:74
+R15322:15325 LF.Poly <> list ind
+R15327:15327 LF.Poly <> X:74 var
+binder 15318:15318 <> l:75
+R15343:15345 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15332:15334 LF.Poly <> rev def
+R15337:15339 LF.Poly <> rev def
+R15341:15341 LF.Poly <> l:75 var
+R15346:15346 LF.Poly <> l:75 var
+R15440:15452 LF.Poly <> rev_app_distr thm
+R15440:15452 LF.Poly <> rev_app_distr thm
+R15440:15452 LF.Poly <> rev_app_distr thm
+ind 15797:15800 <> prod
+constr 15827:15830 <> pair
+binder 15803:15803 <> X:76
+binder 15805:15805 <> Y:77
+R15837:15837 LF.Poly <> X:76 var
+binder 15833:15833 <> x:80
+R15845:15845 LF.Poly <> Y:77 var
+binder 15841:15841 <> y:81
+scheme 15797:15800 <> prod_rect
+scheme 15797:15800 <> prod_ind
+scheme 15797:15800 <> prod_rec
+scheme 15797:15800 <> prod_sind
+R15860:15863 LF.Poly <> pair constr
+R15860:15863 LF.Poly <> pair constr
+R16006:16009 LF.Poly <> pair constr
+not 15990:15990 <> :::'('_x_','_x_')'
+R16172:16175 LF.Poly <> prod ind
+not 16160:16160 <> ::type_scope:x_'*'_x
+def 16808:16810 <> fst
+binder 16813:16813 <> X:82
+binder 16815:16815 <> Y:83
+R16831:16833 LF.Poly <> ::type_scope:x_'*'_x not
+R16830:16830 LF.Poly <> X:82 var
+R16834:16834 LF.Poly <> Y:83 var
+binder 16826:16826 <> p:84
+R16839:16839 LF.Poly <> X:82 var
+R16852:16852 LF.Poly <> p:84 var
+R16863:16863 LF.Poly <> :::'('_x_','_x_')' not
+R16865:16866 LF.Poly <> :::'('_x_','_x_')' not
+R16868:16868 LF.Poly <> :::'('_x_','_x_')' not
+def 16894:16896 <> snd
+binder 16899:16899 <> X:86
+binder 16901:16901 <> Y:87
+R16917:16919 LF.Poly <> ::type_scope:x_'*'_x not
+R16916:16916 LF.Poly <> X:86 var
+R16920:16920 LF.Poly <> Y:87 var
+binder 16912:16912 <> p:88
+R16925:16925 LF.Poly <> Y:87 var
+R16938:16938 LF.Poly <> p:88 var
+R16949:16949 LF.Poly <> :::'('_x_','_x_')' not
+R16951:16952 LF.Poly <> :::'('_x_','_x_')' not
+R16954:16954 LF.Poly <> :::'('_x_','_x_')' not
+def 17201:17207 <> combine
+binder 17210:17210 <> X:90
+binder 17212:17212 <> Y:91
+R17228:17231 LF.Poly <> list ind
+R17233:17233 LF.Poly <> X:90 var
+binder 17223:17224 <> lx:92
+R17242:17245 LF.Poly <> list ind
+R17247:17247 LF.Poly <> Y:91 var
+binder 17237:17238 <> ly:93
+R17263:17266 LF.Poly <> list ind
+R17270:17270 LF.Poly <> ::type_scope:x_'*'_x not
+R17269:17269 LF.Poly <> X:90 var
+R17271:17271 LF.Poly <> Y:91 var
+R17289:17290 LF.Poly <> ly:93 var
+R17285:17286 LF.Poly <> lx:92 var
+R17301:17302 LF.Poly <> :::'['_']' not
+R17310:17311 LF.Poly <> :::'['_']' not
+R17320:17321 LF.Poly <> :::'['_']' not
+R17326:17327 LF.Poly <> :::'['_']' not
+R17334:17337 LF.Poly <> :::x_'::'_x not
+R17343:17346 LF.Poly <> :::x_'::'_x not
+R17359:17363 LF.Poly <> :::x_'::'_x not
+R17377:17377 LF.Poly <> :::x_'::'_x not
+R17353:17353 LF.Poly <> :::'('_x_','_x_')' not
+R17355:17356 LF.Poly <> :::'('_x_','_x_')' not
+R17358:17358 LF.Poly <> :::'('_x_','_x_')' not
+R17364:17370 LF.Poly <> combine:94 def
+def 18069:18073 <> split
+binder 18076:18076 <> X:97
+binder 18078:18078 <> Y:98
+R18093:18096 LF.Poly <> list ind
+R18100:18100 LF.Poly <> ::type_scope:x_'*'_x not
+R18099:18099 LF.Poly <> X:97 var
+R18101:18101 LF.Poly <> Y:98 var
+binder 18089:18089 <> l:99
+R18107:18107 LF.Poly <> ::type_scope:x_'*'_x not
+R18114:18118 LF.Poly <> ::type_scope:x_'*'_x not
+R18125:18125 LF.Poly <> ::type_scope:x_'*'_x not
+R18108:18111 LF.Poly <> list ind
+R18113:18113 LF.Poly <> X:97 var
+R18119:18122 LF.Poly <> list ind
+R18124:18124 LF.Poly <> Y:98 var
+R18137:18137 LF.Poly <> l:99 var
+R18147:18148 LF.Poly <> :::'['_']' not
+R18153:18153 LF.Poly <> :::'('_x_','_x_')' not
+R18156:18156 LF.Poly <> :::'('_x_','_x_')' not
+R18159:18159 LF.Poly <> :::'('_x_','_x_')' not
+R18154:18155 LF.Poly <> :::'['_']' not
+R18157:18158 LF.Poly <> :::'['_']' not
+R18167:18170 LF.Poly <> :::x_'::'_x not
+R18162:18162 LF.Poly <> :::'('_x_','_x_')' not
+R18164:18164 LF.Poly <> :::'('_x_','_x_')' not
+R18166:18166 LF.Poly <> :::'('_x_','_x_')' not
+R18195:18199 LF.Poly <> split:100 def
+binder 18185:18186 <> l1:102
+binder 18188:18189 <> l2:103
+R18210:18210 LF.Poly <> :::'('_x_','_x_')' not
+R18218:18219 LF.Poly <> :::'('_x_','_x_')' not
+R18227:18227 LF.Poly <> :::'('_x_','_x_')' not
+R18212:18215 LF.Poly <> :::x_'::'_x not
+R18216:18217 LF.Poly <> l1:102 var
+R18221:18224 LF.Poly <> :::x_'::'_x not
+R18225:18226 LF.Poly <> l2:103 var
+def 18243:18252 <> test_split
+R18284:18286 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18257:18261 LF.Poly <> split def
+R18263:18263 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18273:18273 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18283:18283 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18264:18264 LF.Poly <> :::'('_x_','_x_')' not
+R18266:18266 LF.Poly <> :::'('_x_','_x_')' not
+R18272:18272 LF.Poly <> :::'('_x_','_x_')' not
+R18267:18271 LF.Basics <> false constr
+R18274:18274 LF.Poly <> :::'('_x_','_x_')' not
+R18276:18276 LF.Poly <> :::'('_x_','_x_')' not
+R18282:18282 LF.Poly <> :::'('_x_','_x_')' not
+R18277:18281 LF.Basics <> false constr
+R18287:18287 LF.Poly <> :::'('_x_','_x_')' not
+R18293:18293 LF.Poly <> :::'('_x_','_x_')' not
+R18307:18307 LF.Poly <> :::'('_x_','_x_')' not
+R18288:18288 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18290:18290 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18292:18292 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18294:18294 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18300:18300 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18306:18306 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R18295:18299 LF.Basics <> false constr
+R18301:18305 LF.Basics <> false constr
+mod 18738:18753 <> OptionPlayground
+ind 18767:18772 OptionPlayground option
+constr 18797:18800 OptionPlayground Some
+constr 18814:18817 OptionPlayground None
+binder 18775:18775 <> X:104
+R18807:18807 LF.Poly <> X:104 var
+binder 18803:18803 <> x:107
+scheme 18767:18772 OptionPlayground option_rect
+scheme 18767:18772 OptionPlayground option_ind
+scheme 18767:18772 OptionPlayground option_rec
+scheme 18767:18772 OptionPlayground option_sind
+R18831:18834 LF.Poly OptionPlayground Some constr
+R18831:18834 LF.Poly OptionPlayground Some constr
+R18851:18854 LF.Poly OptionPlayground None constr
+R18851:18854 LF.Poly OptionPlayground None constr
+R18866:18881 LF.Poly OptionPlayground <> mod
+def 18991:18999 <> nth_error
+binder 19002:19002 <> X:108
+R19017:19020 LF.Poly <> list ind
+R19022:19022 LF.Poly <> X:108 var
+binder 19013:19013 <> l:109
+R19030:19032 Coq.Init.Datatypes <> nat ind
+binder 19026:19026 <> n:110
+R19056:19061 Coq.Init.Datatypes <> option ind
+R19063:19063 LF.Poly <> X:108 var
+R19076:19076 LF.Poly <> l:109 var
+R19087:19089 LF.Poly <> nil constr
+R19094:19097 Coq.Init.Datatypes <> None constr
+R19104:19107 LF.Poly <> :::x_'::'_x not
+R19120:19120 LF.Poly <> n:110 var
+R19144:19144 Coq.Init.Datatypes <> O constr
+R19149:19152 Coq.Init.Datatypes <> Some constr
+R19173:19173 Coq.Init.Datatypes <> S constr
+R19181:19189 LF.Poly <> nth_error:111 def
+def 19232:19246 <> test_nth_error1
+R19271:19273 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19250:19258 LF.Poly <> nth_error def
+R19260:19260 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19262:19262 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19264:19264 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19266:19266 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19268:19268 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19274:19277 Coq.Init.Datatypes <> Some constr
+def 19315:19329 <> test_nth_error2
+R19354:19356 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19333:19341 LF.Poly <> nth_error def
+R19343:19343 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19347:19347 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19351:19351 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19344:19344 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19346:19346 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19348:19348 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19350:19350 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19357:19360 Coq.Init.Datatypes <> Some constr
+R19362:19362 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19364:19364 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 19400:19414 <> test_nth_error3
+R19436:19438 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19418:19426 LF.Poly <> nth_error def
+R19428:19428 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19433:19433 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R19429:19432 LF.Basics <> true constr
+R19439:19442 Coq.Init.Datatypes <> None constr
+def 19705:19712 <> hd_error
+binder 19715:19715 <> X:114
+R19730:19733 LF.Poly <> list ind
+R19735:19735 LF.Poly <> X:114 var
+binder 19726:19726 <> l:115
+R19740:19745 Coq.Init.Datatypes <> option ind
+R19747:19747 LF.Poly <> X:114 var
+R19761:19761 LF.Poly <> l:115 var
+R19772:19773 LF.Poly <> :::'['_']' not
+R19778:19781 Coq.Init.Datatypes <> None constr
+R19788:19791 LF.Poly <> :::x_'::'_x not
+R19797:19800 Coq.Init.Datatypes <> Some constr
+binder 19958:19958 <> X:117
+R19974:19977 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19968:19971 LF.Poly <> list ind
+R19973:19973 LF.Poly <> X:117 var
+R19978:19983 Coq.Init.Datatypes <> option ind
+R19985:19985 LF.Poly <> X:117 var
+R19940:19947 LF.Poly <> hd_error def
+def 19998:20011 <> test_hd_error1
+R20029:20031 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20015:20022 LF.Poly <> hd_error def
+R20024:20024 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20026:20026 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20028:20028 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20032:20035 Coq.Init.Datatypes <> Some constr
+def 20076:20089 <> test_hd_error2
+R20112:20115 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20093:20100 LF.Poly <> hd_error def
+R20103:20103 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20107:20107 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20111:20111 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20104:20104 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20106:20106 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20108:20108 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20110:20110 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20116:20119 Coq.Init.Datatypes <> Some constr
+R20121:20121 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R20123:20123 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 20825:20834 <> doit3times
+binder 20837:20837 <> X:118
+R20853:20854 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20852:20852 LF.Poly <> X:118 var
+R20855:20855 LF.Poly <> X:118 var
+binder 20848:20848 <> f:119
+R20863:20863 LF.Poly <> X:118 var
+binder 20859:20859 <> n:120
+R20868:20868 LF.Poly <> X:118 var
+R20875:20875 LF.Poly <> f:119 var
+R20878:20878 LF.Poly <> f:119 var
+R20881:20881 LF.Poly <> f:119 var
+R20883:20883 LF.Poly <> n:120 var
+binder 21062:21062 <> X:121
+R21072:21072 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21079:21083 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21074:21077 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21073:21073 LF.Poly <> X:121 var
+R21078:21078 LF.Poly <> X:121 var
+R21085:21088 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21084:21084 LF.Poly <> X:121 var
+R21089:21089 LF.Poly <> X:121 var
+R21042:21051 LF.Poly <> doit3times def
+def 21101:21115 <> test_doit3times
+R21139:21141 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21118:21127 LF.Poly <> doit3times def
+R21129:21136 LF.Basics <> minustwo def
+def 21179:21194 <> test_doit3times'
+R21217:21219 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21197:21206 LF.Poly <> doit3times def
+R21213:21216 LF.Basics <> true constr
+R21208:21211 LF.Basics <> negb def
+R21220:21224 LF.Basics <> false constr
+def 21614:21619 <> filter
+binder 21622:21622 <> X:122
+R21638:21639 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21637:21637 LF.Poly <> X:122 var
+R21640:21643 LF.Basics <> bool ind
+binder 21631:21634 <> test:123
+R21649:21652 LF.Poly <> list ind
+R21654:21654 LF.Poly <> X:122 var
+binder 21647:21647 <> l:124
+R21659:21662 LF.Poly <> list ind
+R21664:21664 LF.Poly <> X:122 var
+R21677:21677 LF.Poly <> l:124 var
+R21688:21689 LF.Poly <> :::'['_']' not
+R21694:21695 LF.Poly <> :::'['_']' not
+R21702:21705 LF.Poly <> :::x_'::'_x not
+R21718:21721 LF.Poly <> test:123 var
+R21760:21765 LF.Poly <> filter:125 def
+R21767:21770 LF.Poly <> test:123 var
+R21731:21735 LF.Poly <> :::x_'::'_x not
+R21749:21749 LF.Poly <> :::x_'::'_x not
+R21736:21741 LF.Poly <> filter:125 def
+R21743:21746 LF.Poly <> test:123 var
+def 21950:21961 <> test_filter1
+R21985:21987 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21964:21969 LF.Poly <> filter def
+R21976:21976 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21978:21978 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21980:21980 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21982:21982 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21984:21984 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21971:21974 LF.Basics <> even def
+R21988:21988 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21990:21990 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21992:21992 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 22032:22042 <> length_is_1
+binder 22045:22045 <> X:127
+R22060:22063 LF.Poly <> list ind
+R22065:22065 LF.Poly <> X:127 var
+binder 22056:22056 <> l:128
+R22070:22073 LF.Basics <> bool ind
+R22080:22080 LF.Basics <> ::nat_scope:x_'=?'_x not
+R22089:22093 LF.Basics <> ::nat_scope:x_'=?'_x not
+R22081:22086 LF.Poly <> length def
+R22088:22088 LF.Poly <> l:128 var
+def 22106:22117 <> test_filter2
+R22192:22196 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22124:22129 LF.Poly <> filter def
+R22154:22155 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22162:22163 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22167:22168 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22172:22173 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22181:22182 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22185:22186 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22190:22191 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22156:22156 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22158:22159 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22161:22161 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22164:22164 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22166:22166 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22169:22169 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22171:22171 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22174:22174 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22176:22176 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22178:22178 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22180:22180 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22183:22184 LF.Poly <> :::'['_']' not
+R22187:22187 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22189:22189 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22131:22141 LF.Poly <> length_is_1 def
+R22197:22198 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22202:22203 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22207:22208 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22212:22213 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22199:22199 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22201:22201 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22204:22204 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22206:22206 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22209:22209 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22211:22211 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 22371:22386 <> countoddmembers'
+R22391:22394 LF.Poly <> list ind
+R22396:22398 Coq.Init.Datatypes <> nat ind
+binder 22389:22389 <> l:129
+R22403:22405 Coq.Init.Datatypes <> nat ind
+R22412:22417 LF.Poly <> length def
+R22420:22425 LF.Poly <> filter def
+R22431:22431 LF.Poly <> l:129 var
+R22427:22429 LF.Basics <> odd def
+def 22444:22465 <> test_countoddmembers'1
+R22500:22502 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22470:22485 LF.Poly <> countoddmembers' def
+R22487:22487 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22489:22489 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22491:22491 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22493:22493 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22495:22495 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22497:22497 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22499:22499 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 22539:22560 <> test_countoddmembers'2
+R22589:22591 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22565:22580 LF.Poly <> countoddmembers' def
+R22582:22582 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22584:22584 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22586:22586 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R22588:22588 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 22628:22649 <> test_countoddmembers'3
+R22674:22676 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22654:22669 LF.Poly <> countoddmembers' def
+R22671:22673 LF.Poly <> nil constr
+def 23454:23467 <> test_anon_fun'
+R23501:23503 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23472:23481 LF.Poly <> doit3times def
+binder 23488:23488 <> n:130
+R23494:23496 LF.Basics <> ::nat_scope:x_'*'_x not
+R23493:23493 LF.Poly <> n:130 var
+R23497:23497 LF.Poly <> n:130 var
+def 23743:23755 <> test_filter2'
+R23845:23849 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23762:23767 LF.Poly <> filter def
+R23807:23808 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23815:23816 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23820:23821 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23825:23826 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23834:23835 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23838:23839 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23843:23844 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23809:23809 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23811:23812 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23814:23814 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23817:23817 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23819:23819 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23822:23822 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23824:23824 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23827:23827 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23829:23829 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23831:23831 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23833:23833 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23836:23837 LF.Poly <> :::'['_']' not
+R23840:23840 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23842:23842 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+binder 23774:23774 <> l:131
+R23779:23779 LF.Basics <> ::nat_scope:x_'=?'_x not
+R23788:23792 LF.Basics <> ::nat_scope:x_'=?'_x not
+R23780:23785 LF.Poly <> length def
+R23787:23787 LF.Poly <> l:131 var
+R23850:23851 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23855:23856 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23860:23861 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23865:23866 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23852:23852 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23854:23854 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23857:23857 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23859:23859 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23862:23862 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R23864:23864 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 24172:24178 <> nat_mod
+R24187:24189 Coq.Init.Datatypes <> nat ind
+binder 24181:24181 <> n:132
+binder 24183:24183 <> m:133
+R24194:24196 Coq.Init.Datatypes <> nat ind
+R24209:24209 LF.Poly <> n:132 var
+R24232:24232 Coq.Init.Datatypes <> S constr
+R24245:24248 LF.Basics <> ::nat_scope:x_'<?'_x not
+R24249:24249 LF.Poly <> m:133 var
+R24266:24272 LF.Poly <> nat_mod:134 def
+R24283:24283 LF.Poly <> m:133 var
+R24277:24279 LF.Basics <> ::nat_scope:x_'-'_x not
+R24280:24280 LF.Poly <> m:133 var
+R24256:24256 Coq.Init.Datatypes <> S constr
+def 24304:24318 <> filter_even_gt7
+R24325:24328 LF.Poly <> list ind
+R24330:24332 Coq.Init.Datatypes <> nat ind
+binder 24321:24321 <> l:136
+R24337:24340 LF.Poly <> list ind
+R24342:24344 Coq.Init.Datatypes <> nat ind
+R24351:24356 LF.Poly <> filter def
+R24388:24388 LF.Poly <> l:136 var
+binder 24363:24363 <> n:137
+R24374:24378 LF.Basics <> :::x_'&&'_x not
+R24385:24385 LF.Basics <> :::x_'&&'_x not
+R24368:24371 LF.Basics <> even def
+R24373:24373 LF.Poly <> n:137 var
+R24380:24383 LF.Basics <> ::nat_scope:x_'<?'_x not
+R24384:24384 LF.Poly <> n:137 var
+def 24401:24422 <> test_filter_even_gt7_1
+R24463:24465 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24428:24442 LF.Poly <> filter_even_gt7 def
+R24444:24444 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24446:24446 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24448:24448 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24450:24450 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24452:24452 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24455:24455 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24457:24457 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24460:24460 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24462:24462 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24466:24466 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24469:24469 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24472:24472 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24474:24474 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 24520:24541 <> test_filter_even_gt7_2
+R24577:24579 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24547:24561 LF.Poly <> filter_even_gt7 def
+R24563:24563 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24565:24565 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24567:24567 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24569:24569 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24572:24572 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24576:24576 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R24580:24581 LF.Poly <> :::'['_']' not
+def 25249:25257 <> partition
+binder 25260:25260 <> X:138
+R25300:25303 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25299:25299 LF.Poly <> X:138 var
+R25304:25307 LF.Basics <> bool ind
+binder 25292:25295 <> test:139
+R25336:25339 LF.Poly <> list ind
+R25341:25341 LF.Poly <> X:138 var
+binder 25332:25332 <> l:140
+R25371:25373 LF.Poly <> ::type_scope:x_'*'_x not
+R25365:25368 LF.Poly <> list ind
+R25370:25370 LF.Poly <> X:138 var
+R25374:25377 LF.Poly <> list ind
+R25379:25379 LF.Poly <> X:138 var
+R25384:25384 LF.Poly <> :::'('_x_','_x_')' not
+R25398:25399 LF.Poly <> :::'('_x_','_x_')' not
+R25433:25433 LF.Poly <> :::'('_x_','_x_')' not
+R25385:25390 LF.Poly <> filter def
+R25397:25397 LF.Poly <> l:140 var
+R25392:25395 LF.Poly <> test:139 var
+R25400:25405 LF.Poly <> filter def
+R25432:25432 LF.Poly <> l:140 var
+binder 25412:25412 <> x:141
+R25417:25420 LF.Basics <> negb def
+R25423:25426 LF.Poly <> test:139 var
+R25428:25428 LF.Poly <> x:141 var
+def 25445:25459 <> test_partition1
+R25487:25489 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25462:25470 LF.Poly <> partition def
+R25476:25476 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25478:25478 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25480:25480 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25482:25482 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25484:25484 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25486:25486 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25472:25474 LF.Basics <> odd def
+R25490:25490 LF.Poly <> :::'('_x_','_x_')' not
+R25498:25499 LF.Poly <> :::'('_x_','_x_')' not
+R25505:25505 LF.Poly <> :::'('_x_','_x_')' not
+R25491:25491 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25493:25493 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25495:25495 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25497:25497 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25500:25500 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25502:25502 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25504:25504 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 25551:25565 <> test_partition2
+R25602:25604 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25568:25576 LF.Poly <> partition def
+R25595:25595 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25597:25597 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25599:25599 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25601:25601 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+binder 25583:25583 <> x:142
+R25588:25592 LF.Basics <> false constr
+R25605:25605 LF.Poly <> :::'('_x_','_x_')' not
+R25608:25609 LF.Poly <> :::'('_x_','_x_')' not
+R25617:25617 LF.Poly <> :::'('_x_','_x_')' not
+R25606:25607 LF.Poly <> :::'['_']' not
+R25610:25610 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25612:25612 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25614:25614 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R25616:25616 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 25823:25825 <> map
+binder 25828:25828 <> X:143
+binder 25830:25830 <> Y:144
+R25846:25847 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25845:25845 LF.Poly <> X:143 var
+R25848:25848 LF.Poly <> Y:144 var
+binder 25841:25841 <> f:145
+R25856:25859 LF.Poly <> list ind
+R25861:25861 LF.Poly <> X:143 var
+binder 25852:25852 <> l:146
+R25866:25869 LF.Poly <> list ind
+R25871:25871 LF.Poly <> Y:144 var
+R25884:25884 LF.Poly <> l:146 var
+R25895:25896 LF.Poly <> :::'['_']' not
+R25905:25906 LF.Poly <> :::'['_']' not
+R25913:25916 LF.Poly <> :::x_'::'_x not
+R25922:25922 LF.Poly <> :::x_'::'_x not
+R25926:25931 LF.Poly <> :::x_'::'_x not
+R25939:25939 LF.Poly <> :::x_'::'_x not
+R25923:25923 LF.Poly <> f:145 var
+R25932:25934 LF.Poly <> map:147 def
+R25936:25936 LF.Poly <> f:145 var
+def 26156:26164 <> test_map1
+R26198:26200 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26167:26169 LF.Poly <> map def
+R26191:26191 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26193:26193 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26195:26195 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26197:26197 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+binder 26176:26176 <> x:149
+R26181:26184 Coq.Init.Peano <> plus abbrev
+R26188:26188 LF.Poly <> x:149 var
+R26201:26201 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26203:26203 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26205:26205 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26207:26207 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 26500:26508 <> test_map2
+R26530:26532 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26513:26515 LF.Poly <> map def
+R26521:26521 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26523:26523 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26525:26525 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26527:26527 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26529:26529 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26517:26519 LF.Basics <> odd def
+R26533:26533 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26539:26539 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26544:26544 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26550:26550 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26555:26555 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26534:26538 LF.Basics <> false constr
+R26540:26543 LF.Basics <> true constr
+R26545:26549 LF.Basics <> false constr
+R26551:26554 LF.Basics <> true constr
+def 26743:26751 <> test_map3
+R26797:26801 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26758:26760 LF.Poly <> map def
+R26788:26788 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26790:26790 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26792:26792 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26794:26794 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26796:26796 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+binder 26767:26767 <> n:150
+R26772:26772 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26779:26779 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26785:26785 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26773:26776 LF.Basics <> even def
+R26778:26778 LF.Poly <> n:150 var
+R26780:26782 LF.Basics <> odd def
+R26784:26784 LF.Poly <> n:150 var
+R26802:26802 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26815:26815 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26828:26828 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26841:26841 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26854:26854 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26803:26803 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26808:26808 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26814:26814 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26804:26807 LF.Basics <> true constr
+R26809:26813 LF.Basics <> false constr
+R26816:26816 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26822:26822 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26827:26827 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26817:26821 LF.Basics <> false constr
+R26823:26826 LF.Basics <> true constr
+R26829:26829 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26834:26834 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26840:26840 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26830:26833 LF.Basics <> true constr
+R26835:26839 LF.Basics <> false constr
+R26842:26842 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26848:26848 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26853:26853 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R26843:26847 LF.Basics <> false constr
+R26849:26852 LF.Basics <> true constr
+prf 27122:27128 <> map_app
+binder 27140:27140 <> X:151
+binder 27142:27142 <> Y:152
+R27158:27161 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27157:27157 LF.Poly <> X:151 var
+R27162:27162 LF.Poly <> Y:152 var
+binder 27153:27153 <> f:153
+R27174:27177 LF.Poly <> list ind
+R27179:27179 LF.Poly <> X:151 var
+binder 27166:27167 <> l1:154
+binder 27169:27170 <> l2:155
+R27201:27203 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27185:27187 LF.Poly <> map def
+R27194:27197 LF.Poly <> :::x_'++'_x not
+R27192:27193 LF.Poly <> l1:154 var
+R27198:27199 LF.Poly <> l2:155 var
+R27189:27189 LF.Poly <> f:153 var
+R27212:27215 LF.Poly <> :::x_'++'_x not
+R27204:27206 LF.Poly <> map def
+R27210:27211 LF.Poly <> l1:154 var
+R27208:27208 LF.Poly <> f:153 var
+R27216:27218 LF.Poly <> map def
+R27222:27223 LF.Poly <> l2:155 var
+R27220:27220 LF.Poly <> f:153 var
+prf 27359:27365 <> map_rev
+binder 27377:27377 <> X:156
+binder 27379:27379 <> Y:157
+R27395:27398 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27394:27394 LF.Poly <> X:156 var
+R27399:27399 LF.Poly <> Y:157 var
+binder 27390:27390 <> f:158
+R27407:27410 LF.Poly <> list ind
+R27412:27412 LF.Poly <> X:156 var
+binder 27403:27403 <> l:159
+R27431:27433 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27418:27420 LF.Poly <> map def
+R27425:27427 LF.Poly <> rev def
+R27429:27429 LF.Poly <> l:159 var
+R27422:27422 LF.Poly <> f:158 var
+R27434:27436 LF.Poly <> rev def
+R27439:27441 LF.Poly <> map def
+R27445:27445 LF.Poly <> l:159 var
+R27443:27443 LF.Poly <> f:158 var
+R27545:27551 LF.Poly <> map_app thm
+R27545:27551 LF.Poly <> map_app thm
+R27545:27551 LF.Poly <> map_app thm
+def 28078:28085 <> flat_map
+binder 28088:28088 <> X:160
+binder 28090:28090 <> Y:161
+R28104:28107 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R28103:28103 LF.Poly <> X:160 var
+R28108:28111 LF.Poly <> list ind
+R28113:28113 LF.Poly <> Y:161 var
+binder 28100:28100 <> f:162
+R28120:28123 LF.Poly <> list ind
+R28125:28125 LF.Poly <> X:160 var
+binder 28117:28117 <> l:163
+R28149:28152 LF.Poly <> list ind
+R28154:28154 LF.Poly <> Y:161 var
+R28167:28167 LF.Poly <> l:163 var
+R28178:28179 LF.Poly <> :::'['_']' not
+R28184:28185 LF.Poly <> :::'['_']' not
+R28192:28195 LF.Poly <> :::x_'::'_x not
+R28205:28208 LF.Poly <> :::x_'++'_x not
+R28202:28202 LF.Poly <> f:162 var
+R28209:28216 LF.Poly <> flat_map:164 def
+R28218:28218 LF.Poly <> f:162 var
+def 28240:28253 <> test_flat_map1
+R28293:28297 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28258:28265 LF.Poly <> flat_map def
+R28286:28286 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28288:28288 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28290:28290 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28292:28292 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+binder 28272:28272 <> n:166
+R28277:28277 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28279:28279 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28281:28281 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28283:28283 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28278:28278 LF.Poly <> n:166 var
+R28280:28280 LF.Poly <> n:166 var
+R28282:28282 LF.Poly <> n:166 var
+R28298:28298 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28300:28301 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28303:28304 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28306:28307 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28309:28310 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28312:28313 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28315:28316 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28318:28319 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28321:28322 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R28324:28324 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 28494:28503 <> option_map
+binder 28506:28506 <> X:167
+binder 28508:28508 <> Y:168
+R28524:28527 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R28523:28523 LF.Poly <> X:167 var
+R28528:28528 LF.Poly <> Y:168 var
+binder 28519:28519 <> f:169
+R28537:28542 Coq.Init.Datatypes <> option ind
+R28544:28544 LF.Poly <> X:167 var
+binder 28532:28533 <> xo:170
+R28571:28576 Coq.Init.Datatypes <> option ind
+R28578:28578 LF.Poly <> Y:168 var
+R28591:28592 LF.Poly <> xo:170 var
+R28603:28606 Coq.Init.Datatypes <> None constr
+R28611:28614 Coq.Init.Datatypes <> None constr
+R28620:28623 Coq.Init.Datatypes <> Some constr
+R28630:28633 Coq.Init.Datatypes <> Some constr
+R28636:28636 LF.Poly <> f:169 var
+def 29482:29485 <> fold
+binder 29488:29488 <> X:172
+binder 29490:29490 <> Y:173
+R29505:29506 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29504:29504 LF.Poly <> X:172 var
+R29508:29509 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29507:29507 LF.Poly <> Y:173 var
+R29510:29510 LF.Poly <> Y:173 var
+binder 29500:29500 <> f:174
+R29518:29521 LF.Poly <> list ind
+R29523:29523 LF.Poly <> X:172 var
+binder 29514:29514 <> l:175
+R29531:29531 LF.Poly <> Y:173 var
+binder 29527:29527 <> b:176
+R29561:29561 LF.Poly <> Y:173 var
+R29574:29574 LF.Poly <> l:175 var
+R29585:29587 LF.Poly <> nil constr
+R29592:29592 LF.Poly <> b:176 var
+R29599:29602 LF.Poly <> :::x_'::'_x not
+R29608:29608 LF.Poly <> f:174 var
+R29613:29616 LF.Poly <> fold:177 def
+R29622:29622 LF.Poly <> b:176 var
+R29618:29618 LF.Poly <> f:174 var
+R30119:30122 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30110:30113 LF.Poly <> list ind
+R30115:30118 LF.Basics <> bool ind
+R30127:30130 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30123:30126 LF.Basics <> bool ind
+R30131:30134 LF.Basics <> bool ind
+R30097:30100 LF.Poly <> fold def
+R30102:30105 LF.Basics <> andb def
+def 30146:30158 <> fold_example1
+R30201:30203 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30164:30167 LF.Poly <> fold def
+R30197:30200 LF.Basics <> true constr
+R30174:30174 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30179:30179 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30184:30184 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30190:30190 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30195:30195 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30175:30178 LF.Basics <> true constr
+R30180:30183 LF.Basics <> true constr
+R30185:30189 LF.Basics <> false constr
+R30191:30194 LF.Basics <> true constr
+R30169:30172 LF.Basics <> andb def
+R30204:30208 LF.Basics <> false constr
+def 30245:30257 <> fold_example2
+R30284:30286 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30263:30266 LF.Poly <> fold def
+R30273:30273 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30275:30275 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30277:30277 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30279:30279 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30281:30281 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30268:30271 Coq.Init.Peano <> mult abbrev
+def 30325:30337 <> fold_example3
+R30374:30376 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30343:30346 LF.Poly <> fold def
+R30372:30373 LF.Poly <> :::'['_']' not
+R30353:30353 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30357:30357 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30360:30360 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30366:30366 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30370:30370 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30354:30354 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30356:30356 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30358:30359 LF.Poly <> :::'['_']' not
+R30361:30361 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30363:30363 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30365:30365 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30367:30367 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30369:30369 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30348:30350 LF.Poly <> app def
+R30377:30377 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30379:30379 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30381:30381 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30383:30383 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30385:30385 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 30422:30433 <> foldexample4
+R30492:30494 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30439:30442 LF.Poly <> fold def
+R30470:30470 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30474:30474 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30477:30477 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30485:30485 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30489:30489 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30471:30471 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30473:30473 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30475:30476 LF.Poly <> :::'['_']' not
+R30478:30478 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30480:30480 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30482:30482 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30484:30484 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30486:30486 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R30488:30488 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+binder 30449:30449 <> l:179
+binder 30451:30451 <> n:180
+R30464:30466 LF.Basics <> ::nat_scope:x_'+'_x not
+R30456:30461 LF.Poly <> length def
+R30463:30463 LF.Poly <> l:179 var
+R30467:30467 LF.Poly <> n:180 var
+def 31448:31455 <> constfun
+binder 31458:31458 <> X:181
+R31471:31471 LF.Poly <> X:181 var
+binder 31468:31468 <> x:182
+R31479:31482 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31476:31478 Coq.Init.Datatypes <> nat ind
+R31483:31483 LF.Poly <> X:181 var
+R31497:31499 Coq.Init.Datatypes <> nat ind
+binder 31495:31495 <> k:183
+R31505:31505 LF.Poly <> x:182 var
+def 31520:31524 <> ftrue
+R31529:31536 LF.Poly <> constfun def
+R31538:31541 LF.Basics <> true constr
+def 31553:31569 <> constfun_example1
+R31580:31582 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31573:31577 LF.Poly <> ftrue def
+R31583:31586 LF.Basics <> true constr
+def 31623:31639 <> constfun_example2
+R31658:31660 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31644:31651 LF.Poly <> constfun def
+R31872:31875 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31869:31871 Coq.Init.Datatypes <> nat ind
+R31879:31882 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31876:31878 Coq.Init.Datatypes <> nat ind
+R31883:31885 Coq.Init.Datatypes <> nat ind
+R31862:31865 Coq.Init.Peano <> plus abbrev
+def 32468:32472 <> plus3
+R32477:32480 Coq.Init.Peano <> plus abbrev
+R32502:32505 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32499:32501 Coq.Init.Datatypes <> nat ind
+R32506:32508 Coq.Init.Datatypes <> nat ind
+R32491:32495 LF.Poly <> plus3 def
+def 32520:32529 <> test_plus3
+R32543:32545 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32536:32540 LF.Poly <> plus3 def
+def 32582:32592 <> test_plus3'
+R32616:32618 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32598:32607 LF.Poly <> doit3times def
+R32609:32613 LF.Poly <> plus3 def
+def 32655:32666 <> test_plus3''
+R32692:32694 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32671:32680 LF.Poly <> doit3times def
+R32683:32686 Coq.Init.Peano <> plus abbrev
+mod 32834:32842 <> Exercises
+def 33052:33062 Exercises fold_length
+binder 33065:33065 <> X:184
+R33080:33083 LF.Poly <> list ind
+R33085:33085 LF.Poly <> X:184 var
+binder 33076:33076 <> l:185
+R33090:33092 Coq.Init.Datatypes <> nat ind
+R33099:33102 LF.Poly <> fold def
+R33121:33121 LF.Poly <> l:185 var
+binder 33111:33111 <> n:186
+R33116:33116 Coq.Init.Datatypes <> S constr
+R33118:33118 LF.Poly <> n:186 var
+def 33135:33151 Exercises test_fold_length1
+R33174:33176 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33155:33165 LF.Poly Exercises fold_length def
+R33167:33167 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R33169:33169 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R33171:33171 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R33173:33173 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+prf 33499:33517 Exercises fold_length_correct
+binder 33528:33528 <> X:187
+R33535:33538 LF.Poly <> list ind
+R33540:33540 LF.Poly <> X:187 var
+binder 33531:33531 <> l:188
+R33559:33561 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33546:33556 LF.Poly Exercises fold_length def
+R33558:33558 LF.Poly <> l:188 var
+R33562:33567 LF.Poly <> length def
+R33569:33569 LF.Poly <> l:188 var
+def 33841:33848 Exercises fold_map
+binder 33851:33851 <> X:189
+binder 33853:33853 <> Y:190
+R33867:33870 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33866:33866 LF.Poly <> X:189 var
+R33871:33871 LF.Poly <> Y:190 var
+binder 33863:33863 <> f:191
+R33878:33881 LF.Poly <> list ind
+R33883:33883 LF.Poly <> X:189 var
+binder 33875:33875 <> l:192
+R33888:33891 LF.Poly <> list ind
+R33893:33893 LF.Poly <> Y:190 var
+R33906:33906 LF.Poly <> l:192 var
+R33917:33918 LF.Poly <> :::'['_']' not
+R33923:33924 LF.Poly <> :::'['_']' not
+R33931:33934 LF.Poly <> :::x_'::'_x not
+R33944:33947 LF.Poly <> :::x_'::'_x not
+R33941:33941 LF.Poly <> f:191 var
+R33948:33955 LF.Poly <> fold_map:193 def
+R33957:33957 LF.Poly <> f:191 var
+prf 34200:34215 Exercises fold_map_correct
+binder 34227:34227 <> X:195
+binder 34229:34229 <> Y:196
+R34245:34248 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34244:34244 LF.Poly <> X:195 var
+R34249:34249 LF.Poly <> Y:196 var
+binder 34240:34240 <> f:197
+R34257:34260 LF.Poly <> list ind
+R34262:34262 LF.Poly <> X:195 var
+binder 34253:34253 <> l:198
+R34280:34282 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34268:34275 LF.Poly Exercises fold_map def
+R34279:34279 LF.Poly <> l:198 var
+R34277:34277 LF.Poly <> f:197 var
+R34283:34285 LF.Poly <> map def
+R34289:34289 LF.Poly <> l:198 var
+R34287:34287 LF.Poly <> f:197 var
+def 34465:34489 Exercises manual_grade_for_fold_map
+R34493:34498 Coq.Init.Datatypes <> option ind
+R34504:34504 LF.Poly <> ::type_scope:x_'*'_x not
+R34501:34503 Coq.Init.Datatypes <> nat ind
+R34505:34510 Coq.Strings.String <> string ind
+R34516:34519 Coq.Init.Datatypes <> None constr
+def 35839:35848 Exercises prod_curry
+binder 35851:35851 <> X:199
+binder 35853:35853 <> Y:200
+binder 35855:35855 <> Z:201
+R35877:35880 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R35873:35875 LF.Poly <> ::type_scope:x_'*'_x not
+R35872:35872 LF.Poly <> X:199 var
+R35876:35876 LF.Poly <> Y:200 var
+R35881:35881 LF.Poly <> Z:201 var
+binder 35868:35868 <> f:202
+R35889:35889 LF.Poly <> X:199 var
+binder 35885:35885 <> x:203
+R35897:35897 LF.Poly <> Y:200 var
+binder 35893:35893 <> y:204
+R35902:35902 LF.Poly <> Z:201 var
+R35907:35907 LF.Poly <> f:202 var
+R35909:35909 LF.Poly <> :::'('_x_','_x_')' not
+R35911:35912 LF.Poly <> :::'('_x_','_x_')' not
+R35914:35914 LF.Poly <> :::'('_x_','_x_')' not
+R35910:35910 LF.Poly <> x:203 var
+R35913:35913 LF.Poly <> y:204 var
+def 36059:36070 Exercises prod_uncurry
+binder 36073:36073 <> X:205
+binder 36075:36075 <> Y:206
+binder 36077:36077 <> Z:207
+R36095:36098 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36094:36094 LF.Poly <> X:205 var
+R36100:36103 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36099:36099 LF.Poly <> Y:206 var
+R36104:36104 LF.Poly <> Z:207 var
+binder 36090:36090 <> f:208
+R36113:36115 LF.Poly <> ::type_scope:x_'*'_x not
+R36112:36112 LF.Poly <> X:205 var
+R36116:36116 LF.Poly <> Y:206 var
+binder 36108:36108 <> p:209
+R36121:36121 LF.Poly <> Z:207 var
+R36130:36130 LF.Poly <> f:208 var
+R36141:36143 LF.Poly <> snd def
+R36145:36145 LF.Poly <> p:209 var
+R36133:36135 LF.Poly <> fst def
+R36137:36137 LF.Poly <> p:209 var
+def 36288:36297 Exercises test_map1'
+R36320:36322 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36300:36302 LF.Poly <> map def
+R36313:36313 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36315:36315 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36317:36317 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36319:36319 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36305:36308 Coq.Init.Peano <> plus abbrev
+R36323:36323 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36325:36325 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36327:36327 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36329:36329 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R36498:36507 LF.Poly Exercises prod_curry def
+R36517:36528 LF.Poly Exercises prod_uncurry def
+prf 36540:36552 Exercises uncurry_curry
+binder 36564:36564 <> X:210
+binder 36566:36566 <> Y:211
+binder 36568:36568 <> Z:212
+R36608:36611 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36607:36607 LF.Poly <> X:210 var
+R36613:36616 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36612:36612 LF.Poly <> Y:211 var
+R36617:36617 LF.Poly <> Z:212 var
+binder 36603:36603 <> f:213
+binder 36644:36644 <> x:214
+binder 36646:36646 <> y:215
+R36682:36684 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36651:36660 LF.Poly Exercises prod_curry def
+R36681:36681 LF.Poly <> y:215 var
+R36679:36679 LF.Poly <> x:214 var
+R36663:36674 LF.Poly Exercises prod_uncurry def
+R36676:36676 LF.Poly <> f:213 var
+R36685:36685 LF.Poly <> f:213 var
+R36689:36689 LF.Poly <> y:215 var
+R36687:36687 LF.Poly <> x:214 var
+R36728:36737 LF.Poly Exercises prod_curry def
+R36740:36751 LF.Poly Exercises prod_uncurry def
+prf 36790:36802 Exercises curry_uncurry
+binder 36814:36814 <> X:216
+binder 36816:36816 <> Y:217
+binder 36818:36818 <> Z:218
+R36857:36857 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36863:36867 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36859:36861 LF.Poly <> ::type_scope:x_'*'_x not
+R36858:36858 LF.Poly <> X:216 var
+R36862:36862 LF.Poly <> Y:217 var
+R36868:36868 LF.Poly <> Z:218 var
+binder 36853:36853 <> f:219
+R36877:36879 LF.Poly <> ::type_scope:x_'*'_x not
+R36876:36876 LF.Poly <> X:216 var
+R36880:36880 LF.Poly <> Y:217 var
+binder 36872:36872 <> p:220
+R36915:36917 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36886:36897 LF.Poly Exercises prod_uncurry def
+R36914:36914 LF.Poly <> p:220 var
+R36900:36909 LF.Poly Exercises prod_curry def
+R36911:36911 LF.Poly <> f:219 var
+R36918:36918 LF.Poly <> f:219 var
+R36920:36920 LF.Poly <> p:220 var
+R36957:36966 LF.Poly Exercises prod_curry def
+R36969:36980 LF.Poly Exercises prod_uncurry def
+def 37891:37921 Exercises manual_grade_for_informal_proof
+R37925:37930 Coq.Init.Datatypes <> option ind
+R37936:37936 LF.Poly <> ::type_scope:x_'*'_x not
+R37933:37935 Coq.Init.Datatypes <> nat ind
+R37937:37942 Coq.Strings.String <> string ind
+R37948:37951 Coq.Init.Datatypes <> None constr
+mod 38415:38420 <> Exercises.Church
+def 38434:38437 Exercises.Church cnat
+binder 38449:38449 <> X:221
+R38459:38459 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38466:38470 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38461:38464 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38460:38460 LF.Poly <> X:221 var
+R38465:38465 LF.Poly <> X:221 var
+R38472:38475 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38471:38471 LF.Poly <> X:221 var
+R38476:38476 LF.Poly <> X:221 var
+def 38632:38634 Exercises.Church one
+R38638:38641 LF.Poly Exercises.Church cnat def
+binder 38653:38653 <> X:222
+R38669:38672 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38668:38668 LF.Poly <> X:222 var
+R38673:38673 LF.Poly <> X:222 var
+binder 38664:38664 <> f:223
+R38681:38681 LF.Poly <> X:222 var
+binder 38677:38677 <> x:224
+R38687:38687 LF.Poly <> f:223 var
+R38689:38689 LF.Poly <> x:224 var
+def 38769:38771 Exercises.Church two
+R38775:38778 LF.Poly Exercises.Church cnat def
+binder 38790:38790 <> X:225
+R38806:38809 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38805:38805 LF.Poly <> X:225 var
+R38810:38810 LF.Poly <> X:225 var
+binder 38801:38801 <> f:226
+R38818:38818 LF.Poly <> X:225 var
+binder 38814:38814 <> x:227
+R38824:38824 LF.Poly <> f:226 var
+R38827:38827 LF.Poly <> f:226 var
+R38829:38829 LF.Poly <> x:227 var
+def 39009:39012 Exercises.Church zero
+R39016:39019 LF.Poly Exercises.Church cnat def
+binder 39031:39031 <> X:228
+R39047:39050 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39046:39046 LF.Poly <> X:228 var
+R39051:39051 LF.Poly <> X:228 var
+binder 39042:39042 <> f:229
+R39059:39059 LF.Poly <> X:228 var
+binder 39055:39055 <> x:230
+R39065:39065 LF.Poly <> x:230 var
+def 39428:39432 Exercises.Church three
+R39436:39439 LF.Poly Exercises.Church cnat def
+R39445:39454 LF.Poly <> doit3times def
+def 39846:39850 Exercises.Church zero'
+R39854:39857 LF.Poly Exercises.Church cnat def
+binder 39869:39869 <> X:231
+R39888:39891 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39887:39887 LF.Poly <> X:231 var
+R39892:39892 LF.Poly <> X:231 var
+binder 39880:39883 <> succ:232
+R39903:39903 LF.Poly <> X:231 var
+binder 39896:39899 <> zero:233
+R39909:39912 LF.Poly <> zero:233 var
+def 39926:39929 Exercises.Church one'
+R39933:39936 LF.Poly Exercises.Church cnat def
+binder 39948:39948 <> X:234
+R39967:39970 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39966:39966 LF.Poly <> X:234 var
+R39971:39971 LF.Poly <> X:234 var
+binder 39959:39962 <> succ:235
+R39982:39982 LF.Poly <> X:234 var
+binder 39975:39978 <> zero:236
+R39988:39991 LF.Poly <> succ:235 var
+R39993:39996 LF.Poly <> zero:236 var
+def 40010:40013 Exercises.Church two'
+R40017:40020 LF.Poly Exercises.Church cnat def
+binder 40032:40032 <> X:237
+R40051:40054 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40050:40050 LF.Poly <> X:237 var
+R40055:40055 LF.Poly <> X:237 var
+binder 40043:40046 <> succ:238
+R40066:40066 LF.Poly <> X:237 var
+binder 40059:40062 <> zero:239
+R40072:40075 LF.Poly <> succ:238 var
+R40078:40081 LF.Poly <> succ:238 var
+R40083:40086 LF.Poly <> zero:239 var
+def 40206:40222 Exercises.Church zero_church_peano
+R40238:40240 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40226:40229 LF.Poly Exercises.Church zero def
+R40231:40233 Coq.Init.Datatypes <> nat ind
+R40235:40235 Coq.Init.Datatypes <> S constr
+R40237:40237 Coq.Init.Datatypes <> O constr
+def 40278:40293 Exercises.Church one_church_peano
+R40308:40310 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40297:40299 LF.Poly Exercises.Church one def
+R40301:40303 Coq.Init.Datatypes <> nat ind
+R40305:40305 Coq.Init.Datatypes <> S constr
+R40307:40307 Coq.Init.Datatypes <> O constr
+def 40348:40363 Exercises.Church two_church_peano
+R40378:40380 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40367:40369 LF.Poly Exercises.Church two def
+R40371:40373 Coq.Init.Datatypes <> nat ind
+R40375:40375 Coq.Init.Datatypes <> S constr
+R40377:40377 Coq.Init.Datatypes <> O constr
+def 41433:41435 Exercises.Church scc
+R41442:41445 LF.Poly Exercises.Church cnat def
+binder 41438:41438 <> n:240
+R41450:41453 LF.Poly Exercises.Church cnat def
+binder 41465:41465 <> X:241
+R41481:41484 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41480:41480 LF.Poly <> X:241 var
+R41485:41485 LF.Poly <> X:241 var
+binder 41476:41476 <> f:242
+R41493:41493 LF.Poly <> X:241 var
+binder 41489:41489 <> x:243
+R41499:41499 LF.Poly <> f:242 var
+R41502:41502 LF.Poly <> n:240 var
+R41504:41504 LF.Poly <> X:241 var
+R41506:41506 LF.Poly <> f:242 var
+R41508:41508 LF.Poly <> x:243 var
+def 41521:41525 Exercises.Church scc_1
+R41537:41539 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41529:41531 LF.Poly Exercises.Church scc def
+R41533:41536 LF.Poly Exercises.Church zero def
+R41540:41542 LF.Poly Exercises.Church one def
+def 41589:41593 Exercises.Church scc_2
+R41604:41606 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41597:41599 LF.Poly Exercises.Church scc def
+R41601:41603 LF.Poly Exercises.Church one def
+R41607:41609 LF.Poly Exercises.Church two def
+def 41656:41660 Exercises.Church scc_3
+R41671:41673 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41664:41666 LF.Poly Exercises.Church scc def
+R41668:41670 LF.Poly Exercises.Church two def
+R41674:41678 LF.Poly Exercises.Church three def
+def 42143:42146 Exercises.Church plus
+R42155:42158 LF.Poly Exercises.Church cnat def
+binder 42149:42149 <> n:244
+binder 42151:42151 <> m:245
+R42163:42166 LF.Poly Exercises.Church cnat def
+binder 42179:42179 <> X:246
+R42195:42198 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R42194:42194 LF.Poly <> X:246 var
+R42199:42199 LF.Poly <> X:246 var
+binder 42190:42190 <> f:247
+R42207:42207 LF.Poly <> X:246 var
+binder 42203:42203 <> x:248
+R42213:42213 LF.Poly <> n:244 var
+R42215:42215 LF.Poly <> X:246 var
+R42217:42217 LF.Poly <> f:247 var
+R42220:42220 LF.Poly <> m:245 var
+R42222:42222 LF.Poly <> X:246 var
+R42224:42224 LF.Poly <> f:247 var
+R42226:42226 LF.Poly <> x:248 var
+def 42239:42244 Exercises.Church plus_1
+R42261:42263 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42248:42251 LF.Poly Exercises.Church plus def
+R42253:42256 LF.Poly Exercises.Church zero def
+R42258:42260 LF.Poly Exercises.Church one def
+R42264:42266 LF.Poly Exercises.Church one def
+def 42312:42317 Exercises.Church plus_2
+R42335:42337 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42321:42324 LF.Poly Exercises.Church plus def
+R42326:42328 LF.Poly Exercises.Church two def
+R42330:42334 LF.Poly Exercises.Church three def
+R42338:42341 LF.Poly Exercises.Church plus def
+R42343:42347 LF.Poly Exercises.Church three def
+R42349:42351 LF.Poly Exercises.Church two def
+def 42397:42402 Exercises.Church plus_3
+R42433:42435 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42408:42411 LF.Poly Exercises.Church plus def
+R42414:42417 LF.Poly Exercises.Church plus def
+R42419:42421 LF.Poly Exercises.Church two def
+R42423:42425 LF.Poly Exercises.Church two def
+R42428:42432 LF.Poly Exercises.Church three def
+R42436:42439 LF.Poly Exercises.Church plus def
+R42441:42443 LF.Poly Exercises.Church one def
+R42446:42449 LF.Poly Exercises.Church plus def
+R42451:42455 LF.Poly Exercises.Church three def
+R42457:42461 LF.Poly Exercises.Church three def
+def 43022:43025 Exercises.Church mult
+R43034:43037 LF.Poly Exercises.Church cnat def
+binder 43028:43028 <> n:249
+binder 43030:43030 <> m:250
+R43042:43045 LF.Poly Exercises.Church cnat def
+binder 43057:43057 <> X:251
+R43073:43076 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R43072:43072 LF.Poly <> X:251 var
+R43077:43077 LF.Poly <> X:251 var
+binder 43068:43068 <> f:252
+R43085:43085 LF.Poly <> X:251 var
+binder 43081:43081 <> x:253
+R43091:43091 LF.Poly <> n:249 var
+R43093:43093 LF.Poly <> X:251 var
+R43096:43096 LF.Poly <> m:250 var
+R43098:43098 LF.Poly <> X:251 var
+R43100:43100 LF.Poly <> f:252 var
+R43103:43103 LF.Poly <> x:253 var
+def 43115:43120 Exercises.Church mult_1
+R43136:43138 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43124:43127 LF.Poly Exercises.Church mult def
+R43129:43131 LF.Poly Exercises.Church one def
+R43133:43135 LF.Poly Exercises.Church one def
+R43139:43141 LF.Poly Exercises.Church one def
+def 43187:43192 Exercises.Church mult_2
+R43224:43226 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43196:43199 LF.Poly Exercises.Church mult def
+R43201:43204 LF.Poly Exercises.Church zero def
+R43207:43210 LF.Poly Exercises.Church plus def
+R43212:43216 LF.Poly Exercises.Church three def
+R43218:43222 LF.Poly Exercises.Church three def
+R43227:43230 LF.Poly Exercises.Church zero def
+def 43276:43281 Exercises.Church mult_3
+R43299:43301 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43285:43288 LF.Poly Exercises.Church mult def
+R43290:43292 LF.Poly Exercises.Church two def
+R43294:43298 LF.Poly Exercises.Church three def
+R43302:43305 LF.Poly Exercises.Church plus def
+R43307:43311 LF.Poly Exercises.Church three def
+R43313:43317 LF.Poly Exercises.Church three def
+def 43722:43724 Exercises.Church exp
+R43733:43736 LF.Poly Exercises.Church cnat def
+binder 43727:43727 <> n:254
+binder 43729:43729 <> m:255
+R43741:43744 LF.Poly Exercises.Church cnat def
+binder 43756:43756 <> X:256
+R43772:43775 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R43771:43771 LF.Poly <> X:256 var
+R43776:43776 LF.Poly <> X:256 var
+binder 43767:43767 <> f:257
+R43784:43784 LF.Poly <> X:256 var
+binder 43780:43780 <> x:258
+R43790:43790 LF.Poly <> m:255 var
+R43794:43797 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R43793:43793 LF.Poly <> X:256 var
+R43798:43798 LF.Poly <> X:256 var
+R43802:43802 LF.Poly <> n:254 var
+R43804:43804 LF.Poly <> X:256 var
+R43807:43807 LF.Poly <> f:257 var
+R43809:43809 LF.Poly <> x:258 var
+def 43821:43825 Exercises.Church exp_1
+R43840:43842 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43829:43831 LF.Poly Exercises.Church exp def
+R43833:43835 LF.Poly Exercises.Church two def
+R43837:43839 LF.Poly Exercises.Church two def
+R43843:43846 LF.Poly Exercises.Church plus def
+R43848:43850 LF.Poly Exercises.Church two def
+R43852:43854 LF.Poly Exercises.Church two def
+def 43900:43904 Exercises.Church exp_2
+R43922:43924 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43908:43910 LF.Poly Exercises.Church exp def
+R43912:43916 LF.Poly Exercises.Church three def
+R43918:43921 LF.Poly Exercises.Church zero def
+R43925:43927 LF.Poly Exercises.Church one def
+def 43973:43977 Exercises.Church exp_3
+R43994:43996 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43981:43983 LF.Poly Exercises.Church exp def
+R43985:43989 LF.Poly Exercises.Church three def
+R43991:43993 LF.Poly Exercises.Church two def
+R43997:44000 LF.Poly Exercises.Church plus def
+R44003:44006 LF.Poly Exercises.Church mult def
+R44008:44010 LF.Poly Exercises.Church two def
+R44013:44016 LF.Poly Exercises.Church mult def
+R44018:44020 LF.Poly Exercises.Church two def
+R44022:44024 LF.Poly Exercises.Church two def
+R44028:44030 LF.Poly Exercises.Church one def
+R44083:44088 LF.Poly Exercises.Church <> mod
+R44095:44103 LF.Poly Exercises <> mod

@@ -1,0 +1,1374 @@
+DIGEST 58edac2a9e0b744749885bed5578088e
+FLF.Lists
+R69:77 LF.Induction <> <> lib
+mod 87:93 <> NatList
+ind 416:422 NatList natprod
+constr 438:441 NatList pair
+R452:454 Coq.Init.Datatypes <> nat ind
+binder 444:445 <> n1:3
+binder 447:448 <> n2:4
+scheme 416:422 NatList natprod_rect
+scheme 416:422 NatList natprod_ind
+scheme 416:422 NatList natprod_rec
+scheme 416:422 NatList natprod_sind
+R648:654 LF.Lists NatList natprod ind
+R636:639 LF.Lists NatList pair constr
+def 789:791 NatList fst
+R798:804 LF.Lists NatList natprod ind
+binder 794:794 <> p:5
+R809:811 Coq.Init.Datatypes <> nat ind
+R824:824 LF.Lists <> p:5 var
+R835:838 LF.Lists NatList pair constr
+def 868:870 NatList snd
+R877:883 LF.Lists NatList natprod ind
+binder 873:873 <> p:7
+R888:890 Coq.Init.Datatypes <> nat ind
+R903:903 LF.Lists <> p:7 var
+R914:917 LF.Lists NatList pair constr
+R945:947 LF.Lists NatList fst def
+R950:953 LF.Lists NatList pair constr
+R1240:1243 LF.Lists NatList pair constr
+not 1224:1224 NatList :::'('_x_','_x_')'
+R1346:1348 LF.Lists NatList fst def
+R1350:1350 LF.Lists NatList :::'('_x_','_x_')' not
+R1352:1352 LF.Lists NatList :::'('_x_','_x_')' not
+R1354:1354 LF.Lists NatList :::'('_x_','_x_')' not
+def 1370:1373 NatList fst'
+R1380:1386 LF.Lists NatList natprod ind
+binder 1376:1376 <> p:9
+R1391:1393 Coq.Init.Datatypes <> nat ind
+R1406:1406 LF.Lists <> p:9 var
+R1417:1417 LF.Lists NatList :::'('_x_','_x_')' not
+R1419:1419 LF.Lists NatList :::'('_x_','_x_')' not
+R1421:1421 LF.Lists NatList :::'('_x_','_x_')' not
+def 1447:1450 NatList snd'
+R1457:1463 LF.Lists NatList natprod ind
+binder 1453:1453 <> p:11
+R1468:1470 Coq.Init.Datatypes <> nat ind
+R1483:1483 LF.Lists <> p:11 var
+R1494:1494 LF.Lists NatList :::'('_x_','_x_')' not
+R1496:1496 LF.Lists NatList :::'('_x_','_x_')' not
+R1498:1498 LF.Lists NatList :::'('_x_','_x_')' not
+def 1524:1532 NatList swap_pair
+R1539:1545 LF.Lists NatList natprod ind
+binder 1535:1535 <> p:13
+R1550:1556 LF.Lists NatList natprod ind
+R1569:1569 LF.Lists <> p:13 var
+R1580:1580 LF.Lists NatList :::'('_x_','_x_')' not
+R1582:1582 LF.Lists NatList :::'('_x_','_x_')' not
+R1584:1584 LF.Lists NatList :::'('_x_','_x_')' not
+R1589:1589 LF.Lists NatList :::'('_x_','_x_')' not
+R1591:1591 LF.Lists NatList :::'('_x_','_x_')' not
+R1593:1593 LF.Lists NatList :::'('_x_','_x_')' not
+prf 2943:2961 NatList surjective_pairing'
+R2979:2981 Coq.Init.Datatypes <> nat ind
+binder 2973:2973 <> n:15
+binder 2975:2975 <> m:16
+R2992:2994 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2987:2987 LF.Lists NatList :::'('_x_','_x_')' not
+R2989:2989 LF.Lists NatList :::'('_x_','_x_')' not
+R2991:2991 LF.Lists NatList :::'('_x_','_x_')' not
+R2988:2988 LF.Lists <> n:15 var
+R2990:2990 LF.Lists <> m:16 var
+R2995:2995 LF.Lists NatList :::'('_x_','_x_')' not
+R3005:3006 LF.Lists NatList :::'('_x_','_x_')' not
+R3016:3016 LF.Lists NatList :::'('_x_','_x_')' not
+R2996:2998 LF.Lists NatList fst def
+R3000:3000 LF.Lists NatList :::'('_x_','_x_')' not
+R3002:3002 LF.Lists NatList :::'('_x_','_x_')' not
+R3004:3004 LF.Lists NatList :::'('_x_','_x_')' not
+R3001:3001 LF.Lists <> n:15 var
+R3003:3003 LF.Lists <> m:16 var
+R3007:3009 LF.Lists NatList snd def
+R3011:3011 LF.Lists NatList :::'('_x_','_x_')' not
+R3013:3013 LF.Lists NatList :::'('_x_','_x_')' not
+R3015:3015 LF.Lists NatList :::'('_x_','_x_')' not
+R3012:3012 LF.Lists <> n:15 var
+R3014:3014 LF.Lists <> m:16 var
+prf 3149:3172 NatList surjective_pairing_stuck
+R3188:3194 LF.Lists NatList natprod ind
+binder 3184:3184 <> p:17
+R3201:3203 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3200:3200 LF.Lists <> p:17 var
+R3204:3204 LF.Lists NatList :::'('_x_','_x_')' not
+R3210:3211 LF.Lists NatList :::'('_x_','_x_')' not
+R3217:3217 LF.Lists NatList :::'('_x_','_x_')' not
+R3205:3207 LF.Lists NatList fst def
+R3209:3209 LF.Lists <> p:17 var
+R3212:3214 LF.Lists NatList snd def
+R3216:3216 LF.Lists <> p:17 var
+prf 3446:3463 NatList surjective_pairing
+R3479:3485 LF.Lists NatList natprod ind
+binder 3475:3475 <> p:18
+R3492:3494 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3491:3491 LF.Lists <> p:18 var
+R3495:3495 LF.Lists NatList :::'('_x_','_x_')' not
+R3501:3502 LF.Lists NatList :::'('_x_','_x_')' not
+R3508:3508 LF.Lists NatList :::'('_x_','_x_')' not
+R3496:3498 LF.Lists NatList fst def
+R3500:3500 LF.Lists <> p:18 var
+R3503:3505 LF.Lists NatList snd def
+R3507:3507 LF.Lists <> p:18 var
+prf 3870:3884 NatList snd_fst_is_swap
+R3900:3906 LF.Lists NatList natprod ind
+binder 3896:3896 <> p:19
+R3926:3928 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3912:3912 LF.Lists NatList :::'('_x_','_x_')' not
+R3918:3919 LF.Lists NatList :::'('_x_','_x_')' not
+R3925:3925 LF.Lists NatList :::'('_x_','_x_')' not
+R3913:3915 LF.Lists NatList snd def
+R3917:3917 LF.Lists <> p:19 var
+R3920:3922 LF.Lists NatList fst def
+R3924:3924 LF.Lists <> p:19 var
+R3929:3937 LF.Lists NatList swap_pair def
+R3939:3939 LF.Lists <> p:19 var
+prf 4093:4107 NatList fst_swap_is_snd
+R4123:4129 LF.Lists NatList natprod ind
+binder 4119:4119 <> p:20
+R4152:4154 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4135:4137 LF.Lists NatList fst def
+R4140:4148 LF.Lists NatList swap_pair def
+R4150:4150 LF.Lists <> p:20 var
+R4155:4157 LF.Lists NatList snd def
+R4159:4159 LF.Lists <> p:20 var
+ind 4538:4544 NatList natlist
+constr 4560:4562 NatList nil
+constr 4568:4571 NatList cons
+R4578:4580 Coq.Init.Datatypes <> nat ind
+binder 4574:4574 <> n:23
+R4588:4594 LF.Lists <> natlist:21 ind
+binder 4584:4584 <> l:24
+scheme 4538:4544 NatList natlist_rect
+scheme 4538:4544 NatList natlist_ind
+scheme 4538:4544 NatList natlist_rec
+scheme 4538:4544 NatList natlist_sind
+def 4661:4666 NatList mylist
+R4671:4674 LF.Lists NatList cons constr
+R4679:4682 LF.Lists NatList cons constr
+R4687:4690 LF.Lists NatList cons constr
+R4694:4696 LF.Lists NatList nil constr
+R4958:4961 LF.Lists NatList cons constr
+not 4945:4945 NatList :::x_'::'_x
+R5043:5045 LF.Lists NatList nil constr
+not 5034:5034 NatList :::'['_']'
+R5078:5081 LF.Lists NatList cons constr
+R5089:5092 LF.Lists NatList cons constr
+R5096:5098 LF.Lists NatList nil constr
+not 5057:5057 NatList :::'['_x_';'_'..'_';'_x_']'
+def 5472:5478 NatList mylist1
+R5484:5488 LF.Lists NatList :::x_'::'_x not
+R5504:5504 LF.Lists NatList :::x_'::'_x not
+R5490:5494 LF.Lists NatList :::x_'::'_x not
+R5503:5503 LF.Lists NatList :::x_'::'_x not
+R5496:5499 LF.Lists NatList :::x_'::'_x not
+R5500:5502 LF.Lists NatList nil constr
+def 5518:5524 NatList mylist2
+R5530:5533 LF.Lists NatList :::x_'::'_x not
+R5535:5538 LF.Lists NatList :::x_'::'_x not
+R5540:5543 LF.Lists NatList :::x_'::'_x not
+R5544:5546 LF.Lists NatList nil constr
+def 5560:5566 NatList mylist3
+R5571:5571 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R5573:5573 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R5575:5575 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R5577:5577 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 7170:7175 NatList repeat
+R7188:7190 Coq.Init.Datatypes <> nat ind
+binder 7178:7178 <> n:25
+binder 7180:7184 <> count:26
+R7195:7201 LF.Lists NatList natlist ind
+R7214:7218 LF.Lists <> count:26 var
+R7229:7229 Coq.Init.Datatypes <> O constr
+R7234:7236 LF.Lists NatList nil constr
+R7242:7242 Coq.Init.Datatypes <> S constr
+R7255:7259 LF.Lists NatList :::x_'::'_x not
+R7275:7275 LF.Lists NatList :::x_'::'_x not
+R7254:7254 LF.Lists <> n:25 var
+R7260:7265 LF.Lists <> repeat:27 def
+R7267:7267 LF.Lists <> n:25 var
+def 7448:7453 NatList length
+R7458:7464 LF.Lists NatList natlist ind
+binder 7456:7456 <> l:29
+R7469:7471 Coq.Init.Datatypes <> nat ind
+R7484:7484 LF.Lists <> l:29 var
+R7495:7497 LF.Lists NatList nil constr
+R7502:7502 Coq.Init.Datatypes <> O constr
+R7509:7512 LF.Lists NatList :::x_'::'_x not
+R7518:7518 Coq.Init.Datatypes <> S constr
+R7521:7526 LF.Lists <> length:30 def
+def 7700:7702 NatList app
+R7713:7719 LF.Lists NatList natlist ind
+binder 7705:7706 <> l1:32
+binder 7708:7709 <> l2:33
+R7724:7730 LF.Lists NatList natlist ind
+R7743:7744 LF.Lists <> l1:32 var
+R7755:7757 LF.Lists NatList nil constr
+R7765:7766 LF.Lists <> l2:33 var
+R7773:7776 LF.Lists NatList :::x_'::'_x not
+R7783:7787 LF.Lists NatList :::x_'::'_x not
+R7796:7796 LF.Lists NatList :::x_'::'_x not
+R7788:7790 LF.Lists <> app:34 def
+R7794:7795 LF.Lists <> l2:33 var
+R7935:7937 LF.Lists NatList app def
+not 7922:7922 NatList :::x_'++'_x
+def 8010:8018 NatList test_app1
+R8049:8051 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8040:8043 LF.Lists NatList :::x_'++'_x not
+R8033:8033 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8035:8035 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8037:8037 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8039:8039 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8044:8044 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8046:8046 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8048:8048 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8052:8052 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8054:8054 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8056:8056 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8058:8058 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8060:8060 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8062:8062 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 8098:8106 NatList test_app2
+R8133:8135 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8124:8127 LF.Lists NatList :::x_'++'_x not
+R8121:8123 LF.Lists NatList nil constr
+R8128:8128 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8130:8130 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8132:8132 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8136:8136 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8138:8138 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8140:8140 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 8176:8184 NatList test_app3
+R8213:8215 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8206:8209 LF.Lists NatList :::x_'++'_x not
+R8199:8199 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8201:8201 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8203:8203 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8205:8205 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8210:8212 LF.Lists NatList nil constr
+R8216:8216 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8218:8218 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8220:8220 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8222:8222 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 8675:8676 NatList hd
+R8689:8691 Coq.Init.Datatypes <> nat ind
+binder 8679:8685 <> default:36
+R8699:8705 LF.Lists NatList natlist ind
+binder 8695:8695 <> l:37
+R8710:8712 Coq.Init.Datatypes <> nat ind
+R8725:8725 LF.Lists <> l:37 var
+R8736:8738 LF.Lists NatList nil constr
+R8743:8749 LF.Lists <> default:36 var
+R8756:8759 LF.Lists NatList :::x_'::'_x not
+def 8786:8787 NatList tl
+R8794:8800 LF.Lists NatList natlist ind
+binder 8790:8790 <> l:39
+R8805:8811 LF.Lists NatList natlist ind
+R8824:8824 LF.Lists <> l:39 var
+R8835:8837 LF.Lists NatList nil constr
+R8842:8844 LF.Lists NatList nil constr
+R8851:8854 LF.Lists NatList :::x_'::'_x not
+def 8878:8885 NatList test_hd1
+R8912:8914 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8900:8901 LF.Lists NatList hd def
+R8905:8905 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8907:8907 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8909:8909 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R8911:8911 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 8951:8958 NatList test_hd2
+R8980:8982 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8973:8974 LF.Lists NatList hd def
+R8978:8979 LF.Lists NatList :::'['_']' not
+def 9019:9025 NatList test_tl
+R9051:9053 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9041:9042 LF.Lists NatList tl def
+R9044:9044 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9046:9046 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9048:9048 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9050:9050 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9054:9054 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9056:9056 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9058:9058 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 9429:9436 NatList nonzeros
+R9441:9447 LF.Lists NatList natlist ind
+binder 9439:9439 <> l:41
+R9452:9458 LF.Lists NatList natlist ind
+R9470:9470 LF.Lists <> l:41 var
+R9480:9481 LF.Lists NatList :::'['_']' not
+R9486:9487 LF.Lists NatList :::'['_']' not
+R9494:9497 LF.Lists NatList :::x_'::'_x not
+R9507:9510 LF.Basics <> ::nat_scope:x_'=?'_x not
+R9535:9537 LF.Lists NatList :::x_'::'_x not
+R9538:9545 LF.Lists <> nonzeros:42 def
+R9518:9525 LF.Lists <> nonzeros:42 def
+def 9566:9578 NatList test_nonzeros
+R9607:9609 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9583:9590 LF.Lists NatList nonzeros def
+R9592:9592 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9594:9594 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9596:9596 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9598:9598 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9600:9600 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9602:9602 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9604:9604 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9606:9606 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9610:9610 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9612:9612 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9614:9614 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9616:9616 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 9656:9665 NatList oddmembers
+R9670:9676 LF.Lists NatList natlist ind
+binder 9668:9668 <> l:44
+R9681:9687 LF.Lists NatList natlist ind
+R9700:9700 LF.Lists <> l:44 var
+R9711:9712 LF.Lists NatList :::'['_']' not
+R9717:9718 LF.Lists NatList :::'['_']' not
+R9725:9728 LF.Lists NatList :::x_'::'_x not
+R9737:9743 Coq.Init.Nat <> odd def
+R9775:9784 LF.Lists <> oddmembers:45 def
+R9753:9756 LF.Lists NatList :::x_'::'_x not
+R9757:9766 LF.Lists <> oddmembers:45 def
+def 9804:9818 NatList test_oddmembers
+R9849:9851 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9823:9832 LF.Lists NatList oddmembers def
+R9834:9834 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9836:9836 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9838:9838 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9840:9840 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9842:9842 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9844:9844 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9846:9846 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9848:9848 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9852:9852 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9854:9854 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R9856:9856 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 10224:10238 NatList countoddmembers
+R10243:10249 LF.Lists NatList natlist ind
+binder 10241:10241 <> l:47
+R10254:10256 Coq.Init.Datatypes <> nat ind
+R10263:10268 LF.Lists NatList length def
+R10271:10280 LF.Lists NatList oddmembers def
+R10282:10282 LF.Lists <> l:47 var
+def 10295:10315 NatList test_countoddmembers1
+R10349:10351 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10320:10334 LF.Lists NatList countoddmembers def
+R10336:10336 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10338:10338 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10340:10340 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10342:10342 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10344:10344 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10346:10346 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10348:10348 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 10391:10411 NatList test_countoddmembers2
+R10439:10441 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10416:10430 LF.Lists NatList countoddmembers def
+R10432:10432 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10434:10434 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10436:10436 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R10438:10438 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 10481:10501 NatList test_countoddmembers3
+R10525:10527 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10506:10520 LF.Lists NatList countoddmembers def
+R10522:10524 LF.Lists NatList nil constr
+def 11223:11231 NatList alternate
+R11242:11248 LF.Lists NatList natlist ind
+binder 11234:11235 <> l1:48
+binder 11237:11238 <> l2:49
+R11253:11259 LF.Lists NatList natlist ind
+R11272:11273 LF.Lists <> l1:48 var
+R11284:11285 LF.Lists NatList :::'['_']' not
+R11290:11291 LF.Lists <> l2:49 var
+R11309:11312 LF.Lists NatList :::x_'::'_x not
+R11331:11332 LF.Lists <> l2:49 var
+R11347:11348 LF.Lists NatList :::'['_']' not
+R11353:11354 LF.Lists <> l1:48 var
+R11366:11369 LF.Lists NatList :::x_'::'_x not
+R11378:11381 LF.Lists NatList :::x_'::'_x not
+R11384:11387 LF.Lists NatList :::x_'::'_x not
+R11388:11396 LF.Lists <> alternate:50 def
+def 11431:11445 NatList test_alternate1
+R11475:11477 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11450:11458 LF.Lists NatList alternate def
+R11460:11460 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11462:11462 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11464:11464 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11466:11466 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11468:11468 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11470:11470 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11472:11472 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11474:11474 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11478:11478 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11480:11480 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11482:11482 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11484:11484 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11486:11486 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11488:11488 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11490:11490 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 11529:11543 NatList test_alternate2
+R11569:11571 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11548:11556 LF.Lists NatList alternate def
+R11558:11558 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11560:11560 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11562:11562 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11564:11564 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11566:11566 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11568:11568 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11572:11572 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11574:11574 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11576:11576 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11578:11578 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11580:11580 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 11620:11634 NatList test_alternate3
+R11660:11662 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11639:11647 LF.Lists NatList alternate def
+R11649:11649 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11651:11651 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11653:11653 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11655:11655 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11657:11657 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11659:11659 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11663:11663 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11665:11665 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11667:11667 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11669:11669 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11671:11671 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 11711:11725 NatList test_alternate4
+R11750:11752 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11730:11738 LF.Lists NatList alternate def
+R11740:11741 LF.Lists NatList :::'['_']' not
+R11743:11743 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11746:11746 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11749:11749 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11753:11753 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11756:11756 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R11759:11759 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 12099:12101 NatList bag
+R12106:12112 LF.Lists NatList natlist ind
+def 12309:12313 NatList count
+R12320:12322 Coq.Init.Datatypes <> nat ind
+binder 12316:12316 <> v:53
+R12330:12332 LF.Lists NatList bag def
+binder 12326:12326 <> s:54
+R12337:12339 Coq.Init.Datatypes <> nat ind
+R12352:12352 LF.Lists <> s:54 var
+R12363:12364 LF.Lists NatList :::'['_']' not
+R12376:12379 LF.Lists NatList :::x_'::'_x not
+R12388:12390 LF.Basics <> eqb def
+R12394:12394 LF.Lists <> v:53 var
+R12420:12424 LF.Lists <> count:55 def
+R12426:12426 LF.Lists <> v:53 var
+R12402:12404 LF.Basics <> ::nat_scope:x_'+'_x not
+R12405:12409 LF.Lists <> count:55 def
+R12411:12411 LF.Lists <> v:53 var
+def 12508:12518 NatList test_count1
+R12555:12557 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12534:12538 LF.Lists NatList count def
+R12542:12542 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12544:12544 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12546:12546 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12548:12548 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12550:12550 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12552:12552 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12554:12554 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 12595:12605 NatList test_count2
+R12642:12644 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12621:12625 LF.Lists NatList count def
+R12629:12629 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12631:12631 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12633:12633 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12635:12635 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12637:12637 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12639:12639 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R12641:12641 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 13163:13165 NatList sum
+R13172:13175 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13169:13171 LF.Lists NatList bag def
+R13179:13182 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13176:13178 LF.Lists NatList bag def
+R13183:13185 LF.Lists NatList bag def
+R13190:13192 LF.Lists NatList app def
+def 13205:13213 NatList test_sum1
+R13258:13260 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13229:13233 LF.Lists NatList count def
+R13238:13240 LF.Lists NatList sum def
+R13242:13242 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13244:13244 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13246:13246 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13248:13248 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13250:13250 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13252:13252 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13254:13254 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13256:13256 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 13302:13304 NatList add
+R13311:13313 Coq.Init.Datatypes <> nat ind
+binder 13307:13307 <> v:57
+R13321:13323 LF.Lists NatList bag def
+binder 13317:13317 <> s:58
+R13328:13330 LF.Lists NatList bag def
+R13336:13339 LF.Lists NatList :::x_'::'_x not
+R13335:13335 LF.Lists <> v:57 var
+R13340:13340 LF.Lists <> s:58 var
+def 13353:13361 NatList test_add1
+R13402:13404 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13379:13383 LF.Lists NatList count def
+R13388:13390 LF.Lists NatList add def
+R13394:13394 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13396:13396 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13398:13398 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13400:13400 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 13443:13451 NatList test_add2
+R13492:13494 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13469:13473 LF.Lists NatList count def
+R13478:13480 LF.Lists NatList add def
+R13484:13484 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13486:13486 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13488:13488 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13490:13490 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 13535:13540 NatList member
+R13547:13549 Coq.Init.Datatypes <> nat ind
+binder 13543:13543 <> v:59
+R13557:13559 LF.Lists NatList bag def
+binder 13553:13553 <> s:60
+R13564:13567 LF.Basics <> bool ind
+R13580:13580 LF.Lists <> s:60 var
+R13591:13592 LF.Lists NatList :::'['_']' not
+R13597:13601 LF.Basics <> false constr
+R13608:13611 LF.Lists NatList :::x_'::'_x not
+R13622:13625 LF.Basics <> ::nat_scope:x_'=?'_x not
+R13626:13626 LF.Lists <> v:59 var
+R13643:13648 LF.Lists <> member:61 def
+R13650:13650 LF.Lists <> v:59 var
+R13633:13636 LF.Basics <> true constr
+def 13671:13682 NatList test_member1
+R13713:13715 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13697:13702 LF.Lists NatList member def
+R13706:13706 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13708:13708 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13710:13710 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13712:13712 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13716:13719 LF.Basics <> true constr
+def 13757:13768 NatList test_member2
+R13799:13801 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13783:13788 LF.Lists NatList member def
+R13792:13792 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13794:13794 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13796:13796 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13798:13798 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R13802:13806 LF.Basics <> false constr
+def 14273:14282 NatList remove_one
+R14289:14291 Coq.Init.Datatypes <> nat ind
+binder 14285:14285 <> v:63
+R14299:14301 LF.Lists NatList bag def
+binder 14295:14295 <> s:64
+R14306:14308 LF.Lists NatList bag def
+R14321:14321 LF.Lists <> s:64 var
+R14331:14332 LF.Lists NatList :::'['_']' not
+R14337:14338 LF.Lists NatList :::'['_']' not
+R14344:14347 LF.Lists NatList :::x_'::'_x not
+R14358:14361 LF.Basics <> ::nat_scope:x_'=?'_x not
+R14362:14362 LF.Lists <> v:63 var
+R14378:14381 LF.Lists NatList :::x_'::'_x not
+R14382:14391 LF.Lists <> remove_one:65 def
+R14393:14393 LF.Lists <> v:63 var
+def 14414:14429 NatList test_remove_one1
+R14468:14470 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14434:14438 LF.Lists NatList count def
+R14443:14452 LF.Lists NatList remove_one def
+R14456:14456 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14458:14458 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14460:14460 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14462:14462 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14464:14464 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14466:14466 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 14510:14525 NatList test_remove_one2
+R14562:14564 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14530:14534 LF.Lists NatList count def
+R14539:14548 LF.Lists NatList remove_one def
+R14552:14552 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14554:14554 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14556:14556 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14558:14558 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14560:14560 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 14604:14619 NatList test_remove_one3
+R14660:14662 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14624:14628 LF.Lists NatList count def
+R14633:14642 LF.Lists NatList remove_one def
+R14646:14646 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14648:14648 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14650:14650 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14652:14652 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14654:14654 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14656:14656 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14658:14658 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 14702:14717 NatList test_remove_one4
+R14760:14762 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14722:14726 LF.Lists NatList count def
+R14731:14740 LF.Lists NatList remove_one def
+R14744:14744 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14746:14746 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14748:14748 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14750:14750 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14752:14752 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14754:14754 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14756:14756 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14758:14758 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 14803:14812 NatList remove_all
+R14817:14819 Coq.Init.Datatypes <> nat ind
+binder 14815:14815 <> v:67
+R14825:14827 LF.Lists NatList bag def
+binder 14823:14823 <> s:68
+R14832:14834 LF.Lists NatList bag def
+R14845:14845 LF.Lists <> s:68 var
+R14856:14857 LF.Lists NatList :::'['_']' not
+R14862:14863 LF.Lists NatList :::'['_']' not
+R14870:14873 LF.Lists NatList :::x_'::'_x not
+R14884:14887 LF.Basics <> ::nat_scope:x_'=?'_x not
+R14888:14888 LF.Lists <> v:67 var
+R14917:14920 LF.Lists NatList :::x_'::'_x not
+R14921:14930 LF.Lists <> remove_all:69 def
+R14932:14932 LF.Lists <> v:67 var
+R14895:14904 LF.Lists <> remove_all:69 def
+R14906:14906 LF.Lists <> v:67 var
+def 14953:14968 NatList test_remove_all1
+R15006:15008 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14972:14976 LF.Lists NatList count def
+R14981:14990 LF.Lists NatList remove_all def
+R14994:14994 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14996:14996 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R14998:14998 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15000:15000 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15002:15002 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15004:15004 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 15045:15060 NatList test_remove_all2
+R15096:15098 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15064:15068 LF.Lists NatList count def
+R15073:15082 LF.Lists NatList remove_all def
+R15086:15086 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15088:15088 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15090:15090 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15092:15092 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15094:15094 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 15135:15150 NatList test_remove_all3
+R15190:15192 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15154:15158 LF.Lists NatList count def
+R15163:15172 LF.Lists NatList remove_all def
+R15176:15176 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15178:15178 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15180:15180 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15182:15182 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15184:15184 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15186:15186 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15188:15188 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 15229:15244 NatList test_remove_all4
+R15292:15294 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15248:15252 LF.Lists NatList count def
+R15257:15266 LF.Lists NatList remove_all def
+R15270:15270 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15272:15272 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15274:15274 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15276:15276 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15278:15278 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15280:15280 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15282:15282 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15284:15284 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15286:15286 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15288:15288 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15290:15290 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 15333:15340 NatList included
+R15348:15350 LF.Lists NatList bag def
+binder 15343:15344 <> s1:71
+R15359:15361 LF.Lists NatList bag def
+binder 15354:15355 <> s2:72
+R15366:15369 LF.Basics <> bool ind
+R15383:15384 LF.Lists <> s1:71 var
+R15395:15396 LF.Lists NatList :::'['_']' not
+R15401:15404 LF.Basics <> true constr
+R15411:15414 LF.Lists NatList :::x_'::'_x not
+R15434:15438 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R15424:15428 LF.Lists NatList count def
+R15432:15433 LF.Lists <> s1:71 var
+R15439:15443 LF.Lists NatList count def
+R15447:15448 LF.Lists <> s2:72 var
+R15475:15479 LF.Basics <> false constr
+R15455:15462 LF.Lists <> included:73 def
+R15467:15468 LF.Lists <> s2:72 var
+def 15497:15510 NatList test_included1
+R15550:15552 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15526:15533 LF.Lists NatList included def
+R15535:15535 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15537:15537 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15539:15539 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15541:15541 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15543:15543 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15545:15545 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15547:15547 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15549:15549 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15553:15556 LF.Basics <> true constr
+def 15592:15605 NatList test_included2
+R15647:15649 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15621:15628 LF.Lists NatList included def
+R15630:15630 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15632:15632 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15634:15634 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15636:15636 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15638:15638 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15640:15640 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15642:15642 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15644:15644 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15646:15646 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R15650:15654 LF.Basics <> false constr
+prf 15897:15909 NatList add_inc_count
+R15925:15927 Coq.Init.Datatypes <> nat ind
+binder 15921:15921 <> v:75
+R15935:15937 LF.Lists NatList bag def
+binder 15931:15931 <> s:76
+R15960:15962 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15943:15947 LF.Lists NatList count def
+R15949:15949 LF.Lists <> v:75 var
+R15952:15954 LF.Lists NatList add def
+R15956:15956 LF.Lists <> v:75 var
+R15958:15958 LF.Lists <> s:76 var
+R15964:15966 LF.Basics <> ::nat_scope:x_'+'_x not
+R15967:15971 LF.Lists NatList count def
+R15973:15973 LF.Lists <> v:75 var
+R15975:15975 LF.Lists <> s:76 var
+R16018:16025 LF.Induction <> eqb_refl thm
+R16018:16025 LF.Induction <> eqb_refl thm
+R16018:16025 LF.Induction <> eqb_refl thm
+def 16102:16131 NatList manual_grade_for_add_inc_count
+R16135:16140 Coq.Init.Datatypes <> option ind
+R16146:16146 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R16143:16145 Coq.Init.Datatypes <> nat ind
+R16147:16152 Coq.Strings.String <> string ind
+R16158:16161 Coq.Init.Datatypes <> None constr
+prf 16511:16517 NatList nil_app
+R16532:16538 LF.Lists NatList natlist ind
+binder 16528:16528 <> l:77
+R16550:16552 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16545:16548 LF.Lists NatList :::x_'++'_x not
+R16543:16544 LF.Lists NatList :::'['_']' not
+R16549:16549 LF.Lists <> l:77 var
+R16553:16553 LF.Lists <> l:77 var
+prf 16955:16968 NatList tl_length_pred
+R16981:16987 LF.Lists NatList natlist ind
+binder 16979:16979 <> l:78
+R17007:17009 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16992:16995 Coq.Init.Peano <> pred abbrev
+R16998:17003 LF.Lists NatList length def
+R17005:17005 LF.Lists <> l:78 var
+R17010:17015 LF.Lists NatList length def
+R17018:17019 LF.Lists NatList tl def
+R17021:17021 LF.Lists <> l:78 var
+prf 19660:19668 NatList app_assoc
+R19690:19696 LF.Lists NatList natlist ind
+binder 19679:19680 <> l1:79
+binder 19682:19683 <> l2:80
+binder 19685:19686 <> l3:81
+R19717:19719 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19701:19701 LF.Lists NatList :::x_'++'_x not
+R19710:19714 LF.Lists NatList :::x_'++'_x not
+R19704:19707 LF.Lists NatList :::x_'++'_x not
+R19702:19703 LF.Lists <> l1:79 var
+R19708:19709 LF.Lists <> l2:80 var
+R19715:19716 LF.Lists <> l3:81 var
+R19722:19726 LF.Lists NatList :::x_'++'_x not
+R19735:19735 LF.Lists NatList :::x_'++'_x not
+R19720:19721 LF.Lists <> l1:79 var
+R19729:19732 LF.Lists NatList :::x_'++'_x not
+R19727:19728 LF.Lists <> l2:80 var
+R19733:19734 LF.Lists <> l3:81 var
+prf 21934:21955 NatList repeat_double_firsttry
+R21971:21973 Coq.Init.Datatypes <> nat ind
+binder 21966:21966 <> c:82
+binder 21968:21968 <> n:83
+R22002:22004 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21988:21991 LF.Lists NatList :::x_'++'_x not
+R21978:21983 LF.Lists NatList repeat def
+R21985:21985 LF.Lists <> n:83 var
+R21987:21987 LF.Lists <> c:82 var
+R21992:21997 LF.Lists NatList repeat def
+R21999:21999 LF.Lists <> n:83 var
+R22001:22001 LF.Lists <> c:82 var
+R22005:22010 LF.Lists NatList repeat def
+R22012:22012 LF.Lists <> n:83 var
+R22016:22018 LF.Basics <> ::nat_scope:x_'+'_x not
+R22015:22015 LF.Lists <> c:82 var
+R22019:22019 LF.Lists <> c:82 var
+prf 22557:22567 NatList repeat_plus
+R22586:22588 Coq.Init.Datatypes <> nat ind
+binder 22577:22578 <> c1:84
+binder 22580:22581 <> c2:85
+binder 22583:22583 <> n:86
+R22621:22623 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22606:22609 LF.Lists NatList :::x_'++'_x not
+R22595:22600 LF.Lists NatList repeat def
+R22602:22602 LF.Lists <> n:86 var
+R22604:22605 LF.Lists <> c1:84 var
+R22610:22615 LF.Lists NatList repeat def
+R22617:22617 LF.Lists <> n:86 var
+R22619:22620 LF.Lists <> c2:85 var
+R22624:22629 LF.Lists NatList repeat def
+R22631:22631 LF.Lists <> n:86 var
+R22636:22638 LF.Basics <> ::nat_scope:x_'+'_x not
+R22634:22635 LF.Lists <> c1:84 var
+R22639:22640 LF.Lists <> c2:85 var
+def 23042:23044 NatList rev
+R23049:23055 LF.Lists NatList natlist ind
+binder 23047:23047 <> l:87
+R23060:23066 LF.Lists NatList natlist ind
+R23079:23079 LF.Lists <> l:87 var
+R23090:23092 LF.Lists NatList nil constr
+R23100:23102 LF.Lists NatList nil constr
+R23109:23112 LF.Lists NatList :::x_'::'_x not
+R23123:23126 LF.Lists NatList :::x_'++'_x not
+R23118:23120 LF.Lists <> rev:88 def
+R23127:23127 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23129:23129 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 23147:23155 NatList test_rev1
+R23180:23182 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23169:23171 LF.Lists NatList rev def
+R23173:23173 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23175:23175 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23177:23177 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23179:23179 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23183:23183 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23185:23185 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23187:23187 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R23189:23189 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+def 23226:23234 NatList test_rev2
+R23255:23257 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23248:23250 LF.Lists NatList rev def
+R23252:23254 LF.Lists NatList nil constr
+R23258:23260 LF.Lists NatList nil constr
+prf 23469:23487 NatList rev_length_firsttry
+R23502:23508 LF.Lists NatList natlist ind
+binder 23498:23498 <> l:90
+R23527:23529 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23513:23518 LF.Lists NatList length def
+R23521:23523 LF.Lists NatList rev def
+R23525:23525 LF.Lists <> l:90 var
+R23530:23535 LF.Lists NatList length def
+R23537:23537 LF.Lists <> l:90 var
+prf 24302:24326 NatList app_rev_length_S_firsttry
+binder 24336:24336 <> l:91
+binder 24338:24338 <> n:92
+R24364:24366 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24343:24348 LF.Lists NatList length def
+R24356:24359 LF.Lists NatList :::x_'++'_x not
+R24351:24353 LF.Lists NatList rev def
+R24355:24355 LF.Lists <> l:91 var
+R24360:24360 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R24362:24362 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R24361:24361 LF.Lists <> n:92 var
+R24367:24367 Coq.Init.Datatypes <> S constr
+R24370:24375 LF.Lists NatList length def
+R24378:24380 LF.Lists NatList rev def
+R24382:24382 LF.Lists <> l:91 var
+prf 24751:24762 NatList app_length_S
+binder 24772:24772 <> l:93
+binder 24774:24774 <> n:94
+R24796:24798 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24779:24784 LF.Lists NatList length def
+R24788:24791 LF.Lists NatList :::x_'++'_x not
+R24787:24787 LF.Lists <> l:93 var
+R24792:24792 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R24794:24794 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R24793:24793 LF.Lists <> n:94 var
+R24799:24799 Coq.Init.Datatypes <> S constr
+R24802:24807 LF.Lists NatList length def
+R24809:24809 LF.Lists <> l:93 var
+prf 25034:25043 NatList rev_length
+R25058:25064 LF.Lists NatList natlist ind
+binder 25054:25054 <> l:95
+R25083:25085 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25069:25074 LF.Lists NatList length def
+R25077:25079 LF.Lists NatList rev def
+R25081:25081 LF.Lists <> l:95 var
+R25086:25091 LF.Lists NatList length def
+R25093:25093 LF.Lists <> l:95 var
+R25225:25236 LF.Lists NatList app_length_S thm
+R25225:25236 LF.Lists NatList app_length_S thm
+R25225:25236 LF.Lists NatList app_length_S thm
+prf 25491:25500 NatList app_length
+R25519:25525 LF.Lists NatList natlist ind
+binder 25511:25512 <> l1:96
+binder 25514:25515 <> l2:97
+R25547:25549 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25530:25535 LF.Lists NatList length def
+R25540:25543 LF.Lists NatList :::x_'++'_x not
+R25538:25539 LF.Lists <> l1:96 var
+R25544:25545 LF.Lists <> l2:97 var
+R25550:25550 LF.Basics <> ::nat_scope:x_'+'_x not
+R25560:25564 LF.Basics <> ::nat_scope:x_'+'_x not
+R25574:25574 LF.Basics <> ::nat_scope:x_'+'_x not
+R25551:25556 LF.Lists NatList length def
+R25558:25559 LF.Lists <> l1:96 var
+R25565:25570 LF.Lists NatList length def
+R25572:25573 LF.Lists <> l2:97 var
+R28904:28906 LF.Lists NatList rev def
+R29112:29114 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29108:29110 LF.Basics <> ::nat_scope:x_'+'_x not
+R29116:29118 LF.Basics <> ::nat_scope:x_'+'_x not
+R29303:29305 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29299:29301 LF.Basics <> ::nat_scope:x_'+'_x not
+R29307:29309 LF.Basics <> ::nat_scope:x_'+'_x not
+R29464:29466 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29459:29461 LF.Basics <> ::nat_scope:x_'+'_x not
+R29469:29471 LF.Basics <> ::nat_scope:x_'+'_x not
+prf 30021:30029 NatList app_nil_r
+R30044:30050 LF.Lists NatList natlist ind
+binder 30040:30040 <> l:98
+R30062:30064 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30056:30059 LF.Lists NatList :::x_'++'_x not
+R30055:30055 LF.Lists <> l:98 var
+R30060:30061 LF.Lists NatList :::'['_']' not
+R30065:30065 LF.Lists <> l:98 var
+prf 30195:30207 NatList rev_app_distr
+R30225:30231 LF.Lists NatList natlist ind
+binder 30217:30218 <> l1:99
+binder 30220:30221 <> l2:100
+R30250:30252 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30236:30238 LF.Lists NatList rev def
+R30243:30246 LF.Lists NatList :::x_'++'_x not
+R30241:30242 LF.Lists <> l1:99 var
+R30247:30248 LF.Lists <> l2:100 var
+R30259:30262 LF.Lists NatList :::x_'++'_x not
+R30253:30255 LF.Lists NatList rev def
+R30257:30258 LF.Lists <> l2:100 var
+R30263:30265 LF.Lists NatList rev def
+R30267:30268 LF.Lists <> l1:99 var
+R30346:30354 LF.Lists NatList app_nil_r thm
+R30346:30354 LF.Lists NatList app_nil_r thm
+R30346:30354 LF.Lists NatList app_nil_r thm
+R30404:30412 LF.Lists NatList app_assoc thm
+R30404:30412 LF.Lists NatList app_assoc thm
+R30404:30412 LF.Lists NatList app_assoc thm
+prf 30573:30586 NatList rev_involutive
+R30601:30607 LF.Lists NatList natlist ind
+binder 30597:30597 <> l:101
+R30623:30625 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30612:30614 LF.Lists NatList rev def
+R30617:30619 LF.Lists NatList rev def
+R30621:30621 LF.Lists <> l:101 var
+R30626:30626 LF.Lists <> l:101 var
+R30721:30733 LF.Lists NatList rev_app_distr thm
+R30721:30733 LF.Lists NatList rev_app_distr thm
+R30721:30733 LF.Lists NatList rev_app_distr thm
+prf 30930:30939 NatList app_assoc4
+R30964:30970 LF.Lists NatList natlist ind
+binder 30950:30951 <> l1:102
+binder 30953:30954 <> l2:103
+binder 30956:30957 <> l3:104
+binder 30959:30960 <> l4:105
+R30999:31001 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30977:30981 LF.Lists NatList :::x_'++'_x not
+R30998:30998 LF.Lists NatList :::x_'++'_x not
+R30975:30976 LF.Lists <> l1:102 var
+R30984:30988 LF.Lists NatList :::x_'++'_x not
+R30997:30997 LF.Lists NatList :::x_'++'_x not
+R30982:30983 LF.Lists <> l2:103 var
+R30991:30994 LF.Lists NatList :::x_'++'_x not
+R30989:30990 LF.Lists <> l3:104 var
+R30995:30996 LF.Lists <> l4:105 var
+R31002:31002 LF.Lists NatList :::x_'++'_x not
+R31019:31023 LF.Lists NatList :::x_'++'_x not
+R31003:31003 LF.Lists NatList :::x_'++'_x not
+R31012:31016 LF.Lists NatList :::x_'++'_x not
+R31006:31009 LF.Lists NatList :::x_'++'_x not
+R31004:31005 LF.Lists <> l1:102 var
+R31010:31011 LF.Lists <> l2:103 var
+R31017:31018 LF.Lists <> l3:104 var
+R31024:31025 LF.Lists <> l4:105 var
+R31065:31073 LF.Lists NatList app_assoc thm
+R31065:31073 LF.Lists NatList app_assoc thm
+R31065:31073 LF.Lists NatList app_assoc thm
+R31084:31092 LF.Lists NatList app_assoc thm
+R31084:31092 LF.Lists NatList app_assoc thm
+R31084:31092 LF.Lists NatList app_assoc thm
+prf 31181:31192 NatList nonzeros_app
+R31211:31217 LF.Lists NatList natlist ind
+binder 31203:31204 <> l1:106
+binder 31206:31207 <> l2:107
+R31241:31243 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31222:31229 LF.Lists NatList nonzeros def
+R31234:31237 LF.Lists NatList :::x_'++'_x not
+R31232:31233 LF.Lists <> l1:106 var
+R31238:31239 LF.Lists <> l2:107 var
+R31244:31244 LF.Lists NatList :::x_'++'_x not
+R31256:31261 LF.Lists NatList :::x_'++'_x not
+R31273:31273 LF.Lists NatList :::x_'++'_x not
+R31245:31252 LF.Lists NatList nonzeros def
+R31254:31255 LF.Lists <> l1:106 var
+R31262:31269 LF.Lists NatList nonzeros def
+R31271:31272 LF.Lists <> l2:107 var
+def 31671:31677 NatList eqblist
+R31688:31694 LF.Lists NatList natlist ind
+binder 31680:31681 <> l1:108
+binder 31683:31684 <> l2:109
+R31699:31702 LF.Basics <> bool ind
+R31718:31719 LF.Lists <> l2:109 var
+R31714:31715 LF.Lists <> l1:108 var
+R31729:31730 LF.Lists NatList :::'['_']' not
+R31732:31733 LF.Lists NatList :::'['_']' not
+R31738:31741 LF.Basics <> true constr
+R31746:31747 LF.Lists NatList :::'['_']' not
+R31755:31759 LF.Basics <> false constr
+R31766:31767 LF.Lists NatList :::'['_']' not
+R31772:31776 LF.Basics <> false constr
+R31782:31785 LF.Lists NatList :::x_'::'_x not
+R31793:31796 LF.Lists NatList :::x_'::'_x not
+R31804:31804 LF.Basics <> :::x_'&&'_x not
+R31813:31817 LF.Basics <> :::x_'&&'_x not
+R31807:31810 LF.Basics <> ::nat_scope:x_'=?'_x not
+R31818:31824 LF.Lists <> eqblist:110 def
+def 31849:31861 NatList test_eqblist1
+R31883:31885 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31868:31874 LF.Lists NatList eqblist def
+R31876:31878 LF.Lists NatList nil constr
+R31880:31882 LF.Lists NatList nil constr
+R31886:31889 LF.Basics <> true constr
+def 31929:31941 NatList test_eqblist2
+R31970:31972 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31947:31953 LF.Lists NatList eqblist def
+R31955:31955 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31957:31957 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31959:31959 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31961:31961 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31963:31963 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31965:31965 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31967:31967 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31969:31969 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R31973:31976 LF.Basics <> true constr
+def 32013:32025 NatList test_eqblist3
+R32054:32056 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32031:32037 LF.Lists NatList eqblist def
+R32039:32039 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32041:32041 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32043:32043 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32045:32045 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32047:32047 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32049:32049 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32051:32051 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32053:32053 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R32057:32061 LF.Basics <> false constr
+prf 32098:32109 NatList eqblist_refl
+R32122:32128 LF.Lists NatList natlist ind
+binder 32120:32120 <> l:113
+R32137:32139 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32133:32136 LF.Basics <> true constr
+R32140:32146 LF.Lists NatList eqblist def
+R32148:32148 LF.Lists <> l:113 var
+R32150:32150 LF.Lists <> l:113 var
+R32245:32252 LF.Induction <> eqb_refl thm
+R32245:32252 LF.Induction <> eqb_refl thm
+R32245:32252 LF.Induction <> eqb_refl thm
+prf 32576:32595 NatList count_member_nonzero
+R32611:32613 LF.Lists NatList bag def
+binder 32607:32607 <> s:114
+R32643:32645 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32620:32625 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R32642:32642 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R32626:32630 LF.Lists NatList count def
+R32636:32639 LF.Lists NatList :::x_'::'_x not
+R32640:32640 LF.Lists <> s:114 var
+R32646:32649 LF.Basics <> true constr
+prf 32896:32903 NatList leb_n_Sn
+binder 32914:32914 <> n:115
+R32930:32932 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32920:32925 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R32929:32929 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R32919:32919 LF.Lists <> n:115 var
+R32926:32926 Coq.Init.Datatypes <> S constr
+R32928:32928 LF.Lists <> n:115 var
+R32933:32936 LF.Basics <> true constr
+prf 33273:33302 NatList remove_does_not_increase_count
+R33317:33319 LF.Lists NatList bag def
+binder 33313:33313 <> s:116
+R33367:33369 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33325:33325 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R33350:33356 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R33366:33366 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R33326:33330 LF.Lists NatList count def
+R33335:33344 LF.Lists NatList remove_one def
+R33348:33348 LF.Lists <> s:116 var
+R33357:33361 LF.Lists NatList count def
+R33365:33365 LF.Lists <> s:116 var
+R33370:33373 LF.Basics <> true constr
+R33491:33498 LF.Lists NatList leb_n_Sn thm
+R33491:33498 LF.Lists NatList leb_n_Sn thm
+prf 34319:34338 NatList involution_injective
+R34357:34360 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34354:34356 Coq.Init.Datatypes <> nat ind
+R34361:34363 Coq.Init.Datatypes <> nat ind
+binder 34350:34350 <> f:117
+R34371:34371 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34399:34404 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34447:34447 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34383:34385 Coq.Init.Datatypes <> nat ind
+binder 34379:34379 <> n:118
+R34389:34391 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34388:34388 LF.Lists <> n:118 var
+R34392:34392 LF.Lists <> f:117 var
+R34395:34395 LF.Lists <> f:117 var
+R34397:34397 LF.Lists <> n:118 var
+R34420:34422 Coq.Init.Datatypes <> nat ind
+binder 34412:34413 <> n1:119
+binder 34415:34416 <> n2:120
+R34436:34439 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34429:34431 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34425:34425 LF.Lists <> f:117 var
+R34427:34428 LF.Lists <> n1:119 var
+R34432:34432 LF.Lists <> f:117 var
+R34434:34435 LF.Lists <> n2:120 var
+R34442:34444 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34440:34441 LF.Lists <> n1:119 var
+R34445:34446 LF.Lists <> n2:120 var
+R34497:34499 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34497:34499 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34538:34540 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34538:34540 Coq.Init.Logic <> ::type_scope:x_'='_x not
+prf 34979:34991 NatList rev_injective
+R35011:35017 LF.Lists NatList natlist ind
+binder 35003:35004 <> l1:121
+binder 35006:35007 <> l2:122
+R35038:35041 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R35029:35031 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R35023:35025 LF.Lists NatList rev def
+R35027:35028 LF.Lists <> l1:121 var
+R35032:35034 LF.Lists NatList rev def
+R35036:35037 LF.Lists <> l2:122 var
+R35044:35046 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R35042:35043 LF.Lists <> l1:121 var
+R35047:35048 LF.Lists <> l2:122 var
+R35090:35103 LF.Lists NatList rev_involutive thm
+R35090:35103 LF.Lists NatList rev_involutive thm
+R35090:35103 LF.Lists NatList rev_involutive thm
+R35134:35147 LF.Lists NatList rev_involutive thm
+R35134:35147 LF.Lists NatList rev_involutive thm
+R35134:35147 LF.Lists NatList rev_involutive thm
+def 35530:35536 NatList nth_bad
+R35541:35547 LF.Lists NatList natlist ind
+binder 35539:35539 <> l:123
+R35553:35555 Coq.Init.Datatypes <> nat ind
+binder 35551:35551 <> n:124
+R35560:35562 Coq.Init.Datatypes <> nat ind
+R35575:35575 LF.Lists <> l:123 var
+R35586:35588 LF.Lists NatList nil constr
+R35601:35604 LF.Lists NatList :::x_'::'_x not
+R35617:35617 LF.Lists <> n:124 var
+R35665:35665 Coq.Init.Datatypes <> S constr
+R35673:35679 LF.Lists <> nth_bad:125 def
+ind 36039:36047 NatList natoption
+constr 36063:36066 NatList Some
+constr 36082:36085 NatList None
+R36073:36075 Coq.Init.Datatypes <> nat ind
+binder 36069:36069 <> n:130
+scheme 36039:36047 NatList natoption_rect
+scheme 36039:36047 NatList natoption_ind
+scheme 36039:36047 NatList natoption_rec
+scheme 36039:36047 NatList natoption_sind
+def 36695:36703 NatList nth_error
+R36708:36714 LF.Lists NatList natlist ind
+binder 36706:36706 <> l:131
+R36720:36722 Coq.Init.Datatypes <> nat ind
+binder 36718:36718 <> n:132
+R36727:36735 LF.Lists NatList natoption ind
+R36748:36748 LF.Lists <> l:131 var
+R36759:36761 LF.Lists NatList nil constr
+R36766:36769 LF.Lists NatList None constr
+R36776:36779 LF.Lists NatList :::x_'::'_x not
+R36792:36792 LF.Lists <> n:132 var
+R36816:36816 Coq.Init.Datatypes <> O constr
+R36821:36824 LF.Lists NatList Some constr
+R36845:36845 Coq.Init.Datatypes <> S constr
+R36853:36861 LF.Lists <> nth_error:133 def
+def 36904:36918 NatList test_nth_error1
+R36943:36945 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36922:36930 LF.Lists NatList nth_error def
+R36932:36932 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R36934:36934 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R36936:36936 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R36938:36938 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R36940:36940 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R36946:36949 LF.Lists NatList Some constr
+def 36987:37001 NatList test_nth_error2
+R37026:37028 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37005:37013 LF.Lists NatList nth_error def
+R37015:37015 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37017:37017 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37019:37019 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37021:37021 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37023:37023 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37029:37032 LF.Lists NatList Some constr
+def 37070:37084 NatList test_nth_error3
+R37109:37111 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37088:37096 LF.Lists NatList nth_error def
+R37098:37098 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37100:37100 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37102:37102 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37104:37104 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37106:37106 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37112:37115 LF.Lists NatList None constr
+def 37413:37423 NatList option_elim
+R37430:37432 Coq.Init.Datatypes <> nat ind
+binder 37426:37426 <> d:136
+R37440:37448 LF.Lists NatList natoption ind
+binder 37436:37436 <> o:137
+R37453:37455 Coq.Init.Datatypes <> nat ind
+R37468:37468 LF.Lists <> o:137 var
+R37479:37482 LF.Lists NatList Some constr
+R37497:37500 LF.Lists NatList None constr
+R37505:37505 LF.Lists <> d:136 var
+def 37707:37714 NatList hd_error
+R37721:37727 LF.Lists NatList natlist ind
+binder 37717:37717 <> l:139
+R37732:37740 LF.Lists NatList natoption ind
+R37753:37753 LF.Lists <> l:139 var
+R37764:37765 LF.Lists NatList :::'['_']' not
+R37770:37773 LF.Lists NatList None constr
+R37780:37783 LF.Lists NatList :::x_'::'_x not
+R37789:37792 LF.Lists NatList Some constr
+def 37812:37825 NatList test_hd_error1
+R37840:37842 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37829:37836 LF.Lists NatList hd_error def
+R37838:37839 LF.Lists NatList :::'['_']' not
+R37843:37846 LF.Lists NatList None constr
+def 37883:37896 NatList test_hd_error2
+R37912:37914 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37900:37907 LF.Lists NatList hd_error def
+R37909:37909 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37911:37911 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37915:37918 LF.Lists NatList Some constr
+def 37957:37970 NatList test_hd_error3
+R37988:37990 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37974:37981 LF.Lists NatList hd_error def
+R37983:37983 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37985:37985 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37987:37987 LF.Lists NatList :::'['_x_';'_'..'_';'_x_']' not
+R37991:37994 LF.Lists NatList Some constr
+prf 38175:38188 NatList option_elim_hd
+R38202:38208 LF.Lists NatList natlist ind
+binder 38200:38200 <> l:141
+R38220:38222 Coq.Init.Datatypes <> nat ind
+binder 38212:38218 <> default:142
+R38240:38242 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R38228:38229 LF.Lists NatList hd def
+R38231:38237 LF.Lists <> default:142 var
+R38239:38239 LF.Lists <> l:141 var
+R38243:38253 LF.Lists NatList option_elim def
+R38255:38261 LF.Lists <> default:142 var
+R38264:38271 LF.Lists NatList hd_error def
+R38273:38273 LF.Lists <> l:141 var
+R38396:38402 LF.Lists NatList <> mod
+ind 38834:38835 <> id
+constr 38851:38852 <> Id
+R38859:38861 Coq.Init.Datatypes <> nat ind
+binder 38855:38855 <> n:145
+scheme 38834:38835 <> id_rect
+scheme 38834:38835 <> id_ind
+scheme 38834:38835 <> id_rec
+scheme 38834:38835 <> id_sind
+def 39159:39164 <> eqb_id
+R39175:39176 LF.Lists <> id ind
+binder 39167:39168 <> x1:146
+binder 39170:39171 <> x2:147
+R39194:39195 LF.Lists <> x2:147 var
+R39190:39191 LF.Lists <> x1:146 var
+R39206:39207 LF.Lists <> Id constr
+R39213:39214 LF.Lists <> Id constr
+R39224:39227 LF.Basics <> ::nat_scope:x_'=?'_x not
+prf 39300:39310 <> eqb_id_refl
+binder 39321:39321 <> x:150
+R39334:39336 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39324:39329 LF.Lists <> eqb_id def
+R39331:39331 LF.Lists <> x:150 var
+R39333:39333 LF.Lists <> x:150 var
+R39337:39340 LF.Basics <> true constr
+R39395:39402 LF.Induction <> eqb_refl thm
+R39395:39402 LF.Induction <> eqb_refl thm
+R39395:39402 LF.Induction <> eqb_refl thm
+mod 39489:39498 <> PartialMap
+R39508:39514 LF.Lists NatList <> mod
+ind 39584:39594 PartialMap partial_map
+constr 39610:39614 PartialMap empty
+constr 39620:39625 PartialMap record
+R39632:39633 LF.Lists <> id ind
+binder 39628:39628 <> i:153
+R39641:39643 Coq.Init.Datatypes <> nat ind
+binder 39637:39637 <> v:154
+R39651:39661 LF.Lists <> partial_map:151 ind
+binder 39647:39647 <> m:155
+scheme 39584:39594 PartialMap partial_map_rect
+scheme 39584:39594 PartialMap partial_map_ind
+scheme 39584:39594 PartialMap partial_map_rec
+scheme 39584:39594 PartialMap partial_map_sind
+def 40202:40207 PartialMap update
+R40214:40224 LF.Lists PartialMap partial_map ind
+binder 40210:40210 <> d:156
+R40250:40251 LF.Lists <> id ind
+binder 40246:40246 <> x:157
+R40263:40265 Coq.Init.Datatypes <> nat ind
+binder 40255:40259 <> value:158
+R40288:40298 LF.Lists PartialMap partial_map ind
+R40305:40310 LF.Lists PartialMap record constr
+R40312:40312 LF.Lists <> x:157 var
+R40314:40318 LF.Lists <> value:158 var
+R40320:40320 LF.Lists <> d:156 var
+def 40616:40619 PartialMap find
+R40626:40627 LF.Lists <> id ind
+binder 40622:40622 <> x:159
+R40635:40645 LF.Lists PartialMap partial_map ind
+binder 40631:40631 <> d:160
+R40650:40658 LF.Lists NatList natoption ind
+R40671:40671 LF.Lists <> d:160 var
+R40682:40686 LF.Lists PartialMap empty constr
+R40699:40702 LF.Lists NatList None constr
+R40708:40713 LF.Lists PartialMap record constr
+R40728:40733 LF.Lists <> eqb_id def
+R40735:40735 LF.Lists <> x:159 var
+R40798:40801 LF.Lists <> find:161 def
+R40803:40803 LF.Lists <> x:159 var
+R40765:40768 LF.Lists NatList Some constr
+prf 40875:40883 PartialMap update_eq
+R40901:40911 LF.Lists PartialMap partial_map ind
+binder 40897:40897 <> d:163
+R40919:40920 LF.Lists <> id ind
+binder 40915:40915 <> x:164
+R40927:40929 Coq.Init.Datatypes <> nat ind
+binder 40924:40924 <> v:165
+R40958:40960 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40937:40940 LF.Lists PartialMap find def
+R40942:40942 LF.Lists <> x:164 var
+R40945:40950 LF.Lists PartialMap update def
+R40952:40952 LF.Lists <> d:163 var
+R40954:40954 LF.Lists <> x:164 var
+R40956:40956 LF.Lists <> v:165 var
+R40961:40964 LF.Lists NatList Some constr
+R40966:40966 LF.Lists <> v:165 var
+R41007:41017 LF.Lists <> eqb_id_refl thm
+R41007:41017 LF.Lists <> eqb_id_refl thm
+R41007:41017 LF.Lists <> eqb_id_refl thm
+prf 41109:41118 PartialMap update_neq
+R41136:41146 LF.Lists PartialMap partial_map ind
+binder 41132:41132 <> d:166
+R41156:41157 LF.Lists <> id ind
+binder 41150:41150 <> x:167
+binder 41152:41152 <> y:168
+R41164:41166 Coq.Init.Datatypes <> nat ind
+binder 41161:41161 <> o:169
+R41192:41195 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41184:41186 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41174:41179 LF.Lists <> eqb_id def
+R41181:41181 LF.Lists <> x:167 var
+R41183:41183 LF.Lists <> y:168 var
+R41187:41191 LF.Basics <> false constr
+R41217:41219 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41196:41199 LF.Lists PartialMap find def
+R41201:41201 LF.Lists <> x:167 var
+R41204:41209 LF.Lists PartialMap update def
+R41211:41211 LF.Lists <> d:166 var
+R41213:41213 LF.Lists <> y:168 var
+R41215:41215 LF.Lists <> o:169 var
+R41220:41223 LF.Lists PartialMap find def
+R41225:41225 LF.Lists <> x:167 var
+R41227:41227 LF.Lists <> d:166 var
+R41307:41316 LF.Lists PartialMap <> mod

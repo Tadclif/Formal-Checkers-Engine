@@ -1,0 +1,742 @@
+DIGEST 971978df1e6b0034f364df2615a599d5
+FLF.Induction
+R286:291 LF.Basics <> <> lib
+prf 5896:5911 <> add_0_r_firsttry
+R5924:5926 Coq.Init.Datatypes <> nat ind
+binder 5922:5922 <> n:1
+R5936:5938 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5932:5934 LF.Basics <> ::nat_scope:x_'+'_x not
+R5931:5931 LF.Induction <> n:1 var
+R5939:5939 LF.Induction <> n:1 var
+prf 6478:6494 <> add_0_r_secondtry
+R6507:6509 Coq.Init.Datatypes <> nat ind
+binder 6505:6505 <> n:2
+R6519:6521 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6515:6517 LF.Basics <> ::nat_scope:x_'+'_x not
+R6514:6514 LF.Induction <> n:2 var
+R6522:6522 LF.Induction <> n:2 var
+prf 7800:7806 <> add_0_r
+R7819:7821 Coq.Init.Datatypes <> nat ind
+binder 7817:7817 <> n:3
+R7829:7831 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7825:7827 LF.Basics <> ::nat_scope:x_'+'_x not
+R7824:7824 LF.Induction <> n:3 var
+R7832:7832 LF.Induction <> n:3 var
+prf 9013:9021 <> minus_n_n
+binder 9032:9032 <> n:4
+R9046:9048 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9037:9041 Coq.Init.Peano <> minus abbrev
+R9043:9043 LF.Induction <> n:4 var
+R9045:9045 LF.Induction <> n:4 var
+prf 9636:9642 <> mul_0_r
+R9655:9657 Coq.Init.Datatypes <> nat ind
+binder 9653:9653 <> n:5
+R9667:9669 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9663:9665 LF.Basics <> ::nat_scope:x_'*'_x not
+R9662:9662 LF.Induction <> n:5 var
+prf 9789:9797 <> plus_n_Sm
+R9814:9816 Coq.Init.Datatypes <> nat ind
+binder 9808:9808 <> n:6
+binder 9810:9810 <> m:7
+R9830:9832 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9821:9821 Coq.Init.Datatypes <> S constr
+R9825:9827 LF.Basics <> ::nat_scope:x_'+'_x not
+R9824:9824 LF.Induction <> n:6 var
+R9828:9828 LF.Induction <> m:7 var
+R9834:9837 LF.Basics <> ::nat_scope:x_'+'_x not
+R9841:9841 LF.Basics <> ::nat_scope:x_'+'_x not
+R9833:9833 LF.Induction <> n:6 var
+R9838:9838 Coq.Init.Datatypes <> S constr
+R9840:9840 LF.Induction <> m:7 var
+prf 9969:9976 <> add_comm
+R9993:9995 Coq.Init.Datatypes <> nat ind
+binder 9987:9987 <> n:8
+binder 9989:9989 <> m:9
+R10005:10007 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10001:10003 LF.Basics <> ::nat_scope:x_'+'_x not
+R10000:10000 LF.Induction <> n:8 var
+R10004:10004 LF.Induction <> m:9 var
+R10009:10011 LF.Basics <> ::nat_scope:x_'+'_x not
+R10008:10008 LF.Induction <> m:9 var
+R10012:10012 LF.Induction <> n:8 var
+R10086:10092 LF.Induction <> add_0_r thm
+R10086:10092 LF.Induction <> add_0_r thm
+R10086:10092 LF.Induction <> add_0_r thm
+R10139:10147 LF.Induction <> plus_n_Sm thm
+R10139:10147 LF.Induction <> plus_n_Sm thm
+prf 10164:10172 <> add_assoc
+R10191:10193 Coq.Init.Datatypes <> nat ind
+binder 10183:10183 <> n:10
+binder 10185:10185 <> m:11
+binder 10187:10187 <> p:12
+R10209:10211 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10199:10202 LF.Basics <> ::nat_scope:x_'+'_x not
+R10208:10208 LF.Basics <> ::nat_scope:x_'+'_x not
+R10198:10198 LF.Induction <> n:10 var
+R10204:10206 LF.Basics <> ::nat_scope:x_'+'_x not
+R10203:10203 LF.Induction <> m:11 var
+R10207:10207 LF.Induction <> p:12 var
+R10212:10212 LF.Basics <> ::nat_scope:x_'+'_x not
+R10218:10221 LF.Basics <> ::nat_scope:x_'+'_x not
+R10214:10216 LF.Basics <> ::nat_scope:x_'+'_x not
+R10213:10213 LF.Induction <> n:10 var
+R10217:10217 LF.Induction <> m:11 var
+R10222:10222 LF.Induction <> p:12 var
+def 10486:10491 <> double
+R10496:10498 Coq.Init.Datatypes <> nat ind
+binder 10494:10494 <> n:13
+R10512:10512 LF.Induction <> n:13 var
+R10523:10523 Coq.Init.Datatypes <> O constr
+R10528:10528 Coq.Init.Datatypes <> O constr
+R10534:10534 Coq.Init.Datatypes <> S constr
+R10542:10542 Coq.Init.Datatypes <> S constr
+R10545:10545 Coq.Init.Datatypes <> S constr
+R10548:10553 LF.Induction <> double:14 def
+prf 10638:10648 <> double_plus
+binder 10659:10659 <> n:16
+R10670:10672 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10662:10667 LF.Induction <> double def
+R10669:10669 LF.Induction <> n:16 var
+R10674:10676 LF.Basics <> ::nat_scope:x_'+'_x not
+R10673:10673 LF.Induction <> n:16 var
+R10677:10677 LF.Induction <> n:16 var
+R10837:10845 LF.Induction <> plus_n_Sm thm
+R10837:10845 LF.Induction <> plus_n_Sm thm
+R10837:10845 LF.Induction <> plus_n_Sm thm
+prf 11064:11071 <> eqb_refl
+R11086:11088 Coq.Init.Datatypes <> nat ind
+binder 11082:11082 <> n:17
+R11093:11093 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11100:11103 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11095:11098 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11094:11094 LF.Induction <> n:17 var
+R11099:11099 LF.Induction <> n:17 var
+R11104:11107 LF.Basics <> true constr
+prf 11659:11664 <> even_S
+R11679:11681 Coq.Init.Datatypes <> nat ind
+binder 11675:11675 <> n:18
+R11696:11698 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11686:11689 LF.Basics <> even def
+R11692:11692 Coq.Init.Datatypes <> S constr
+R11694:11694 LF.Induction <> n:18 var
+R11699:11702 LF.Basics <> negb def
+R11705:11708 LF.Basics <> even def
+R11710:11710 LF.Induction <> n:18 var
+R11849:11863 LF.Basics <> negb_involutive thm
+R11849:11863 LF.Basics <> negb_involutive thm
+R11849:11863 LF.Basics <> negb_involutive thm
+prf 12520:12531 <> mult_0_plus'
+R12548:12550 Coq.Init.Datatypes <> nat ind
+binder 12542:12542 <> n:19
+binder 12544:12544 <> m:20
+R12570:12572 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12555:12555 LF.Basics <> ::nat_scope:x_'*'_x not
+R12565:12568 LF.Basics <> ::nat_scope:x_'*'_x not
+R12561:12563 LF.Basics <> ::nat_scope:x_'+'_x not
+R12557:12559 LF.Basics <> ::nat_scope:x_'+'_x not
+R12556:12556 LF.Induction <> n:19 var
+R12569:12569 LF.Induction <> m:20 var
+R12574:12576 LF.Basics <> ::nat_scope:x_'*'_x not
+R12573:12573 LF.Induction <> n:19 var
+R12577:12577 LF.Induction <> m:20 var
+R12623:12625 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12619:12621 LF.Basics <> ::nat_scope:x_'+'_x not
+R12615:12617 LF.Basics <> ::nat_scope:x_'+'_x not
+R12623:12625 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12619:12621 LF.Basics <> ::nat_scope:x_'+'_x not
+R12615:12617 LF.Basics <> ::nat_scope:x_'+'_x not
+R12644:12651 LF.Induction <> add_comm thm
+R12644:12651 LF.Induction <> add_comm thm
+R12644:12651 LF.Induction <> add_comm thm
+R12669:12676 LF.Induction <> add_comm thm
+R12669:12676 LF.Induction <> add_comm thm
+R12669:12676 LF.Induction <> add_comm thm
+prf 14215:14237 <> plus_rearrange_firsttry
+R14258:14260 Coq.Init.Datatypes <> nat ind
+binder 14248:14248 <> n:21
+binder 14250:14250 <> m:22
+binder 14252:14252 <> p:23
+binder 14254:14254 <> q:24
+R14282:14284 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14265:14265 LF.Basics <> ::nat_scope:x_'+'_x not
+R14271:14275 LF.Basics <> ::nat_scope:x_'+'_x not
+R14281:14281 LF.Basics <> ::nat_scope:x_'+'_x not
+R14267:14269 LF.Basics <> ::nat_scope:x_'+'_x not
+R14266:14266 LF.Induction <> n:21 var
+R14270:14270 LF.Induction <> m:22 var
+R14277:14279 LF.Basics <> ::nat_scope:x_'+'_x not
+R14276:14276 LF.Induction <> p:23 var
+R14280:14280 LF.Induction <> q:24 var
+R14285:14285 LF.Basics <> ::nat_scope:x_'+'_x not
+R14291:14295 LF.Basics <> ::nat_scope:x_'+'_x not
+R14301:14301 LF.Basics <> ::nat_scope:x_'+'_x not
+R14287:14289 LF.Basics <> ::nat_scope:x_'+'_x not
+R14286:14286 LF.Induction <> m:22 var
+R14290:14290 LF.Induction <> n:21 var
+R14297:14299 LF.Basics <> ::nat_scope:x_'+'_x not
+R14296:14296 LF.Induction <> p:23 var
+R14300:14300 LF.Induction <> q:24 var
+R14437:14444 LF.Induction <> add_comm thm
+R14437:14444 LF.Induction <> add_comm thm
+R14437:14444 LF.Induction <> add_comm thm
+prf 14794:14807 <> plus_rearrange
+R14828:14830 Coq.Init.Datatypes <> nat ind
+binder 14818:14818 <> n:25
+binder 14820:14820 <> m:26
+binder 14822:14822 <> p:27
+binder 14824:14824 <> q:28
+R14852:14854 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14835:14835 LF.Basics <> ::nat_scope:x_'+'_x not
+R14841:14845 LF.Basics <> ::nat_scope:x_'+'_x not
+R14851:14851 LF.Basics <> ::nat_scope:x_'+'_x not
+R14837:14839 LF.Basics <> ::nat_scope:x_'+'_x not
+R14836:14836 LF.Induction <> n:25 var
+R14840:14840 LF.Induction <> m:26 var
+R14847:14849 LF.Basics <> ::nat_scope:x_'+'_x not
+R14846:14846 LF.Induction <> p:27 var
+R14850:14850 LF.Induction <> q:28 var
+R14855:14855 LF.Basics <> ::nat_scope:x_'+'_x not
+R14861:14865 LF.Basics <> ::nat_scope:x_'+'_x not
+R14871:14871 LF.Basics <> ::nat_scope:x_'+'_x not
+R14857:14859 LF.Basics <> ::nat_scope:x_'+'_x not
+R14856:14856 LF.Induction <> m:26 var
+R14860:14860 LF.Induction <> n:25 var
+R14867:14869 LF.Basics <> ::nat_scope:x_'+'_x not
+R14866:14866 LF.Induction <> p:27 var
+R14870:14870 LF.Induction <> q:28 var
+R14917:14919 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14913:14915 LF.Basics <> ::nat_scope:x_'+'_x not
+R14921:14923 LF.Basics <> ::nat_scope:x_'+'_x not
+R14917:14919 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14913:14915 LF.Basics <> ::nat_scope:x_'+'_x not
+R14921:14923 LF.Basics <> ::nat_scope:x_'+'_x not
+R14940:14947 LF.Induction <> add_comm thm
+R14940:14947 LF.Induction <> add_comm thm
+R14940:14947 LF.Induction <> add_comm thm
+prf 17859:17868 <> add_assoc'
+R17887:17889 Coq.Init.Datatypes <> nat ind
+binder 17879:17879 <> n:29
+binder 17881:17881 <> m:30
+binder 17883:17883 <> p:31
+R17905:17907 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17895:17898 LF.Basics <> ::nat_scope:x_'+'_x not
+R17904:17904 LF.Basics <> ::nat_scope:x_'+'_x not
+R17894:17894 LF.Induction <> n:29 var
+R17900:17902 LF.Basics <> ::nat_scope:x_'+'_x not
+R17899:17899 LF.Induction <> m:30 var
+R17903:17903 LF.Induction <> p:31 var
+R17908:17908 LF.Basics <> ::nat_scope:x_'+'_x not
+R17914:17917 LF.Basics <> ::nat_scope:x_'+'_x not
+R17910:17912 LF.Basics <> ::nat_scope:x_'+'_x not
+R17909:17909 LF.Induction <> n:29 var
+R17913:17913 LF.Induction <> m:30 var
+R17918:17918 LF.Induction <> p:31 var
+prf 18229:18239 <> add_assoc''
+R18258:18260 Coq.Init.Datatypes <> nat ind
+binder 18250:18250 <> n:32
+binder 18252:18252 <> m:33
+binder 18254:18254 <> p:34
+R18276:18278 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18266:18269 LF.Basics <> ::nat_scope:x_'+'_x not
+R18275:18275 LF.Basics <> ::nat_scope:x_'+'_x not
+R18265:18265 LF.Induction <> n:32 var
+R18271:18273 LF.Basics <> ::nat_scope:x_'+'_x not
+R18270:18270 LF.Induction <> m:33 var
+R18274:18274 LF.Induction <> p:34 var
+R18279:18279 LF.Basics <> ::nat_scope:x_'+'_x not
+R18285:18288 LF.Basics <> ::nat_scope:x_'+'_x not
+R18281:18283 LF.Basics <> ::nat_scope:x_'+'_x not
+R18280:18280 LF.Induction <> n:32 var
+R18284:18284 LF.Induction <> m:33 var
+R18289:18289 LF.Induction <> p:34 var
+def 21077:21110 <> manual_grade_for_add_comm_informal
+R21114:21119 Coq.Init.Datatypes <> option ind
+R21125:21125 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R21122:21124 Coq.Init.Datatypes <> nat ind
+R21126:21131 Coq.Strings.String <> string ind
+R21137:21140 Coq.Init.Datatypes <> None constr
+def 21887:21920 <> manual_grade_for_eqb_refl_informal
+R21924:21929 Coq.Init.Datatypes <> option ind
+R21935:21935 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R21932:21934 Coq.Init.Datatypes <> nat ind
+R21936:21941 Coq.Strings.String <> string ind
+R21947:21950 Coq.Init.Datatypes <> None constr
+prf 22230:22241 <> add_shuffle3
+R22260:22262 Coq.Init.Datatypes <> nat ind
+binder 22252:22252 <> n:35
+binder 22254:22254 <> m:36
+binder 22256:22256 <> p:37
+R22278:22280 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22268:22271 LF.Basics <> ::nat_scope:x_'+'_x not
+R22277:22277 LF.Basics <> ::nat_scope:x_'+'_x not
+R22267:22267 LF.Induction <> n:35 var
+R22273:22275 LF.Basics <> ::nat_scope:x_'+'_x not
+R22272:22272 LF.Induction <> m:36 var
+R22276:22276 LF.Induction <> p:37 var
+R22282:22285 LF.Basics <> ::nat_scope:x_'+'_x not
+R22291:22291 LF.Basics <> ::nat_scope:x_'+'_x not
+R22281:22281 LF.Induction <> m:36 var
+R22287:22289 LF.Basics <> ::nat_scope:x_'+'_x not
+R22286:22286 LF.Induction <> n:35 var
+R22290:22290 LF.Induction <> p:37 var
+R22341:22343 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22331:22334 LF.Basics <> ::nat_scope:x_'+'_x not
+R22340:22340 LF.Basics <> ::nat_scope:x_'+'_x not
+R22336:22338 LF.Basics <> ::nat_scope:x_'+'_x not
+R22349:22351 LF.Basics <> ::nat_scope:x_'+'_x not
+R22345:22347 LF.Basics <> ::nat_scope:x_'+'_x not
+R22341:22343 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22331:22334 LF.Basics <> ::nat_scope:x_'+'_x not
+R22340:22340 LF.Basics <> ::nat_scope:x_'+'_x not
+R22336:22338 LF.Basics <> ::nat_scope:x_'+'_x not
+R22349:22351 LF.Basics <> ::nat_scope:x_'+'_x not
+R22345:22347 LF.Basics <> ::nat_scope:x_'+'_x not
+R22368:22376 LF.Induction <> add_assoc thm
+R22368:22376 LF.Induction <> add_assoc thm
+R22368:22376 LF.Induction <> add_assoc thm
+R22416:22423 LF.Induction <> add_comm thm
+R22416:22423 LF.Induction <> add_comm thm
+R22416:22423 LF.Induction <> add_comm thm
+R22439:22447 LF.Induction <> add_assoc thm
+R22439:22447 LF.Induction <> add_assoc thm
+R22439:22447 LF.Induction <> add_assoc thm
+prf 22679:22687 <> plus_swap
+R22706:22708 Coq.Init.Datatypes <> nat ind
+binder 22698:22698 <> n:38
+binder 22700:22700 <> m:39
+binder 22702:22702 <> p:40
+R22724:22726 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22714:22717 LF.Basics <> ::nat_scope:x_'+'_x not
+R22723:22723 LF.Basics <> ::nat_scope:x_'+'_x not
+R22713:22713 LF.Induction <> n:38 var
+R22719:22721 LF.Basics <> ::nat_scope:x_'+'_x not
+R22718:22718 LF.Induction <> m:39 var
+R22722:22722 LF.Induction <> p:40 var
+R22728:22731 LF.Basics <> ::nat_scope:x_'+'_x not
+R22737:22737 LF.Basics <> ::nat_scope:x_'+'_x not
+R22727:22727 LF.Induction <> m:39 var
+R22733:22735 LF.Basics <> ::nat_scope:x_'+'_x not
+R22732:22732 LF.Induction <> n:38 var
+R22736:22736 LF.Induction <> p:40 var
+R22776:22784 LF.Induction <> add_assoc thm
+R22776:22784 LF.Induction <> add_assoc thm
+R22776:22784 LF.Induction <> add_assoc thm
+R22810:22812 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22800:22803 LF.Basics <> ::nat_scope:x_'+'_x not
+R22809:22809 LF.Basics <> ::nat_scope:x_'+'_x not
+R22805:22807 LF.Basics <> ::nat_scope:x_'+'_x not
+R22813:22813 LF.Basics <> ::nat_scope:x_'+'_x not
+R22819:22822 LF.Basics <> ::nat_scope:x_'+'_x not
+R22815:22817 LF.Basics <> ::nat_scope:x_'+'_x not
+R22810:22812 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22800:22803 LF.Basics <> ::nat_scope:x_'+'_x not
+R22809:22809 LF.Basics <> ::nat_scope:x_'+'_x not
+R22805:22807 LF.Basics <> ::nat_scope:x_'+'_x not
+R22813:22813 LF.Basics <> ::nat_scope:x_'+'_x not
+R22819:22822 LF.Basics <> ::nat_scope:x_'+'_x not
+R22815:22817 LF.Basics <> ::nat_scope:x_'+'_x not
+R22840:22848 LF.Induction <> add_assoc thm
+R22840:22848 LF.Induction <> add_assoc thm
+R22840:22848 LF.Induction <> add_assoc thm
+R22918:22920 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22914:22916 LF.Basics <> ::nat_scope:x_'+'_x not
+R22922:22924 LF.Basics <> ::nat_scope:x_'+'_x not
+R22918:22920 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22914:22916 LF.Basics <> ::nat_scope:x_'+'_x not
+R22922:22924 LF.Basics <> ::nat_scope:x_'+'_x not
+R22948:22955 LF.Induction <> add_comm thm
+R22948:22955 LF.Induction <> add_comm thm
+R22948:22955 LF.Induction <> add_comm thm
+prf 23052:23066 <> mult_comm_lemma
+binder 23077:23077 <> n:41
+binder 23079:23079 <> m:42
+R23089:23091 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23083:23085 LF.Basics <> ::nat_scope:x_'*'_x not
+R23082:23082 LF.Induction <> m:42 var
+R23086:23086 Coq.Init.Datatypes <> S constr
+R23088:23088 LF.Induction <> n:41 var
+R23093:23095 LF.Basics <> ::nat_scope:x_'+'_x not
+R23092:23092 LF.Induction <> m:42 var
+R23097:23099 LF.Basics <> ::nat_scope:x_'*'_x not
+R23096:23096 LF.Induction <> m:42 var
+R23100:23100 LF.Induction <> n:41 var
+R23205:23213 LF.Induction <> plus_swap thm
+R23205:23213 LF.Induction <> plus_swap thm
+R23205:23213 LF.Induction <> plus_swap thm
+prf 23274:23281 <> mul_comm
+R23298:23300 Coq.Init.Datatypes <> nat ind
+binder 23292:23292 <> m:43
+binder 23294:23294 <> n:44
+R23308:23310 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23304:23306 LF.Basics <> ::nat_scope:x_'*'_x not
+R23303:23303 LF.Induction <> m:43 var
+R23307:23307 LF.Induction <> n:44 var
+R23312:23314 LF.Basics <> ::nat_scope:x_'*'_x not
+R23311:23311 LF.Induction <> n:44 var
+R23315:23315 LF.Induction <> m:43 var
+R23389:23395 LF.Induction <> mul_0_r thm
+R23389:23395 LF.Induction <> mul_0_r thm
+R23389:23395 LF.Induction <> mul_0_r thm
+R23469:23483 LF.Induction <> mult_comm_lemma thm
+R23469:23483 LF.Induction <> mult_comm_lemma thm
+R23469:23483 LF.Induction <> mult_comm_lemma thm
+R23808:23810 LF.Basics <> leb def
+prf 23822:23838 <> plus_leb_compat_l
+R23857:23859 Coq.Init.Datatypes <> nat ind
+binder 23849:23849 <> n:45
+binder 23851:23851 <> m:46
+binder 23853:23853 <> p:47
+R23878:23881 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23871:23873 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23865:23869 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R23864:23864 LF.Induction <> n:45 var
+R23870:23870 LF.Induction <> m:46 var
+R23874:23877 LF.Basics <> true constr
+R23901:23903 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23882:23882 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R23888:23894 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R23900:23900 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R23884:23886 LF.Basics <> ::nat_scope:x_'+'_x not
+R23883:23883 LF.Induction <> p:47 var
+R23887:23887 LF.Induction <> n:45 var
+R23896:23898 LF.Basics <> ::nat_scope:x_'+'_x not
+R23895:23895 LF.Induction <> p:47 var
+R23899:23899 LF.Induction <> m:46 var
+R23904:23907 LF.Basics <> true constr
+prf 24555:24562 <> leb_refl
+R24575:24577 Coq.Init.Datatypes <> nat ind
+binder 24573:24573 <> n:48
+R24582:24582 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24590:24593 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24584:24588 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R24583:24583 LF.Induction <> n:48 var
+R24589:24589 LF.Induction <> n:48 var
+R24594:24597 LF.Basics <> true constr
+prf 24699:24709 <> zero_neqb_S
+R24722:24724 Coq.Init.Datatypes <> nat ind
+binder 24720:24720 <> n:49
+R24739:24741 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24730:24734 LF.Basics <> ::nat_scope:x_'=?'_x not
+R24738:24738 LF.Basics <> ::nat_scope:x_'=?'_x not
+R24735:24735 Coq.Init.Datatypes <> S constr
+R24737:24737 LF.Induction <> n:49 var
+R24742:24746 LF.Basics <> false constr
+prf 24855:24866 <> andb_false_r
+R24881:24884 LF.Basics <> bool ind
+binder 24877:24877 <> b:50
+R24901:24903 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24889:24892 LF.Basics <> andb def
+R24894:24894 LF.Induction <> b:50 var
+R24896:24900 LF.Basics <> false constr
+R24904:24908 LF.Basics <> false constr
+prf 24990:24997 <> S_neqb_0
+R25010:25012 Coq.Init.Datatypes <> nat ind
+binder 25008:25008 <> n:51
+R25027:25029 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25017:25017 LF.Basics <> ::nat_scope:x_'=?'_x not
+R25021:25025 LF.Basics <> ::nat_scope:x_'=?'_x not
+R25018:25018 Coq.Init.Datatypes <> S constr
+R25020:25020 LF.Induction <> n:51 var
+R25030:25034 LF.Basics <> false constr
+prf 25090:25097 <> mult_1_l
+R25110:25112 Coq.Init.Datatypes <> nat ind
+binder 25108:25108 <> n:52
+R25120:25122 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25116:25118 LF.Basics <> ::nat_scope:x_'*'_x not
+R25119:25119 LF.Induction <> n:52 var
+R25123:25123 LF.Induction <> n:52 var
+R25158:25164 LF.Induction <> add_0_r thm
+R25158:25164 LF.Induction <> add_0_r thm
+prf 25182:25190 <> all3_spec
+R25207:25210 LF.Basics <> bool ind
+binder 25201:25201 <> b:53
+binder 25203:25203 <> c:54
+R25270:25274 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25215:25217 LF.Basics <> orb def
+R25224:25227 LF.Basics <> andb def
+R25229:25229 LF.Induction <> b:53 var
+R25231:25231 LF.Induction <> c:54 var
+R25239:25241 LF.Basics <> orb def
+R25244:25247 LF.Basics <> negb def
+R25249:25249 LF.Induction <> b:53 var
+R25262:25265 LF.Basics <> negb def
+R25267:25267 LF.Induction <> c:54 var
+R25275:25278 LF.Basics <> true constr
+prf 25417:25433 <> mult_plus_distr_r
+R25452:25454 Coq.Init.Datatypes <> nat ind
+binder 25444:25444 <> n:55
+binder 25446:25446 <> m:56
+binder 25448:25448 <> p:57
+R25470:25472 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25459:25459 LF.Basics <> ::nat_scope:x_'*'_x not
+R25465:25468 LF.Basics <> ::nat_scope:x_'*'_x not
+R25461:25463 LF.Basics <> ::nat_scope:x_'+'_x not
+R25460:25460 LF.Induction <> n:55 var
+R25464:25464 LF.Induction <> m:56 var
+R25469:25469 LF.Induction <> p:57 var
+R25473:25473 LF.Basics <> ::nat_scope:x_'+'_x not
+R25479:25483 LF.Basics <> ::nat_scope:x_'+'_x not
+R25489:25489 LF.Basics <> ::nat_scope:x_'+'_x not
+R25475:25477 LF.Basics <> ::nat_scope:x_'*'_x not
+R25474:25474 LF.Induction <> n:55 var
+R25478:25478 LF.Induction <> p:57 var
+R25485:25487 LF.Basics <> ::nat_scope:x_'*'_x not
+R25484:25484 LF.Induction <> m:56 var
+R25488:25488 LF.Induction <> p:57 var
+R25591:25599 LF.Induction <> add_assoc thm
+R25591:25599 LF.Induction <> add_assoc thm
+R25591:25599 LF.Induction <> add_assoc thm
+prf 25643:25652 <> mult_assoc
+R25671:25673 Coq.Init.Datatypes <> nat ind
+binder 25663:25663 <> n:58
+binder 25665:25665 <> m:59
+binder 25667:25667 <> p:60
+R25689:25691 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25679:25682 LF.Basics <> ::nat_scope:x_'*'_x not
+R25688:25688 LF.Basics <> ::nat_scope:x_'*'_x not
+R25678:25678 LF.Induction <> n:58 var
+R25684:25686 LF.Basics <> ::nat_scope:x_'*'_x not
+R25683:25683 LF.Induction <> m:59 var
+R25687:25687 LF.Induction <> p:60 var
+R25692:25692 LF.Basics <> ::nat_scope:x_'*'_x not
+R25698:25701 LF.Basics <> ::nat_scope:x_'*'_x not
+R25694:25696 LF.Basics <> ::nat_scope:x_'*'_x not
+R25693:25693 LF.Induction <> n:58 var
+R25697:25697 LF.Induction <> m:59 var
+R25702:25702 LF.Induction <> p:60 var
+R25798:25814 LF.Induction <> mult_plus_distr_r thm
+R25798:25814 LF.Induction <> mult_plus_distr_r thm
+R25798:25814 LF.Induction <> mult_plus_distr_r thm
+prf 26405:26417 <> add_shuffle3'
+R26436:26438 Coq.Init.Datatypes <> nat ind
+binder 26428:26428 <> n:61
+binder 26430:26430 <> m:62
+binder 26432:26432 <> p:63
+R26454:26456 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26444:26447 LF.Basics <> ::nat_scope:x_'+'_x not
+R26453:26453 LF.Basics <> ::nat_scope:x_'+'_x not
+R26443:26443 LF.Induction <> n:61 var
+R26449:26451 LF.Basics <> ::nat_scope:x_'+'_x not
+R26448:26448 LF.Induction <> m:62 var
+R26452:26452 LF.Induction <> p:63 var
+R26458:26461 LF.Basics <> ::nat_scope:x_'+'_x not
+R26467:26467 LF.Basics <> ::nat_scope:x_'+'_x not
+R26457:26457 LF.Induction <> m:62 var
+R26463:26465 LF.Basics <> ::nat_scope:x_'+'_x not
+R26462:26462 LF.Induction <> n:61 var
+R26466:26466 LF.Induction <> p:63 var
+R26503:26506 LF.Basics <> ::nat_scope:x_'+'_x not
+R26512:26512 LF.Basics <> ::nat_scope:x_'+'_x not
+R26508:26510 LF.Basics <> ::nat_scope:x_'+'_x not
+R26521:26521 LF.Basics <> ::nat_scope:x_'+'_x not
+R26525:26526 LF.Basics <> ::nat_scope:x_'+'_x not
+R26523:26523 LF.Basics <> ::nat_scope:x_'+'_x not
+R26503:26506 LF.Basics <> ::nat_scope:x_'+'_x not
+R26512:26512 LF.Basics <> ::nat_scope:x_'+'_x not
+R26508:26510 LF.Basics <> ::nat_scope:x_'+'_x not
+R26521:26521 LF.Basics <> ::nat_scope:x_'+'_x not
+R26525:26526 LF.Basics <> ::nat_scope:x_'+'_x not
+R26523:26523 LF.Basics <> ::nat_scope:x_'+'_x not
+R26545:26545 LF.Basics <> ::nat_scope:x_'+'_x not
+R26556:26556 LF.Basics <> ::nat_scope:x_'+'_x not
+R26545:26545 LF.Basics <> ::nat_scope:x_'+'_x not
+R26556:26556 LF.Basics <> ::nat_scope:x_'+'_x not
+R26575:26583 LF.Induction <> add_assoc thm
+R26575:26583 LF.Induction <> add_assoc thm
+R26575:26583 LF.Induction <> add_assoc thm
+R26611:26618 LF.Induction <> add_comm thm
+R26611:26618 LF.Induction <> add_comm thm
+R26635:26636 LF.Basics <> ::nat_scope:x_'+'_x not
+R26640:26640 LF.Basics <> ::nat_scope:x_'+'_x not
+R26638:26638 LF.Basics <> ::nat_scope:x_'+'_x not
+R26652:26652 LF.Basics <> ::nat_scope:x_'+'_x not
+R26650:26650 LF.Basics <> ::nat_scope:x_'+'_x not
+R26635:26636 LF.Basics <> ::nat_scope:x_'+'_x not
+R26640:26640 LF.Basics <> ::nat_scope:x_'+'_x not
+R26638:26638 LF.Basics <> ::nat_scope:x_'+'_x not
+R26652:26652 LF.Basics <> ::nat_scope:x_'+'_x not
+R26650:26650 LF.Basics <> ::nat_scope:x_'+'_x not
+R26684:26692 LF.Induction <> add_assoc thm
+R26684:26692 LF.Induction <> add_assoc thm
+R26684:26692 LF.Induction <> add_assoc thm
+ind 26897:26899 <> bin
+constr 26915:26915 <> Z
+constr 26921:26922 <> B0
+constr 26938:26939 <> B1
+R26929:26931 LF.Induction <> bin:64 ind
+binder 26925:26925 <> n:66
+R26946:26948 LF.Induction <> bin:64 ind
+binder 26942:26942 <> n:67
+scheme 26897:26899 <> bin_rect
+scheme 26897:26899 <> bin_ind
+scheme 26897:26899 <> bin_rec
+scheme 26897:26899 <> bin_sind
+def 27194:27197 <> incr
+R27202:27204 LF.Induction <> bin ind
+binder 27200:27200 <> m:68
+R27209:27211 LF.Induction <> bin ind
+R27224:27224 LF.Induction <> m:68 var
+R27235:27235 LF.Induction <> Z constr
+R27240:27241 LF.Induction <> B1 constr
+R27243:27243 LF.Induction <> Z constr
+R27248:27249 LF.Induction <> B0 constr
+R27256:27257 LF.Induction <> B1 constr
+R27265:27266 LF.Induction <> B1 constr
+R27273:27274 LF.Induction <> B0 constr
+R27277:27280 LF.Induction <> incr:69 def
+def 27302:27311 <> bin_to_nat
+R27316:27318 LF.Induction <> bin ind
+binder 27314:27314 <> m:71
+R27323:27325 Coq.Init.Datatypes <> nat ind
+R27338:27338 LF.Induction <> m:71 var
+R27348:27348 LF.Induction <> Z constr
+R27358:27359 LF.Induction <> B0 constr
+R27367:27369 LF.Basics <> ::nat_scope:x_'*'_x not
+R27370:27379 LF.Induction <> bin_to_nat:72 def
+R27386:27387 LF.Induction <> B1 constr
+R27395:27397 LF.Basics <> ::nat_scope:x_'+'_x not
+R27399:27400 LF.Basics <> ::nat_scope:x_'*'_x not
+R27401:27410 LF.Induction <> bin_to_nat:72 def
+prf 28358:28377 <> bin_to_nat_pres_incr
+R28392:28394 LF.Induction <> bin ind
+binder 28388:28388 <> b:74
+R28418:28420 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28399:28408 LF.Induction <> bin_to_nat def
+R28411:28414 LF.Induction <> incr def
+R28416:28416 LF.Induction <> b:74 var
+R28422:28424 LF.Basics <> ::nat_scope:x_'+'_x not
+R28425:28434 LF.Induction <> bin_to_nat def
+R28436:28436 LF.Induction <> b:74 var
+R28518:28524 LF.Induction <> add_0_r thm
+R28518:28524 LF.Induction <> add_0_r thm
+R28518:28524 LF.Induction <> add_0_r thm
+R28561:28567 LF.Induction <> add_0_r thm
+R28561:28567 LF.Induction <> add_0_r thm
+R28561:28567 LF.Induction <> add_0_r thm
+R28578:28584 LF.Induction <> add_0_r thm
+R28578:28584 LF.Induction <> add_0_r thm
+R28578:28584 LF.Induction <> add_0_r thm
+R28618:28626 LF.Induction <> plus_n_Sm thm
+R28618:28626 LF.Induction <> plus_n_Sm thm
+R28618:28626 LF.Induction <> plus_n_Sm thm
+def 28794:28803 <> nat_to_bin
+R28808:28810 Coq.Init.Datatypes <> nat ind
+binder 28806:28806 <> n:75
+R28815:28817 LF.Induction <> bin ind
+R28828:28828 LF.Induction <> n:75 var
+R28846:28846 LF.Induction <> Z constr
+R28854:28854 Coq.Init.Datatypes <> S constr
+R28861:28864 LF.Induction <> incr def
+R28866:28875 LF.Induction <> nat_to_bin:76 def
+R28877:28877 LF.Induction <> n:75 var
+prf 29426:29436 <> nat_bin_nat
+binder 29447:29447 <> n:78
+R29475:29477 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29450:29459 LF.Induction <> bin_to_nat def
+R29462:29471 LF.Induction <> nat_to_bin def
+R29473:29473 LF.Induction <> n:78 var
+R29478:29478 LF.Induction <> n:78 var
+R29574:29593 LF.Induction <> bin_to_nat_pres_incr thm
+R29574:29593 LF.Induction <> bin_to_nat_pres_incr thm
+R29574:29593 LF.Induction <> bin_to_nat_pres_incr thm
+R29604:29611 LF.Basics <> plus_1_l thm
+R29604:29611 LF.Basics <> plus_1_l thm
+R29604:29611 LF.Basics <> plus_1_l thm
+prf 29980:29996 <> bin_nat_bin_fails
+binder 30007:30007 <> b:79
+R30035:30037 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30010:30019 LF.Induction <> nat_to_bin def
+R30022:30031 LF.Induction <> bin_to_nat def
+R30033:30033 LF.Induction <> b:79 var
+R30038:30038 LF.Induction <> b:79 var
+prf 30382:30392 <> double_incr
+R30407:30409 Coq.Init.Datatypes <> nat ind
+binder 30403:30403 <> n:80
+R30424:30426 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30412:30417 LF.Induction <> double def
+R30420:30420 Coq.Init.Datatypes <> S constr
+R30422:30422 LF.Induction <> n:80 var
+R30427:30427 Coq.Init.Datatypes <> S constr
+R30430:30430 Coq.Init.Datatypes <> S constr
+R30433:30438 LF.Induction <> double def
+R30440:30440 LF.Induction <> n:80 var
+def 30559:30568 <> double_bin
+R30573:30575 LF.Induction <> bin ind
+binder 30571:30571 <> b:81
+R30580:30582 LF.Induction <> bin ind
+R30595:30595 LF.Induction <> b:81 var
+R30606:30606 LF.Induction <> Z constr
+R30611:30611 LF.Induction <> Z constr
+R30623:30624 LF.Induction <> B0 constr
+def 30702:30716 <> double_bin_zero
+R30732:30734 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30720:30729 LF.Induction <> double_bin def
+R30731:30731 LF.Induction <> Z constr
+R30735:30735 LF.Induction <> Z constr
+prf 30834:30848 <> double_incr_bin
+binder 30859:30859 <> b:83
+R30885:30887 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30866:30875 LF.Induction <> double_bin def
+R30878:30881 LF.Induction <> incr def
+R30883:30883 LF.Induction <> b:83 var
+R30888:30891 LF.Induction <> incr def
+R30894:30897 LF.Induction <> incr def
+R30900:30909 LF.Induction <> double_bin def
+R30911:30911 LF.Induction <> b:83 var
+prf 31091:31107 <> bin_nat_bin_fails
+binder 31118:31118 <> b:84
+R31146:31148 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31121:31130 LF.Induction <> nat_to_bin def
+R31133:31142 LF.Induction <> bin_to_nat def
+R31144:31144 LF.Induction <> b:84 var
+R31149:31149 LF.Induction <> b:84 var
+def 32605:32613 <> normalize
+R32618:32620 LF.Induction <> bin ind
+binder 32616:32616 <> b:85
+R32625:32627 LF.Induction <> bin ind
+R32640:32640 LF.Induction <> b:85 var
+R32651:32651 LF.Induction <> Z constr
+R32656:32656 LF.Induction <> Z constr
+R32662:32663 LF.Induction <> B0 constr
+R32670:32679 LF.Induction <> double_bin def
+R32681:32689 LF.Induction <> normalize:86 def
+R32699:32700 LF.Induction <> B1 constr
+R32707:32710 LF.Induction <> incr def
+R32712:32721 LF.Induction <> double_bin def
+R32723:32731 LF.Induction <> normalize:86 def
+prf 33394:33404 <> double_bin'
+binder 33415:33415 <> m:88
+R33437:33439 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33419:33428 LF.Induction <> nat_to_bin def
+R33432:33434 LF.Basics <> ::nat_scope:x_'+'_x not
+R33431:33431 LF.Induction <> m:88 var
+R33435:33435 LF.Induction <> m:88 var
+R33440:33449 LF.Induction <> double_bin def
+R33452:33461 LF.Induction <> nat_to_bin def
+R33463:33463 LF.Induction <> m:88 var
+R33560:33567 LF.Induction <> add_comm thm
+R33560:33567 LF.Induction <> add_comm thm
+R33560:33567 LF.Induction <> add_comm thm
+R33602:33616 LF.Induction <> double_incr_bin thm
+R33602:33616 LF.Induction <> double_incr_bin thm
+R33602:33616 LF.Induction <> double_incr_bin thm
+prf 33648:33658 <> bin_nat_bin
+binder 33669:33669 <> b:89
+R33697:33699 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33672:33681 LF.Induction <> nat_to_bin def
+R33684:33693 LF.Induction <> bin_to_nat def
+R33695:33695 LF.Induction <> b:89 var
+R33700:33708 LF.Induction <> normalize def
+R33710:33710 LF.Induction <> b:89 var
+R33792:33798 LF.Induction <> add_0_r thm
+R33792:33798 LF.Induction <> add_0_r thm
+R33792:33798 LF.Induction <> add_0_r thm
+R33830:33840 LF.Induction <> double_bin' thm
+R33830:33840 LF.Induction <> double_bin' thm
+R33830:33840 LF.Induction <> double_bin' thm
+R33877:33883 LF.Induction <> add_0_r thm
+R33877:33883 LF.Induction <> add_0_r thm
+R33877:33883 LF.Induction <> add_0_r thm
+R33915:33925 LF.Induction <> double_bin' thm
+R33915:33925 LF.Induction <> double_bin' thm
+R33915:33925 LF.Induction <> double_bin' thm

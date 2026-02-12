@@ -1,0 +1,1536 @@
+DIGEST e22b4db4be7308c836df2ef5d0a09c03
+FLF.Basics
+ind 5853:5855 <> day
+constr 5871:5876 <> monday
+constr 5882:5888 <> tuesday
+constr 5894:5902 <> wednesday
+constr 5908:5915 <> thursday
+constr 5921:5926 <> friday
+constr 5932:5939 <> saturday
+constr 5945:5950 <> sunday
+scheme 5853:5855 <> day_rect
+scheme 5853:5855 <> day_ind
+scheme 5853:5855 <> day_rec
+scheme 5853:5855 <> day_sind
+def 6129:6144 <> next_working_day
+R6149:6151 LF.Basics <> day ind
+binder 6147:6147 <> d:3
+R6156:6158 LF.Basics <> day ind
+R6171:6171 LF.Basics <> d:3 var
+R6182:6187 LF.Basics <> monday constr
+R6195:6201 LF.Basics <> tuesday constr
+R6207:6213 LF.Basics <> tuesday constr
+R6220:6228 LF.Basics <> wednesday constr
+R6234:6242 LF.Basics <> wednesday constr
+R6247:6254 LF.Basics <> thursday constr
+R6260:6267 LF.Basics <> thursday constr
+R6273:6278 LF.Basics <> friday constr
+R6284:6289 LF.Basics <> friday constr
+R6297:6302 LF.Basics <> monday constr
+R6308:6315 LF.Basics <> saturday constr
+R6321:6326 LF.Basics <> monday constr
+R6332:6337 LF.Basics <> sunday constr
+R6345:6350 LF.Basics <> monday constr
+R6965:6980 LF.Basics <> next_working_day def
+R6982:6987 LF.Basics <> friday constr
+R7024:7039 LF.Basics <> next_working_day def
+R7042:7057 LF.Basics <> next_working_day def
+R7059:7066 LF.Basics <> saturday constr
+def 7587:7607 <> test_next_working_day
+R7612:7612 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7657:7660 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7613:7628 LF.Basics <> next_working_day def
+R7631:7646 LF.Basics <> next_working_day def
+R7648:7655 LF.Basics <> saturday constr
+R7661:7667 LF.Basics <> tuesday constr
+R9211:9216 Coq.Strings.String <> <> lib
+ind 9476:9479 <> bool
+constr 9495:9498 <> true
+constr 9504:9508 <> false
+scheme 9476:9479 <> bool_rect
+scheme 9476:9479 <> bool_ind
+scheme 9476:9479 <> bool_rec
+scheme 9476:9479 <> bool_sind
+def 9600:9603 <> negb
+R9608:9611 LF.Basics <> bool ind
+binder 9606:9606 <> b:7
+R9616:9619 LF.Basics <> bool ind
+R9632:9632 LF.Basics <> b:7 var
+R9643:9646 LF.Basics <> true constr
+R9651:9655 LF.Basics <> false constr
+R9661:9665 LF.Basics <> false constr
+R9670:9673 LF.Basics <> true constr
+def 9694:9697 <> andb
+R9703:9706 LF.Basics <> bool ind
+binder 9700:9701 <> b1:9
+R9713:9716 LF.Basics <> bool ind
+binder 9710:9711 <> b2:10
+R9721:9724 LF.Basics <> bool ind
+R9737:9738 LF.Basics <> b1:9 var
+R9749:9752 LF.Basics <> true constr
+R9757:9758 LF.Basics <> b2:10 var
+R9764:9768 LF.Basics <> false constr
+R9773:9777 LF.Basics <> false constr
+def 9814:9818 <> andb2
+R9824:9827 LF.Basics <> bool ind
+binder 9821:9822 <> b1:12
+R9834:9837 LF.Basics <> bool ind
+binder 9831:9832 <> b2:13
+R9842:9845 LF.Basics <> bool ind
+R9858:9859 LF.Basics <> b1:12 var
+R9870:9873 LF.Basics <> true constr
+R9884:9885 LF.Basics <> b2:13 var
+R9905:9908 LF.Basics <> true constr
+R9913:9916 LF.Basics <> true constr
+R9931:9935 LF.Basics <> false constr
+R9940:9944 LF.Basics <> false constr
+R9965:9969 LF.Basics <> false constr
+R9974:9978 LF.Basics <> false constr
+def 10002:10004 <> orb
+R10010:10013 LF.Basics <> bool ind
+binder 10007:10008 <> b1:16
+R10020:10023 LF.Basics <> bool ind
+binder 10017:10018 <> b2:17
+R10028:10031 LF.Basics <> bool ind
+R10044:10045 LF.Basics <> b1:16 var
+R10056:10059 LF.Basics <> true constr
+R10064:10067 LF.Basics <> true constr
+R10073:10077 LF.Basics <> false constr
+R10082:10083 LF.Basics <> b2:17 var
+def 10766:10774 <> test_orb1
+R10778:10778 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10794:10797 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10779:10781 LF.Basics <> orb def
+R10783:10786 LF.Basics <> true constr
+R10789:10793 LF.Basics <> false constr
+R10798:10801 LF.Basics <> true constr
+def 10845:10853 <> test_orb2
+R10857:10857 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10873:10876 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10858:10860 LF.Basics <> orb def
+R10862:10866 LF.Basics <> false constr
+R10868:10872 LF.Basics <> false constr
+R10877:10881 LF.Basics <> false constr
+def 10925:10933 <> test_orb3
+R10937:10937 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10952:10956 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10938:10940 LF.Basics <> orb def
+R10942:10946 LF.Basics <> false constr
+R10948:10951 LF.Basics <> true constr
+R10957:10960 LF.Basics <> true constr
+def 11004:11012 <> test_orb4
+R11016:11016 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11031:11035 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11017:11019 LF.Basics <> orb def
+R11021:11024 LF.Basics <> true constr
+R11027:11030 LF.Basics <> true constr
+R11036:11039 LF.Basics <> true constr
+R11295:11298 LF.Basics <> andb def
+not 11282:11282 <> :::x_'&&'_x
+R11328:11330 LF.Basics <> orb def
+not 11315:11315 <> :::x_'||'_x
+def 11347:11355 <> test_orb5
+R11381:11383 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11373:11376 LF.Basics <> :::x_'||'_x not
+R11364:11367 LF.Basics <> :::x_'||'_x not
+R11359:11363 LF.Basics <> false constr
+R11368:11372 LF.Basics <> false constr
+R11377:11380 LF.Basics <> true constr
+R11384:11387 LF.Basics <> true constr
+def 11916:11920 <> negb'
+R11925:11928 LF.Basics <> bool ind
+binder 11923:11923 <> b:19
+R11933:11936 LF.Basics <> bool ind
+R11946:11946 LF.Basics <> b:19 var
+R11966:11969 LF.Basics <> true constr
+R11953:11957 LF.Basics <> false constr
+def 11984:11988 <> andb'
+R11994:11997 LF.Basics <> bool ind
+binder 11991:11992 <> b1:20
+R12004:12007 LF.Basics <> bool ind
+binder 12001:12002 <> b2:21
+R12012:12015 LF.Basics <> bool ind
+R12025:12026 LF.Basics <> b1:20 var
+R12043:12047 LF.Basics <> false constr
+R12033:12034 LF.Basics <> b2:21 var
+def 12062:12065 <> orb'
+R12071:12074 LF.Basics <> bool ind
+binder 12068:12069 <> b1:22
+R12081:12084 LF.Basics <> bool ind
+binder 12078:12079 <> b2:23
+R12089:12092 LF.Basics <> bool ind
+R12102:12103 LF.Basics <> b1:22 var
+R12122:12123 LF.Basics <> b2:23 var
+R12110:12113 LF.Basics <> true constr
+ind 12876:12877 <> bw
+constr 12893:12900 <> bw_black
+constr 12906:12913 <> bw_white
+scheme 12876:12877 <> bw_rect
+scheme 12876:12877 <> bw_ind
+scheme 12876:12877 <> bw_rec
+scheme 12876:12877 <> bw_sind
+def 12928:12933 <> invert
+R12939:12940 LF.Basics <> bw ind
+binder 12936:12936 <> x:26
+R12945:12946 LF.Basics <> bw ind
+R12956:12956 LF.Basics <> x:26 var
+R12979:12986 LF.Basics <> bw_black constr
+R12963:12970 LF.Basics <> bw_white constr
+R12999:13004 LF.Basics <> invert def
+R13006:13013 LF.Basics <> bw_black constr
+R13051:13056 LF.Basics <> invert def
+R13058:13065 LF.Basics <> bw_white constr
+def 14056:14060 <> nandb
+R14066:14069 LF.Basics <> bool ind
+binder 14063:14064 <> b1:27
+R14076:14079 LF.Basics <> bool ind
+binder 14073:14074 <> b2:28
+R14084:14087 LF.Basics <> bool ind
+R14097:14098 LF.Basics <> b1:27 var
+R14121:14124 LF.Basics <> true constr
+R14105:14108 LF.Basics <> negb def
+R14110:14111 LF.Basics <> b2:28 var
+def 14137:14147 <> test_nandb1
+R14164:14164 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14181:14184 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14165:14169 LF.Basics <> nandb def
+R14171:14174 LF.Basics <> true constr
+R14176:14180 LF.Basics <> false constr
+R14185:14188 LF.Basics <> true constr
+def 14231:14241 <> test_nandb2
+R14258:14258 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14276:14279 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14259:14263 LF.Basics <> nandb def
+R14265:14269 LF.Basics <> false constr
+R14271:14275 LF.Basics <> false constr
+R14280:14283 LF.Basics <> true constr
+def 14326:14336 <> test_nandb3
+R14353:14353 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14370:14373 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14354:14358 LF.Basics <> nandb def
+R14360:14364 LF.Basics <> false constr
+R14366:14369 LF.Basics <> true constr
+R14374:14377 LF.Basics <> true constr
+def 14420:14430 <> test_nandb4
+R14447:14447 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14463:14466 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14448:14452 LF.Basics <> nandb def
+R14454:14457 LF.Basics <> true constr
+R14459:14462 LF.Basics <> true constr
+R14467:14471 LF.Basics <> false constr
+def 14726:14730 <> andb3
+R14736:14739 LF.Basics <> bool ind
+binder 14733:14734 <> b1:29
+R14746:14749 LF.Basics <> bool ind
+binder 14743:14744 <> b2:30
+R14756:14759 LF.Basics <> bool ind
+binder 14753:14754 <> b3:31
+R14764:14767 LF.Basics <> bool ind
+R14780:14781 LF.Basics <> b1:29 var
+R14793:14796 LF.Basics <> true constr
+R14807:14808 LF.Basics <> b2:30 var
+R14829:14832 LF.Basics <> true constr
+R14837:14838 LF.Basics <> b3:31 var
+R14853:14857 LF.Basics <> false constr
+R14862:14866 LF.Basics <> false constr
+R14888:14892 LF.Basics <> false constr
+R14897:14901 LF.Basics <> false constr
+def 14922:14932 <> test_andb31
+R14951:14951 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14972:14975 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14952:14956 LF.Basics <> andb3 def
+R14958:14961 LF.Basics <> true constr
+R14963:14966 LF.Basics <> true constr
+R14968:14971 LF.Basics <> true constr
+R14976:14979 LF.Basics <> true constr
+def 15022:15032 <> test_andb32
+R15051:15051 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15073:15076 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15052:15056 LF.Basics <> andb3 def
+R15058:15062 LF.Basics <> false constr
+R15064:15067 LF.Basics <> true constr
+R15069:15072 LF.Basics <> true constr
+R15077:15081 LF.Basics <> false constr
+def 15124:15134 <> test_andb33
+R15153:15153 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15175:15178 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15154:15158 LF.Basics <> andb3 def
+R15160:15163 LF.Basics <> true constr
+R15165:15169 LF.Basics <> false constr
+R15171:15174 LF.Basics <> true constr
+R15179:15183 LF.Basics <> false constr
+def 15226:15236 <> test_andb34
+R15255:15255 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15277:15280 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15256:15260 LF.Basics <> andb3 def
+R15262:15265 LF.Basics <> true constr
+R15267:15270 LF.Basics <> true constr
+R15272:15276 LF.Basics <> false constr
+R15281:15285 LF.Basics <> false constr
+R15585:15588 LF.Basics <> true constr
+R15822:15825 LF.Basics <> bool ind
+R15813:15816 LF.Basics <> true constr
+R15850:15853 LF.Basics <> bool ind
+R15835:15838 LF.Basics <> negb def
+R15840:15843 LF.Basics <> true constr
+R16049:16052 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16045:16048 LF.Basics <> bool ind
+R16053:16056 LF.Basics <> bool ind
+R16036:16039 LF.Basics <> negb def
+ind 16813:16815 <> rgb
+constr 16831:16833 <> red
+constr 16839:16843 <> green
+constr 16849:16852 <> blue
+scheme 16813:16815 <> rgb_rect
+scheme 16813:16815 <> rgb_ind
+scheme 16813:16815 <> rgb_rec
+scheme 16813:16815 <> rgb_sind
+ind 16866:16870 <> color
+constr 16886:16890 <> black
+constr 16896:16900 <> white
+constr 16906:16912 <> primary
+R16919:16921 LF.Basics <> rgb ind
+binder 16915:16915 <> p:38
+scheme 16866:16870 <> color_rect
+scheme 16866:16870 <> color_ind
+scheme 16866:16870 <> color_rec
+scheme 16866:16870 <> color_sind
+def 18399:18408 <> monochrome
+R18415:18419 LF.Basics <> color ind
+binder 18411:18411 <> c:39
+R18424:18427 LF.Basics <> bool ind
+R18440:18440 LF.Basics <> c:39 var
+R18451:18455 LF.Basics <> black constr
+R18460:18463 LF.Basics <> true constr
+R18469:18473 LF.Basics <> white constr
+R18478:18481 LF.Basics <> true constr
+R18487:18493 LF.Basics <> primary constr
+R18500:18504 LF.Basics <> false constr
+def 18763:18767 <> isred
+R18774:18778 LF.Basics <> color ind
+binder 18770:18770 <> c:41
+R18783:18786 LF.Basics <> bool ind
+R18799:18799 LF.Basics <> c:41 var
+R18810:18814 LF.Basics <> black constr
+R18819:18823 LF.Basics <> false constr
+R18829:18833 LF.Basics <> white constr
+R18838:18842 LF.Basics <> false constr
+R18848:18854 LF.Basics <> primary constr
+R18856:18858 LF.Basics <> red constr
+R18863:18866 LF.Basics <> true constr
+R18872:18878 LF.Basics <> primary constr
+R18885:18889 LF.Basics <> false constr
+mod 19736:19745 <> Playground
+def 19761:19763 Playground foo
+R19767:19769 LF.Basics <> rgb ind
+R19774:19777 LF.Basics <> blue constr
+R19784:19793 LF.Basics Playground <> mod
+def 19808:19810 <> foo
+R19814:19817 LF.Basics <> bool ind
+R19822:19825 LF.Basics <> true constr
+R19852:19854 LF.Basics <> rgb ind
+R19835:19848 LF.Basics <> foo def
+R19869:19872 LF.Basics <> bool ind
+R19863:19865 LF.Basics <> foo def
+mod 19973:19987 <> TuplePlayground
+ind 20401:20403 TuplePlayground bit
+constr 20419:20420 TuplePlayground B1
+constr 20426:20427 TuplePlayground B0
+scheme 20401:20403 TuplePlayground bit_rect
+scheme 20401:20403 TuplePlayground bit_ind
+scheme 20401:20403 TuplePlayground bit_rec
+scheme 20401:20403 TuplePlayground bit_sind
+ind 20441:20446 TuplePlayground nybble
+constr 20462:20465 TuplePlayground bits
+R20482:20484 LF.Basics TuplePlayground bit ind
+binder 20468:20469 <> b0:47
+binder 20471:20472 <> b1:48
+binder 20474:20475 <> b2:49
+binder 20477:20478 <> b3:50
+scheme 20441:20446 TuplePlayground nybble_rect
+scheme 20441:20446 TuplePlayground nybble_ind
+scheme 20441:20446 TuplePlayground nybble_rec
+scheme 20441:20446 TuplePlayground nybble_sind
+R20518:20523 LF.Basics TuplePlayground nybble ind
+R20496:20499 LF.Basics TuplePlayground bits constr
+R20501:20502 LF.Basics TuplePlayground B1 constr
+R20504:20505 LF.Basics TuplePlayground B0 constr
+R20507:20508 LF.Basics TuplePlayground B1 constr
+R20510:20511 LF.Basics TuplePlayground B0 constr
+def 20864:20871 TuplePlayground all_zero
+R20879:20884 LF.Basics TuplePlayground nybble ind
+binder 20874:20875 <> nb:51
+R20889:20892 LF.Basics <> bool ind
+R20905:20906 LF.Basics <> nb:51 var
+R20918:20921 LF.Basics TuplePlayground bits constr
+R20932:20933 LF.Basics TuplePlayground B0 constr
+R20929:20930 LF.Basics TuplePlayground B0 constr
+R20926:20927 LF.Basics TuplePlayground B0 constr
+R20923:20924 LF.Basics TuplePlayground B0 constr
+R20939:20942 LF.Basics <> true constr
+R20949:20952 LF.Basics TuplePlayground bits constr
+R20966:20970 LF.Basics <> false constr
+R20989:20996 LF.Basics TuplePlayground all_zero def
+R20999:21002 LF.Basics TuplePlayground bits constr
+R21004:21005 LF.Basics TuplePlayground B1 constr
+R21007:21008 LF.Basics TuplePlayground B0 constr
+R21010:21011 LF.Basics TuplePlayground B1 constr
+R21013:21014 LF.Basics TuplePlayground B0 constr
+R21052:21059 LF.Basics TuplePlayground all_zero def
+R21062:21065 LF.Basics TuplePlayground bits constr
+R21067:21068 LF.Basics TuplePlayground B0 constr
+R21070:21071 LF.Basics TuplePlayground B0 constr
+R21073:21074 LF.Basics TuplePlayground B0 constr
+R21076:21077 LF.Basics TuplePlayground B0 constr
+R21110:21124 LF.Basics TuplePlayground <> mod
+mod 21451:21463 <> NatPlayground
+ind 23308:23310 NatPlayground nat
+constr 23326:23326 NatPlayground O
+constr 23332:23332 NatPlayground S
+R23339:23341 LF.Basics <> nat:53 ind
+binder 23335:23335 <> n:55
+scheme 23308:23310 NatPlayground nat_rect
+scheme 23308:23310 NatPlayground nat_ind
+scheme 23308:23310 NatPlayground nat_rec
+scheme 23308:23310 NatPlayground nat_sind
+ind 25147:25154 NatPlayground otherNat
+constr 25170:25173 NatPlayground stop
+constr 25179:25182 NatPlayground tick
+R25191:25198 LF.Basics <> otherNat:56 ind
+binder 25185:25187 <> foo:58
+scheme 25147:25154 NatPlayground otherNat_rect
+scheme 25147:25154 NatPlayground otherNat_ind
+scheme 25147:25154 NatPlayground otherNat_rec
+scheme 25147:25154 NatPlayground otherNat_sind
+def 25509:25512 NatPlayground pred
+R25519:25521 LF.Basics NatPlayground nat ind
+binder 25515:25515 <> n:59
+R25526:25528 LF.Basics NatPlayground nat ind
+R25541:25541 LF.Basics <> n:59 var
+R25552:25552 LF.Basics NatPlayground O constr
+R25557:25557 LF.Basics NatPlayground O constr
+R25563:25563 LF.Basics NatPlayground S constr
+R25823:25835 LF.Basics NatPlayground <> mod
+R26175:26175 Coq.Init.Datatypes <> S constr
+R26178:26178 Coq.Init.Datatypes <> S constr
+R26181:26181 Coq.Init.Datatypes <> S constr
+R26184:26184 Coq.Init.Datatypes <> S constr
+R26186:26186 Coq.Init.Datatypes <> O constr
+def 26224:26231 <> minustwo
+R26238:26240 Coq.Init.Datatypes <> nat ind
+binder 26234:26234 <> n:61
+R26245:26247 Coq.Init.Datatypes <> nat ind
+R26260:26260 LF.Basics <> n:61 var
+R26271:26271 Coq.Init.Datatypes <> O constr
+R26276:26276 Coq.Init.Datatypes <> O constr
+R26282:26282 Coq.Init.Datatypes <> S constr
+R26284:26284 Coq.Init.Datatypes <> O constr
+R26289:26289 Coq.Init.Datatypes <> O constr
+R26295:26295 Coq.Init.Datatypes <> S constr
+R26298:26298 Coq.Init.Datatypes <> S constr
+R26327:26334 LF.Basics <> minustwo def
+R26490:26493 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26487:26489 Coq.Init.Datatypes <> nat ind
+R26494:26496 Coq.Init.Datatypes <> nat ind
+R26476:26476 Coq.Init.Datatypes <> S constr
+R26519:26522 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26516:26518 Coq.Init.Datatypes <> nat ind
+R26523:26525 Coq.Init.Datatypes <> nat ind
+R26505:26508 Coq.Init.Peano <> pred abbrev
+R26548:26551 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26545:26547 Coq.Init.Datatypes <> nat ind
+R26552:26554 Coq.Init.Datatypes <> nat ind
+R26534:26541 LF.Basics <> minustwo def
+def 27789:27792 <> even
+R27797:27799 Coq.Init.Datatypes <> nat ind
+binder 27795:27795 <> n:63
+R27804:27807 LF.Basics <> bool ind
+R27820:27820 LF.Basics <> n:63 var
+R27831:27831 Coq.Init.Datatypes <> O constr
+R27843:27846 LF.Basics <> true constr
+R27852:27852 Coq.Init.Datatypes <> S constr
+R27854:27854 Coq.Init.Datatypes <> O constr
+R27864:27868 LF.Basics <> false constr
+R27874:27874 Coq.Init.Datatypes <> S constr
+R27877:27877 Coq.Init.Datatypes <> S constr
+R27886:27889 LF.Basics <> even:64 def
+def 28011:28013 <> odd
+R28018:28020 Coq.Init.Datatypes <> nat ind
+binder 28016:28016 <> n:66
+R28025:28028 LF.Basics <> bool ind
+R28035:28038 LF.Basics <> negb def
+R28041:28044 LF.Basics <> even def
+R28046:28046 LF.Basics <> n:66 var
+def 28059:28067 <> test_odd1
+R28078:28080 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28073:28075 LF.Basics <> odd def
+R28081:28084 LF.Basics <> true constr
+def 28128:28136 <> test_odd2
+R28147:28149 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28142:28144 LF.Basics <> odd def
+R28150:28154 LF.Basics <> false constr
+mod 28464:28477 <> NatPlayground2
+def 28490:28493 NatPlayground2 plus
+R28500:28502 Coq.Init.Datatypes <> nat ind
+binder 28496:28496 <> n:67
+R28510:28512 Coq.Init.Datatypes <> nat ind
+binder 28506:28506 <> m:68
+R28517:28519 Coq.Init.Datatypes <> nat ind
+R28532:28532 LF.Basics <> n:67 var
+R28543:28543 Coq.Init.Datatypes <> O constr
+R28548:28548 LF.Basics <> m:68 var
+R28554:28554 Coq.Init.Datatypes <> S constr
+R28562:28562 Coq.Init.Datatypes <> S constr
+R28565:28568 LF.Basics <> plus:69 def
+R28573:28573 LF.Basics <> m:68 var
+R28644:28647 LF.Basics NatPlayground2 plus def
+def 29414:29417 NatPlayground2 mult
+R29426:29428 Coq.Init.Datatypes <> nat ind
+binder 29420:29420 <> n:71
+binder 29422:29422 <> m:72
+R29433:29435 Coq.Init.Datatypes <> nat ind
+R29448:29448 LF.Basics <> n:71 var
+R29459:29459 Coq.Init.Datatypes <> O constr
+R29464:29464 Coq.Init.Datatypes <> O constr
+R29470:29470 Coq.Init.Datatypes <> S constr
+R29478:29481 LF.Basics NatPlayground2 plus def
+R29483:29483 LF.Basics <> m:72 var
+R29486:29489 LF.Basics <> mult:73 def
+R29494:29494 LF.Basics <> m:72 var
+def 29513:29522 NatPlayground2 test_mult1
+R29525:29525 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29534:29537 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29526:29529 LF.Basics NatPlayground2 mult def
+def 29666:29670 NatPlayground2 minus
+R29677:29679 Coq.Init.Datatypes <> nat ind
+binder 29673:29673 <> n:75
+binder 29675:29675 <> m:76
+R29684:29686 Coq.Init.Datatypes <> nat ind
+R29702:29702 LF.Basics <> m:76 var
+R29699:29699 LF.Basics <> n:75 var
+R29713:29713 Coq.Init.Datatypes <> O constr
+R29727:29727 Coq.Init.Datatypes <> O constr
+R29733:29733 Coq.Init.Datatypes <> S constr
+R29739:29739 Coq.Init.Datatypes <> O constr
+R29747:29747 LF.Basics <> n:75 var
+R29753:29753 Coq.Init.Datatypes <> S constr
+R29759:29759 Coq.Init.Datatypes <> S constr
+R29767:29771 LF.Basics <> minus:77 def
+R29791:29804 LF.Basics NatPlayground2 <> mod
+def 29817:29819 <> exp
+R29835:29837 Coq.Init.Datatypes <> nat ind
+binder 29822:29825 <> base:80
+binder 29827:29831 <> power:81
+R29842:29844 Coq.Init.Datatypes <> nat ind
+R29857:29861 LF.Basics <> power:81 var
+R29872:29872 Coq.Init.Datatypes <> O constr
+R29877:29877 Coq.Init.Datatypes <> S constr
+R29879:29879 Coq.Init.Datatypes <> O constr
+R29885:29885 Coq.Init.Datatypes <> S constr
+R29892:29895 Coq.Init.Peano <> mult abbrev
+R29897:29900 LF.Basics <> base:80 var
+R29903:29905 LF.Basics <> exp:82 def
+R29907:29910 LF.Basics <> base:80 var
+def 30382:30390 <> factorial
+R30395:30397 Coq.Init.Datatypes <> nat ind
+binder 30393:30393 <> n:84
+R30402:30404 Coq.Init.Datatypes <> nat ind
+R30417:30417 LF.Basics <> n:84 var
+R30428:30428 Coq.Init.Datatypes <> O constr
+R30438:30438 Coq.Init.Datatypes <> S constr
+R30445:30448 Coq.Init.Peano <> mult abbrev
+R30450:30450 LF.Basics <> n:84 var
+R30453:30461 LF.Basics <> factorial:85 def
+def 30482:30496 <> test_factorial1
+R30508:30508 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30520:30523 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30509:30517 LF.Basics <> factorial def
+def 30567:30581 <> test_factorial2
+R30593:30593 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30605:30609 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30620:30620 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30594:30602 LF.Basics <> factorial def
+R30610:30613 Coq.Init.Peano <> mult abbrev
+R30841:30844 Coq.Init.Peano <> plus abbrev
+not 30829:30829 <> ::nat_scope:x_'+'_x
+R30965:30969 Coq.Init.Peano <> minus abbrev
+not 30953:30953 <> ::nat_scope:x_'-'_x
+R31090:31093 Coq.Init.Peano <> mult abbrev
+not 31078:31078 <> ::nat_scope:x_'*'_x
+R31216:31218 Coq.Init.Datatypes <> nat ind
+R31201:31201 LF.Basics <> ::nat_scope:x_'+'_x not
+R31207:31210 LF.Basics <> ::nat_scope:x_'+'_x not
+R31203:31205 LF.Basics <> ::nat_scope:x_'+'_x not
+def 32119:32121 <> eqb
+R32130:32132 Coq.Init.Datatypes <> nat ind
+binder 32124:32124 <> n:87
+binder 32126:32126 <> m:88
+R32137:32140 LF.Basics <> bool ind
+R32153:32153 LF.Basics <> n:87 var
+R32164:32164 Coq.Init.Datatypes <> O constr
+R32175:32175 LF.Basics <> m:88 var
+R32193:32193 Coq.Init.Datatypes <> O constr
+R32198:32201 LF.Basics <> true constr
+R32214:32214 Coq.Init.Datatypes <> S constr
+R32222:32226 LF.Basics <> false constr
+R32245:32245 Coq.Init.Datatypes <> S constr
+R32259:32259 LF.Basics <> m:88 var
+R32280:32280 Coq.Init.Datatypes <> O constr
+R32285:32289 LF.Basics <> false constr
+R32305:32305 Coq.Init.Datatypes <> S constr
+R32313:32315 LF.Basics <> eqb:89 def
+def 32497:32499 <> leb
+R32508:32510 Coq.Init.Datatypes <> nat ind
+binder 32502:32502 <> n:93
+binder 32504:32504 <> m:94
+R32515:32518 LF.Basics <> bool ind
+R32531:32531 LF.Basics <> n:93 var
+R32542:32542 Coq.Init.Datatypes <> O constr
+R32547:32550 LF.Basics <> true constr
+R32556:32556 Coq.Init.Datatypes <> S constr
+R32576:32576 LF.Basics <> m:94 var
+R32591:32591 Coq.Init.Datatypes <> O constr
+R32596:32600 LF.Basics <> false constr
+R32610:32610 Coq.Init.Datatypes <> S constr
+R32618:32620 LF.Basics <> leb:95 def
+def 32654:32662 <> test_leb1
+R32687:32689 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32680:32682 LF.Basics <> leb def
+R32690:32693 LF.Basics <> true constr
+def 32737:32745 <> test_leb2
+R32770:32772 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32763:32765 LF.Basics <> leb def
+R32773:32776 LF.Basics <> true constr
+def 32820:32828 <> test_leb3
+R32853:32855 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32846:32848 LF.Basics <> leb def
+R32856:32860 LF.Basics <> false constr
+R33014:33016 LF.Basics <> eqb def
+not 33001:33001 <> ::nat_scope:x_'=?'_x
+R33073:33075 LF.Basics <> leb def
+not 33059:33059 <> ::nat_scope:x_'<=?'_x
+def 33118:33127 <> test_leb3'
+R33130:33130 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33138:33141 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33132:33136 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R33142:33146 LF.Basics <> false constr
+def 33931:33933 <> ltb
+R33942:33944 Coq.Init.Datatypes <> nat ind
+binder 33936:33936 <> n:98
+binder 33938:33938 <> m:99
+R33949:33952 LF.Basics <> bool ind
+R33959:33962 LF.Basics <> negb def
+R33965:33967 LF.Basics <> leb def
+R33969:33969 LF.Basics <> m:99 var
+R33971:33971 LF.Basics <> n:98 var
+R33998:34000 LF.Basics <> ltb def
+not 33985:33985 <> ::nat_scope:x_'<?'_x
+def 34043:34051 <> test_ltb1
+R34066:34066 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34074:34077 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34067:34069 LF.Basics <> ltb def
+R34078:34082 LF.Basics <> false constr
+def 34125:34133 <> test_ltb2
+R34148:34148 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34156:34159 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34149:34151 LF.Basics <> ltb def
+R34160:34163 LF.Basics <> true constr
+def 34206:34214 <> test_ltb3
+R34229:34229 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34237:34240 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34230:34232 LF.Basics <> ltb def
+R34241:34245 LF.Basics <> false constr
+prf 35264:35271 <> plus_O_n
+R35286:35288 Coq.Init.Datatypes <> nat ind
+binder 35282:35282 <> n:100
+R35296:35298 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R35292:35294 LF.Basics <> ::nat_scope:x_'+'_x not
+R35295:35295 LF.Basics <> n:100 var
+R35299:35299 LF.Basics <> n:100 var
+prf 36207:36215 <> plus_O_n'
+R36230:36232 Coq.Init.Datatypes <> nat ind
+binder 36226:36226 <> n:101
+R36240:36242 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36236:36238 LF.Basics <> ::nat_scope:x_'+'_x not
+R36239:36239 LF.Basics <> n:101 var
+R36243:36243 LF.Basics <> n:101 var
+prf 37959:37968 <> plus_O_n''
+R37983:37985 Coq.Init.Datatypes <> nat ind
+binder 37979:37979 <> n:102
+R37993:37995 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37989:37991 LF.Basics <> ::nat_scope:x_'+'_x not
+R37992:37992 LF.Basics <> n:102 var
+R37996:37996 LF.Basics <> n:102 var
+prf 38431:38438 <> plus_1_l
+R38451:38453 Coq.Init.Datatypes <> nat ind
+binder 38449:38449 <> n:103
+R38461:38463 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R38457:38459 LF.Basics <> ::nat_scope:x_'+'_x not
+R38460:38460 LF.Basics <> n:103 var
+R38464:38464 Coq.Init.Datatypes <> S constr
+R38466:38466 LF.Basics <> n:103 var
+prf 38516:38523 <> mult_0_l
+R38536:38538 Coq.Init.Datatypes <> nat ind
+binder 38534:38534 <> n:104
+R38546:38548 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R38542:38544 LF.Basics <> ::nat_scope:x_'*'_x not
+R38545:38545 LF.Basics <> n:104 var
+prf 39138:39152 <> plus_id_example
+R39167:39169 Coq.Init.Datatypes <> nat ind
+binder 39163:39163 <> n:105
+binder 39165:39165 <> m:106
+R39179:39184 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39175:39177 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39174:39174 LF.Basics <> n:105 var
+R39178:39178 LF.Basics <> m:106 var
+R39190:39192 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39186:39188 LF.Basics <> ::nat_scope:x_'+'_x not
+R39185:39185 LF.Basics <> n:105 var
+R39189:39189 LF.Basics <> n:105 var
+R39194:39196 LF.Basics <> ::nat_scope:x_'+'_x not
+R39193:39193 LF.Basics <> m:106 var
+R39197:39197 LF.Basics <> m:106 var
+prf 41204:41219 <> plus_id_exercise
+R41238:41240 Coq.Init.Datatypes <> nat ind
+binder 41230:41230 <> n:107
+binder 41232:41232 <> m:108
+binder 41234:41234 <> o:109
+R41250:41253 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41246:41248 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41245:41245 LF.Basics <> n:107 var
+R41249:41249 LF.Basics <> m:108 var
+R41259:41262 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41255:41257 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41254:41254 LF.Basics <> m:108 var
+R41258:41258 LF.Basics <> o:109 var
+R41268:41270 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41264:41266 LF.Basics <> ::nat_scope:x_'+'_x not
+R41263:41263 LF.Basics <> n:107 var
+R41267:41267 LF.Basics <> m:108 var
+R41272:41274 LF.Basics <> ::nat_scope:x_'+'_x not
+R41271:41271 LF.Basics <> m:108 var
+R41275:41275 LF.Basics <> o:109 var
+R42328:42335 Coq.Init.Peano <> mult_n_O thm
+R42382:42390 Coq.Init.Peano <> mult_n_Sm thm
+prf 42825:42836 <> mult_n_0_m_0
+R42853:42855 Coq.Init.Datatypes <> nat ind
+binder 42847:42847 <> p:110
+binder 42849:42849 <> q:111
+R42877:42879 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42860:42860 LF.Basics <> ::nat_scope:x_'+'_x not
+R42866:42870 LF.Basics <> ::nat_scope:x_'+'_x not
+R42876:42876 LF.Basics <> ::nat_scope:x_'+'_x not
+R42862:42864 LF.Basics <> ::nat_scope:x_'*'_x not
+R42861:42861 LF.Basics <> p:110 var
+R42872:42874 LF.Basics <> ::nat_scope:x_'*'_x not
+R42871:42871 LF.Basics <> q:111 var
+R42917:42924 Coq.Init.Peano <> mult_n_O thm
+R42917:42924 Coq.Init.Peano <> mult_n_O thm
+R42917:42924 Coq.Init.Peano <> mult_n_O thm
+R42940:42947 Coq.Init.Peano <> mult_n_O thm
+R42940:42947 Coq.Init.Peano <> mult_n_O thm
+R42940:42947 Coq.Init.Peano <> mult_n_O thm
+prf 43131:43138 <> mult_n_1
+R43153:43155 Coq.Init.Datatypes <> nat ind
+binder 43149:43149 <> p:112
+R43165:43167 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43161:43163 LF.Basics <> ::nat_scope:x_'*'_x not
+R43160:43160 LF.Basics <> p:112 var
+R43168:43168 LF.Basics <> p:112 var
+R43203:43211 Coq.Init.Peano <> mult_n_Sm thm
+R43203:43211 Coq.Init.Peano <> mult_n_Sm thm
+R43203:43211 Coq.Init.Peano <> mult_n_Sm thm
+R43227:43234 Coq.Init.Peano <> mult_n_O thm
+R43227:43234 Coq.Init.Peano <> mult_n_O thm
+R43227:43234 Coq.Init.Peano <> mult_n_O thm
+prf 43766:43786 <> plus_1_neq_0_firsttry
+R43801:43803 Coq.Init.Datatypes <> nat ind
+binder 43797:43797 <> n:113
+R43820:43822 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43808:43808 LF.Basics <> ::nat_scope:x_'=?'_x not
+R43814:43818 LF.Basics <> ::nat_scope:x_'=?'_x not
+R43810:43812 LF.Basics <> ::nat_scope:x_'+'_x not
+R43809:43809 LF.Basics <> n:113 var
+R43823:43827 LF.Basics <> false constr
+prf 44777:44788 <> plus_1_neq_0
+R44803:44805 Coq.Init.Datatypes <> nat ind
+binder 44799:44799 <> n:114
+R44822:44824 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44810:44810 LF.Basics <> ::nat_scope:x_'=?'_x not
+R44816:44820 LF.Basics <> ::nat_scope:x_'=?'_x not
+R44812:44814 LF.Basics <> ::nat_scope:x_'+'_x not
+R44811:44811 LF.Basics <> n:114 var
+R44825:44829 LF.Basics <> false constr
+prf 48342:48356 <> negb_involutive
+R48371:48374 LF.Basics <> bool ind
+binder 48367:48367 <> b:115
+R48392:48394 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R48379:48382 LF.Basics <> negb def
+R48385:48388 LF.Basics <> negb def
+R48390:48390 LF.Basics <> b:115 var
+R48395:48395 LF.Basics <> b:115 var
+prf 49129:49144 <> andb_commutative
+binder 49155:49155 <> b:116
+binder 49157:49157 <> c:117
+R49168:49170 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49160:49163 LF.Basics <> andb def
+R49165:49165 LF.Basics <> b:116 var
+R49167:49167 LF.Basics <> c:117 var
+R49171:49174 LF.Basics <> andb def
+R49176:49176 LF.Basics <> c:117 var
+R49178:49178 LF.Basics <> b:116 var
+prf 49701:49717 <> andb_commutative'
+binder 49728:49728 <> b:118
+binder 49730:49730 <> c:119
+R49741:49743 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49733:49736 LF.Basics <> andb def
+R49738:49738 LF.Basics <> b:118 var
+R49740:49740 LF.Basics <> c:119 var
+R49744:49747 LF.Basics <> andb def
+R49749:49749 LF.Basics <> c:119 var
+R49751:49751 LF.Basics <> b:118 var
+prf 50292:50305 <> andb3_exchange
+binder 50318:50318 <> b:120
+binder 50320:50320 <> c:121
+binder 50322:50322 <> d:122
+R50342:50344 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R50325:50328 LF.Basics <> andb def
+R50331:50334 LF.Basics <> andb def
+R50336:50336 LF.Basics <> b:120 var
+R50338:50338 LF.Basics <> c:121 var
+R50341:50341 LF.Basics <> d:122 var
+R50345:50348 LF.Basics <> andb def
+R50351:50354 LF.Basics <> andb def
+R50356:50356 LF.Basics <> b:120 var
+R50358:50358 LF.Basics <> d:122 var
+R50361:50361 LF.Basics <> c:121 var
+prf 51220:51234 <> andb_true_elim2
+R51251:51254 LF.Basics <> bool ind
+binder 51245:51245 <> b:123
+binder 51247:51247 <> c:124
+R51274:51277 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R51267:51269 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R51259:51262 LF.Basics <> andb def
+R51264:51264 LF.Basics <> b:123 var
+R51266:51266 LF.Basics <> c:124 var
+R51270:51273 LF.Basics <> true constr
+R51279:51281 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R51278:51278 LF.Basics <> c:124 var
+R51282:51285 LF.Basics <> true constr
+prf 52271:52283 <> plus_1_neq_0'
+R52298:52300 Coq.Init.Datatypes <> nat ind
+binder 52294:52294 <> n:125
+R52317:52319 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R52305:52305 LF.Basics <> ::nat_scope:x_'=?'_x not
+R52311:52315 LF.Basics <> ::nat_scope:x_'=?'_x not
+R52307:52309 LF.Basics <> ::nat_scope:x_'+'_x not
+R52306:52306 LF.Basics <> n:125 var
+R52320:52324 LF.Basics <> false constr
+prf 52514:52531 <> andb_commutative''
+binder 52544:52544 <> b:126
+binder 52546:52546 <> c:127
+R52557:52559 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R52549:52552 LF.Basics <> andb def
+R52554:52554 LF.Basics <> b:126 var
+R52556:52556 LF.Basics <> c:127 var
+R52560:52563 LF.Basics <> andb def
+R52565:52565 LF.Basics <> c:127 var
+R52567:52567 LF.Basics <> b:126 var
+prf 52733:52748 <> zero_nbeq_plus_1
+R52763:52765 Coq.Init.Datatypes <> nat ind
+binder 52759:52759 <> n:128
+R52782:52784 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R52771:52775 LF.Basics <> ::nat_scope:x_'=?'_x not
+R52781:52781 LF.Basics <> ::nat_scope:x_'=?'_x not
+R52777:52779 LF.Basics <> ::nat_scope:x_'+'_x not
+R52776:52776 LF.Basics <> n:128 var
+R52785:52789 LF.Basics <> false constr
+R53352:53355 Coq.Init.Peano <> plus abbrev
+not 53340:53340 <> ::nat_scope:x_'+'_x
+R53476:53479 Coq.Init.Peano <> mult abbrev
+not 53464:53464 <> ::nat_scope:x_'*'_x
+def 55315:55319 <> plus'
+R55326:55328 Coq.Init.Datatypes <> nat ind
+binder 55322:55322 <> n:129
+R55336:55338 Coq.Init.Datatypes <> nat ind
+binder 55332:55332 <> m:130
+R55343:55345 Coq.Init.Datatypes <> nat ind
+R55358:55358 LF.Basics <> n:129 var
+R55369:55369 Coq.Init.Datatypes <> O constr
+R55374:55374 LF.Basics <> m:130 var
+R55380:55380 Coq.Init.Datatypes <> S constr
+R55388:55388 Coq.Init.Datatypes <> S constr
+R55391:55395 LF.Basics <> plus':131 def
+R55400:55400 LF.Basics <> m:130 var
+prf 57066:57090 <> identity_fn_applied_twice
+R57112:57115 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R57108:57111 LF.Basics <> bool ind
+R57116:57119 LF.Basics <> bool ind
+binder 57104:57104 <> f:133
+R57125:57125 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R57152:57158 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R57138:57141 LF.Basics <> bool ind
+binder 57134:57134 <> x:134
+R57148:57150 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R57145:57145 LF.Basics <> f:133 var
+R57147:57147 LF.Basics <> x:134 var
+R57151:57151 LF.Basics <> x:134 var
+R57171:57174 LF.Basics <> bool ind
+binder 57167:57167 <> b:135
+R57185:57187 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R57178:57178 LF.Basics <> f:133 var
+R57181:57181 LF.Basics <> f:133 var
+R57183:57183 LF.Basics <> b:135 var
+R57188:57188 LF.Basics <> b:135 var
+prf 57527:57551 <> negation_fn_applied_twice
+R57573:57576 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R57569:57572 LF.Basics <> bool ind
+R57577:57580 LF.Basics <> bool ind
+binder 57565:57565 <> f:136
+R57586:57586 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R57618:57624 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R57599:57602 LF.Basics <> bool ind
+binder 57595:57595 <> x:137
+R57609:57611 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R57606:57606 LF.Basics <> f:136 var
+R57608:57608 LF.Basics <> x:137 var
+R57612:57615 LF.Basics <> negb def
+R57617:57617 LF.Basics <> x:137 var
+R57637:57640 LF.Basics <> bool ind
+binder 57633:57633 <> b:138
+R57651:57653 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R57644:57644 LF.Basics <> f:136 var
+R57647:57647 LF.Basics <> f:136 var
+R57649:57649 LF.Basics <> b:138 var
+R57654:57654 LF.Basics <> b:138 var
+def 57835:57876 <> manual_grade_for_negation_fn_applied_twice
+R57880:57885 Coq.Init.Datatypes <> option ind
+R57891:57891 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R57888:57890 Coq.Init.Datatypes <> nat ind
+R57892:57897 Coq.Strings.String <> string ind
+R57903:57906 Coq.Init.Datatypes <> None constr
+prf 58274:58284 <> andb_eq_orb
+R58304:58307 LF.Basics <> bool ind
+binder 58298:58298 <> b:139
+binder 58300:58300 <> c:140
+R58313:58313 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R58332:58338 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R58322:58324 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R58314:58317 LF.Basics <> andb def
+R58319:58319 LF.Basics <> b:139 var
+R58321:58321 LF.Basics <> c:140 var
+R58325:58327 LF.Basics <> orb def
+R58329:58329 LF.Basics <> b:139 var
+R58331:58331 LF.Basics <> c:140 var
+R58340:58342 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R58339:58339 LF.Basics <> b:139 var
+R58343:58343 LF.Basics <> c:140 var
+mod 58957:58964 <> LateDays
+ind 59067:59072 LateDays letter
+constr 59088:59088 LateDays A
+constr 59092:59092 LateDays B
+constr 59096:59096 LateDays C
+constr 59100:59100 LateDays D
+constr 59104:59104 LateDays F
+scheme 59067:59072 LateDays letter_rect
+scheme 59067:59072 LateDays letter_ind
+scheme 59067:59072 LateDays letter_rec
+scheme 59067:59072 LateDays letter_sind
+ind 59209:59216 LateDays modifier
+constr 59232:59235 LateDays Plus
+constr 59239:59245 LateDays Natural
+constr 59249:59253 LateDays Minus
+scheme 59209:59216 LateDays modifier_rect
+scheme 59209:59216 LateDays modifier_ind
+scheme 59209:59216 LateDays modifier_rec
+scheme 59209:59216 LateDays modifier_sind
+ind 59465:59469 LateDays grade
+constr 59483:59487 LateDays Grade
+R59492:59497 LF.Basics LateDays letter ind
+binder 59490:59490 <> l:147
+R59503:59510 LF.Basics LateDays modifier ind
+binder 59501:59501 <> m:148
+scheme 59465:59469 LateDays grade_rect
+scheme 59465:59469 LateDays grade_ind
+scheme 59465:59469 LateDays grade_rec
+scheme 59465:59469 LateDays grade_sind
+ind 60121:60130 LateDays comparison
+constr 60146:60147 LateDays Eq
+constr 60175:60176 LateDays Lt
+constr 60208:60209 LateDays Gt
+scheme 60121:60130 LateDays comparison_rect
+scheme 60121:60130 LateDays comparison_ind
+scheme 60121:60130 LateDays comparison_rec
+scheme 60121:60130 LateDays comparison_sind
+def 61254:61270 LateDays letter_comparison
+R61281:61286 LF.Basics LateDays letter ind
+binder 61273:61274 <> l1:151
+binder 61276:61277 <> l2:152
+R61291:61300 LF.Basics LateDays comparison ind
+R61317:61318 LF.Basics <> l2:152 var
+R61313:61314 LF.Basics <> l1:151 var
+R61329:61329 LF.Basics LateDays A constr
+R61332:61332 LF.Basics LateDays A constr
+R61337:61338 LF.Basics LateDays Eq constr
+R61344:61344 LF.Basics LateDays A constr
+R61352:61353 LF.Basics LateDays Gt constr
+R61359:61359 LF.Basics LateDays B constr
+R61362:61362 LF.Basics LateDays A constr
+R61367:61368 LF.Basics LateDays Lt constr
+R61374:61374 LF.Basics LateDays B constr
+R61377:61377 LF.Basics LateDays B constr
+R61382:61383 LF.Basics LateDays Eq constr
+R61389:61389 LF.Basics LateDays B constr
+R61397:61398 LF.Basics LateDays Gt constr
+R61404:61404 LF.Basics LateDays C constr
+R61408:61408 LF.Basics LateDays A constr
+R61412:61412 LF.Basics LateDays B constr
+R61418:61419 LF.Basics LateDays Lt constr
+R61418:61419 LF.Basics LateDays Lt constr
+R61425:61425 LF.Basics LateDays C constr
+R61428:61428 LF.Basics LateDays C constr
+R61433:61434 LF.Basics LateDays Eq constr
+R61440:61440 LF.Basics LateDays C constr
+R61448:61449 LF.Basics LateDays Gt constr
+R61455:61455 LF.Basics LateDays D constr
+R61459:61459 LF.Basics LateDays A constr
+R61463:61463 LF.Basics LateDays B constr
+R61467:61467 LF.Basics LateDays C constr
+R61473:61474 LF.Basics LateDays Lt constr
+R61473:61474 LF.Basics LateDays Lt constr
+R61473:61474 LF.Basics LateDays Lt constr
+R61480:61480 LF.Basics LateDays D constr
+R61483:61483 LF.Basics LateDays D constr
+R61488:61489 LF.Basics LateDays Eq constr
+R61495:61495 LF.Basics LateDays D constr
+R61503:61504 LF.Basics LateDays Gt constr
+R61510:61510 LF.Basics LateDays F constr
+R61514:61514 LF.Basics LateDays A constr
+R61518:61518 LF.Basics LateDays B constr
+R61522:61522 LF.Basics LateDays C constr
+R61526:61526 LF.Basics LateDays D constr
+R61532:61533 LF.Basics LateDays Lt constr
+R61532:61533 LF.Basics LateDays Lt constr
+R61532:61533 LF.Basics LateDays Lt constr
+R61532:61533 LF.Basics LateDays Lt constr
+R61539:61539 LF.Basics LateDays F constr
+R61542:61542 LF.Basics LateDays F constr
+R61547:61548 LF.Basics LateDays Eq constr
+R61659:61675 LF.Basics LateDays letter_comparison def
+R61677:61677 LF.Basics LateDays B constr
+R61679:61679 LF.Basics LateDays A constr
+R61704:61720 LF.Basics LateDays letter_comparison def
+R61722:61722 LF.Basics LateDays D constr
+R61724:61724 LF.Basics LateDays D constr
+R61749:61765 LF.Basics LateDays letter_comparison def
+R61767:61767 LF.Basics LateDays B constr
+R61769:61769 LF.Basics LateDays F constr
+prf 62025:62044 LateDays letter_comparison_Eq
+binder 62057:62057 <> l:155
+R62081:62083 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R62060:62076 LF.Basics LateDays letter_comparison def
+R62078:62078 LF.Basics <> l:155 var
+R62080:62080 LF.Basics <> l:155 var
+R62084:62085 LF.Basics LateDays Eq constr
+def 62439:62457 LateDays modifier_comparison
+R62468:62475 LF.Basics LateDays modifier ind
+binder 62460:62461 <> m1:156
+binder 62463:62464 <> m2:157
+R62480:62489 LF.Basics LateDays comparison ind
+R62506:62507 LF.Basics <> m2:157 var
+R62502:62503 LF.Basics <> m1:156 var
+R62518:62521 LF.Basics LateDays Plus constr
+R62524:62527 LF.Basics LateDays Plus constr
+R62532:62533 LF.Basics LateDays Eq constr
+R62539:62542 LF.Basics LateDays Plus constr
+R62550:62551 LF.Basics LateDays Gt constr
+R62557:62563 LF.Basics LateDays Natural constr
+R62566:62569 LF.Basics LateDays Plus constr
+R62574:62575 LF.Basics LateDays Lt constr
+R62581:62587 LF.Basics LateDays Natural constr
+R62590:62596 LF.Basics LateDays Natural constr
+R62601:62602 LF.Basics LateDays Eq constr
+R62608:62614 LF.Basics LateDays Natural constr
+R62622:62623 LF.Basics LateDays Gt constr
+R62629:62633 LF.Basics LateDays Minus constr
+R62637:62640 LF.Basics LateDays Plus constr
+R62644:62650 LF.Basics LateDays Natural constr
+R62656:62657 LF.Basics LateDays Lt constr
+R62656:62657 LF.Basics LateDays Lt constr
+R62663:62667 LF.Basics LateDays Minus constr
+R62670:62674 LF.Basics LateDays Minus constr
+R62679:62680 LF.Basics LateDays Eq constr
+def 63325:63340 LateDays grade_comparison
+R63351:63355 LF.Basics LateDays grade ind
+binder 63343:63344 <> g1:160
+binder 63346:63347 <> g2:161
+R63360:63369 LF.Basics LateDays comparison ind
+R63386:63387 LF.Basics <> g2:161 var
+R63382:63383 LF.Basics <> g1:160 var
+R63398:63402 LF.Basics LateDays Grade constr
+R63404:63404 LF.Basics LateDays A constr
+R63410:63414 LF.Basics LateDays Grade constr
+R63416:63416 LF.Basics LateDays A constr
+R63424:63442 LF.Basics LateDays modifier_comparison def
+R63454:63458 LF.Basics LateDays Grade constr
+R63460:63460 LF.Basics LateDays A constr
+R63470:63471 LF.Basics LateDays Gt constr
+R63477:63481 LF.Basics LateDays Grade constr
+R63483:63483 LF.Basics LateDays B constr
+R63488:63492 LF.Basics LateDays Grade constr
+R63494:63494 LF.Basics LateDays A constr
+R63501:63502 LF.Basics LateDays Lt constr
+R63508:63512 LF.Basics LateDays Grade constr
+R63514:63514 LF.Basics LateDays B constr
+R63520:63524 LF.Basics LateDays Grade constr
+R63526:63526 LF.Basics LateDays B constr
+R63534:63552 LF.Basics LateDays modifier_comparison def
+R63564:63568 LF.Basics LateDays Grade constr
+R63570:63570 LF.Basics LateDays B constr
+R63580:63581 LF.Basics LateDays Gt constr
+R63587:63591 LF.Basics LateDays Grade constr
+R63593:63593 LF.Basics LateDays C constr
+R63598:63602 LF.Basics LateDays Grade constr
+R63605:63605 LF.Basics LateDays A constr
+R63609:63609 LF.Basics LateDays B constr
+R63617:63618 LF.Basics LateDays Lt constr
+R63617:63618 LF.Basics LateDays Lt constr
+R63624:63628 LF.Basics LateDays Grade constr
+R63630:63630 LF.Basics LateDays C constr
+R63636:63640 LF.Basics LateDays Grade constr
+R63642:63642 LF.Basics LateDays C constr
+R63650:63668 LF.Basics LateDays modifier_comparison def
+R63680:63684 LF.Basics LateDays Grade constr
+R63686:63686 LF.Basics LateDays C constr
+R63696:63697 LF.Basics LateDays Gt constr
+R63703:63707 LF.Basics LateDays Grade constr
+R63709:63709 LF.Basics LateDays D constr
+R63714:63718 LF.Basics LateDays Grade constr
+R63721:63721 LF.Basics LateDays A constr
+R63725:63725 LF.Basics LateDays B constr
+R63729:63729 LF.Basics LateDays C constr
+R63737:63738 LF.Basics LateDays Lt constr
+R63737:63738 LF.Basics LateDays Lt constr
+R63737:63738 LF.Basics LateDays Lt constr
+R63744:63748 LF.Basics LateDays Grade constr
+R63750:63750 LF.Basics LateDays D constr
+R63756:63760 LF.Basics LateDays Grade constr
+R63762:63762 LF.Basics LateDays D constr
+R63770:63788 LF.Basics LateDays modifier_comparison def
+R63800:63804 LF.Basics LateDays Grade constr
+R63806:63806 LF.Basics LateDays D constr
+R63816:63817 LF.Basics LateDays Gt constr
+R63823:63827 LF.Basics LateDays Grade constr
+R63829:63829 LF.Basics LateDays F constr
+R63834:63838 LF.Basics LateDays Grade constr
+R63841:63841 LF.Basics LateDays A constr
+R63845:63845 LF.Basics LateDays B constr
+R63849:63849 LF.Basics LateDays C constr
+R63853:63853 LF.Basics LateDays D constr
+R63861:63862 LF.Basics LateDays Lt constr
+R63861:63862 LF.Basics LateDays Lt constr
+R63861:63862 LF.Basics LateDays Lt constr
+R63861:63862 LF.Basics LateDays Lt constr
+R63868:63872 LF.Basics LateDays Grade constr
+R63874:63874 LF.Basics LateDays F constr
+R63880:63884 LF.Basics LateDays Grade constr
+R63886:63886 LF.Basics LateDays F constr
+R63894:63912 LF.Basics LateDays modifier_comparison def
+def 64059:64080 LateDays test_grade_comparison1
+R64086:64086 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64134:64137 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64087:64102 LF.Basics LateDays grade_comparison def
+R64105:64109 LF.Basics LateDays Grade constr
+R64111:64111 LF.Basics LateDays A constr
+R64113:64117 LF.Basics LateDays Minus constr
+R64121:64125 LF.Basics LateDays Grade constr
+R64127:64127 LF.Basics LateDays B constr
+R64129:64132 LF.Basics LateDays Plus constr
+R64138:64139 LF.Basics LateDays Gt constr
+def 64184:64205 LateDays test_grade_comparison2
+R64211:64211 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64259:64262 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64212:64227 LF.Basics LateDays grade_comparison def
+R64230:64234 LF.Basics LateDays Grade constr
+R64236:64236 LF.Basics LateDays A constr
+R64238:64242 LF.Basics LateDays Minus constr
+R64246:64250 LF.Basics LateDays Grade constr
+R64252:64252 LF.Basics LateDays A constr
+R64254:64257 LF.Basics LateDays Plus constr
+R64263:64264 LF.Basics LateDays Lt constr
+def 64309:64330 LateDays test_grade_comparison3
+R64336:64336 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64383:64386 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64337:64352 LF.Basics LateDays grade_comparison def
+R64355:64359 LF.Basics LateDays Grade constr
+R64361:64361 LF.Basics LateDays F constr
+R64363:64366 LF.Basics LateDays Plus constr
+R64370:64374 LF.Basics LateDays Grade constr
+R64376:64376 LF.Basics LateDays F constr
+R64378:64381 LF.Basics LateDays Plus constr
+R64387:64388 LF.Basics LateDays Eq constr
+def 64433:64454 LateDays test_grade_comparison4
+R64460:64460 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64508:64511 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R64461:64476 LF.Basics LateDays grade_comparison def
+R64479:64483 LF.Basics LateDays Grade constr
+R64485:64485 LF.Basics LateDays B constr
+R64487:64491 LF.Basics LateDays Minus constr
+R64495:64499 LF.Basics LateDays Grade constr
+R64501:64501 LF.Basics LateDays C constr
+R64503:64506 LF.Basics LateDays Plus constr
+R64512:64513 LF.Basics LateDays Gt constr
+def 64866:64877 LateDays lower_letter
+R64884:64889 LF.Basics LateDays letter ind
+binder 64880:64880 <> l:164
+R64894:64899 LF.Basics LateDays letter ind
+R64912:64912 LF.Basics <> l:164 var
+R64923:64923 LF.Basics LateDays A constr
+R64928:64928 LF.Basics LateDays B constr
+R64934:64934 LF.Basics LateDays B constr
+R64939:64939 LF.Basics LateDays C constr
+R64945:64945 LF.Basics LateDays C constr
+R64950:64950 LF.Basics LateDays D constr
+R64956:64956 LF.Basics LateDays D constr
+R64961:64961 LF.Basics LateDays F constr
+R64967:64967 LF.Basics LateDays F constr
+R64972:64972 LF.Basics LateDays F constr
+prf 65334:65352 LateDays lower_letter_lowers
+R65367:65372 LF.Basics LateDays letter ind
+binder 65363:65363 <> l:166
+R65414:65416 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R65378:65394 LF.Basics LateDays letter_comparison def
+R65397:65408 LF.Basics LateDays lower_letter def
+R65410:65410 LF.Basics <> l:166 var
+R65413:65413 LF.Basics <> l:166 var
+R65417:65418 LF.Basics LateDays Lt constr
+prf 65710:65728 LateDays lower_letter_F_is_F
+R65747:65749 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R65733:65744 LF.Basics LateDays lower_letter def
+R65746:65746 LF.Basics LateDays F constr
+R65750:65750 LF.Basics LateDays F constr
+prf 66222:66240 LateDays lower_letter_lowers
+R66257:66262 LF.Basics LateDays letter ind
+binder 66253:66253 <> l:167
+R66296:66303 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R66291:66293 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R66270:66286 LF.Basics LateDays letter_comparison def
+R66288:66288 LF.Basics LateDays F constr
+R66290:66290 LF.Basics <> l:167 var
+R66294:66295 LF.Basics LateDays Lt constr
+R66340:66342 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R66304:66320 LF.Basics LateDays letter_comparison def
+R66323:66334 LF.Basics LateDays lower_letter def
+R66336:66336 LF.Basics <> l:167 var
+R66339:66339 LF.Basics <> l:167 var
+R66343:66344 LF.Basics LateDays Lt constr
+def 67395:67405 LateDays lower_grade
+R67412:67416 LF.Basics LateDays grade ind
+binder 67408:67408 <> g:168
+R67421:67425 LF.Basics LateDays grade ind
+R67438:67438 LF.Basics <> g:168 var
+R67449:67453 LF.Basics LateDays Grade constr
+R67457:67461 LF.Basics LateDays Minus constr
+R67455:67455 LF.Basics LateDays F constr
+R67466:67466 LF.Basics <> g:168 var
+R67471:67475 LF.Basics LateDays Grade constr
+R67479:67482 LF.Basics LateDays Plus constr
+R67487:67491 LF.Basics LateDays Grade constr
+R67495:67501 LF.Basics LateDays Natural constr
+R67506:67510 LF.Basics LateDays Grade constr
+R67514:67520 LF.Basics LateDays Natural constr
+R67525:67529 LF.Basics LateDays Grade constr
+R67533:67537 LF.Basics LateDays Minus constr
+R67542:67546 LF.Basics LateDays Grade constr
+R67550:67554 LF.Basics LateDays Minus constr
+R67559:67563 LF.Basics LateDays Grade constr
+R67566:67577 LF.Basics LateDays lower_letter def
+R67582:67585 LF.Basics LateDays Plus constr
+def 67603:67620 LateDays lower_grade_A_Plus
+R67652:67655 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R67671:67671 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R67626:67636 LF.Basics LateDays lower_grade def
+R67639:67643 LF.Basics LateDays Grade constr
+R67645:67645 LF.Basics LateDays A constr
+R67647:67650 LF.Basics LateDays Plus constr
+R67656:67660 LF.Basics LateDays Grade constr
+R67662:67662 LF.Basics LateDays A constr
+R67664:67670 LF.Basics LateDays Natural constr
+def 67715:67735 LateDays lower_grade_A_Natural
+R67770:67773 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R67787:67787 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R67741:67751 LF.Basics LateDays lower_grade def
+R67754:67758 LF.Basics LateDays Grade constr
+R67760:67760 LF.Basics LateDays A constr
+R67762:67768 LF.Basics LateDays Natural constr
+R67774:67778 LF.Basics LateDays Grade constr
+R67780:67780 LF.Basics LateDays A constr
+R67782:67786 LF.Basics LateDays Minus constr
+def 67831:67849 LateDays lower_grade_A_Minus
+R67882:67885 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R67898:67898 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R67855:67865 LF.Basics LateDays lower_grade def
+R67868:67872 LF.Basics LateDays Grade constr
+R67874:67874 LF.Basics LateDays A constr
+R67876:67880 LF.Basics LateDays Minus constr
+R67886:67890 LF.Basics LateDays Grade constr
+R67892:67892 LF.Basics LateDays B constr
+R67894:67897 LF.Basics LateDays Plus constr
+def 67942:67959 LateDays lower_grade_B_Plus
+R67991:67994 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68010:68010 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R67965:67975 LF.Basics LateDays lower_grade def
+R67978:67982 LF.Basics LateDays Grade constr
+R67984:67984 LF.Basics LateDays B constr
+R67986:67989 LF.Basics LateDays Plus constr
+R67995:67999 LF.Basics LateDays Grade constr
+R68001:68001 LF.Basics LateDays B constr
+R68003:68009 LF.Basics LateDays Natural constr
+def 68054:68074 LateDays lower_grade_F_Natural
+R68109:68112 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68126:68126 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68080:68090 LF.Basics LateDays lower_grade def
+R68093:68097 LF.Basics LateDays Grade constr
+R68099:68099 LF.Basics LateDays F constr
+R68101:68107 LF.Basics LateDays Natural constr
+R68113:68117 LF.Basics LateDays Grade constr
+R68119:68119 LF.Basics LateDays F constr
+R68121:68125 LF.Basics LateDays Minus constr
+def 68170:68186 LateDays lower_grade_twice
+R68233:68236 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68252:68252 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68192:68202 LF.Basics LateDays lower_grade def
+R68205:68215 LF.Basics LateDays lower_grade def
+R68218:68222 LF.Basics LateDays Grade constr
+R68224:68224 LF.Basics LateDays B constr
+R68226:68230 LF.Basics LateDays Minus constr
+R68237:68241 LF.Basics LateDays Grade constr
+R68243:68243 LF.Basics LateDays C constr
+R68245:68251 LF.Basics LateDays Natural constr
+def 68296:68313 LateDays lower_grade_thrice
+R68374:68377 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68391:68391 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68319:68329 LF.Basics LateDays lower_grade def
+R68332:68342 LF.Basics LateDays lower_grade def
+R68345:68355 LF.Basics LateDays lower_grade def
+R68358:68362 LF.Basics LateDays Grade constr
+R68364:68364 LF.Basics LateDays B constr
+R68366:68370 LF.Basics LateDays Minus constr
+R68378:68382 LF.Basics LateDays Grade constr
+R68384:68384 LF.Basics LateDays C constr
+R68386:68390 LF.Basics LateDays Minus constr
+prf 68603:68621 LateDays lower_grade_F_Minus
+R68652:68655 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68669:68669 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R68625:68635 LF.Basics LateDays lower_grade def
+R68638:68642 LF.Basics LateDays Grade constr
+R68644:68644 LF.Basics LateDays F constr
+R68646:68650 LF.Basics LateDays Minus constr
+R68656:68660 LF.Basics LateDays Grade constr
+R68662:68662 LF.Basics LateDays F constr
+R68664:68668 LF.Basics LateDays Minus constr
+prf 69754:69771 LateDays lower_grade_lowers
+R69789:69793 LF.Basics LateDays grade ind
+binder 69785:69785 <> g:170
+R69840:69847 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R69835:69837 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R69801:69816 LF.Basics LateDays grade_comparison def
+R69819:69823 LF.Basics LateDays Grade constr
+R69825:69825 LF.Basics LateDays F constr
+R69827:69831 LF.Basics LateDays Minus constr
+R69834:69834 LF.Basics <> g:170 var
+R69838:69839 LF.Basics LateDays Lt constr
+R69882:69884 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R69848:69863 LF.Basics LateDays grade_comparison def
+R69866:69876 LF.Basics LateDays lower_grade def
+R69878:69878 LF.Basics <> g:170 var
+R69881:69881 LF.Basics <> g:170 var
+R69885:69886 LF.Basics LateDays Lt constr
+def 71172:71188 LateDays apply_late_policy
+R71203:71205 Coq.Init.Datatypes <> nat ind
+binder 71191:71199 <> late_days:171
+R71213:71217 LF.Basics LateDays grade ind
+binder 71209:71209 <> g:172
+R71222:71226 LF.Basics LateDays grade ind
+R71245:71248 LF.Basics <> ::nat_scope:x_'<?'_x not
+R71236:71244 LF.Basics <> late_days:171 var
+R71277:71280 LF.Basics <> ::nat_scope:x_'<?'_x not
+R71268:71276 LF.Basics <> late_days:171 var
+R71322:71325 LF.Basics <> ::nat_scope:x_'<?'_x not
+R71313:71321 LF.Basics <> late_days:171 var
+R71369:71379 LF.Basics LateDays lower_grade def
+R71382:71392 LF.Basics LateDays lower_grade def
+R71395:71405 LF.Basics LateDays lower_grade def
+R71407:71407 LF.Basics <> g:172 var
+R71334:71344 LF.Basics LateDays lower_grade def
+R71347:71357 LF.Basics LateDays lower_grade def
+R71359:71359 LF.Basics <> g:172 var
+R71289:71299 LF.Basics LateDays lower_grade def
+R71301:71301 LF.Basics <> g:172 var
+R71256:71256 LF.Basics <> g:172 var
+prf 71872:71895 LateDays apply_late_policy_unfold
+R71921:71923 Coq.Init.Datatypes <> nat ind
+binder 71909:71917 <> late_days:173
+R71931:71935 LF.Basics LateDays grade ind
+binder 71927:71927 <> g:174
+R71943:71943 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R71973:71985 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R72184:72184 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R71944:71960 LF.Basics LateDays apply_late_policy def
+R71962:71970 LF.Basics <> late_days:173 var
+R71972:71972 LF.Basics <> g:174 var
+R71998:72001 LF.Basics <> ::nat_scope:x_'<?'_x not
+R71989:71997 LF.Basics <> late_days:173 var
+R72036:72039 LF.Basics <> ::nat_scope:x_'<?'_x not
+R72027:72035 LF.Basics <> late_days:173 var
+R72086:72089 LF.Basics <> ::nat_scope:x_'<?'_x not
+R72077:72085 LF.Basics <> late_days:173 var
+R72143:72153 LF.Basics LateDays lower_grade def
+R72156:72166 LF.Basics LateDays lower_grade def
+R72169:72179 LF.Basics LateDays lower_grade def
+R72181:72181 LF.Basics <> g:174 var
+R72098:72108 LF.Basics LateDays lower_grade def
+R72111:72121 LF.Basics LateDays lower_grade def
+R72123:72123 LF.Basics <> g:174 var
+R72048:72058 LF.Basics LateDays lower_grade def
+R72060:72060 LF.Basics <> g:174 var
+R72009:72009 LF.Basics <> g:174 var
+prf 72616:72644 LateDays no_penalty_for_mostly_on_time
+R72670:72672 Coq.Init.Datatypes <> nat ind
+binder 72658:72666 <> late_days:175
+R72680:72684 LF.Basics LateDays grade ind
+binder 72676:72676 <> g:176
+R72692:72692 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R72714:72722 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R72707:72709 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R72702:72705 LF.Basics <> ::nat_scope:x_'<?'_x not
+R72693:72701 LF.Basics <> late_days:175 var
+R72710:72713 LF.Basics <> true constr
+R72752:72754 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R72723:72739 LF.Basics LateDays apply_late_policy def
+R72741:72749 LF.Basics <> late_days:175 var
+R72751:72751 LF.Basics <> g:176 var
+R72755:72755 LF.Basics <> g:176 var
+R72791:72807 LF.Basics LateDays apply_late_policy def
+prf 73058:73075 LateDays grade_lowered_once
+R73101:73103 Coq.Init.Datatypes <> nat ind
+binder 73089:73097 <> late_days:177
+R73111:73115 LF.Basics LateDays grade ind
+binder 73107:73107 <> g:178
+R73123:73123 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R73146:73154 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R73138:73140 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R73133:73136 LF.Basics <> ::nat_scope:x_'<?'_x not
+R73124:73132 LF.Basics <> late_days:177 var
+R73141:73145 LF.Basics <> false constr
+R73155:73155 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R73178:73186 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R73171:73173 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R73165:73168 LF.Basics <> ::nat_scope:x_'<?'_x not
+R73156:73164 LF.Basics <> late_days:177 var
+R73174:73177 LF.Basics <> true constr
+R73187:73187 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R73217:73221 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R73235:73235 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R73188:73204 LF.Basics LateDays apply_late_policy def
+R73206:73214 LF.Basics <> late_days:177 var
+R73216:73216 LF.Basics <> g:178 var
+R73222:73232 LF.Basics LateDays lower_grade def
+R73234:73234 LF.Basics <> g:178 var
+R73274:73290 LF.Basics LateDays apply_late_policy def
+R73357:73364 LF.Basics LateDays <> mod
+ind 74888:74890 <> bin
+constr 74906:74906 <> Z
+constr 74912:74913 <> B0
+constr 74929:74930 <> B1
+R74920:74922 LF.Basics <> bin:179 ind
+binder 74916:74916 <> n:181
+R74937:74939 LF.Basics <> bin:179 ind
+binder 74933:74933 <> n:182
+scheme 74888:74890 <> bin_rect
+scheme 74888:74890 <> bin_ind
+scheme 74888:74890 <> bin_rec
+scheme 74888:74890 <> bin_sind
+def 75124:75127 <> incr
+R75132:75134 LF.Basics <> bin ind
+binder 75130:75130 <> m:183
+R75139:75141 LF.Basics <> bin ind
+R75154:75154 LF.Basics <> m:183 var
+R75165:75165 LF.Basics <> Z constr
+R75170:75171 LF.Basics <> B1 constr
+R75173:75173 LF.Basics <> Z constr
+R75178:75179 LF.Basics <> B0 constr
+R75186:75187 LF.Basics <> B1 constr
+R75195:75196 LF.Basics <> B1 constr
+R75203:75204 LF.Basics <> B0 constr
+R75207:75210 LF.Basics <> incr:184 def
+def 75232:75241 <> bin_to_nat
+R75246:75248 LF.Basics <> bin ind
+binder 75244:75244 <> m:186
+R75253:75255 Coq.Init.Datatypes <> nat ind
+R75268:75268 LF.Basics <> m:186 var
+R75278:75278 LF.Basics <> Z constr
+R75288:75289 LF.Basics <> B0 constr
+R75297:75299 LF.Basics <> ::nat_scope:x_'*'_x not
+R75300:75309 LF.Basics <> bin_to_nat:187 def
+R75316:75317 LF.Basics <> B1 constr
+R75325:75327 LF.Basics <> ::nat_scope:x_'+'_x not
+R75329:75330 LF.Basics <> ::nat_scope:x_'*'_x not
+R75331:75340 LF.Basics <> bin_to_nat:187 def
+def 75665:75678 <> test_bin_incr1
+R75682:75682 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R75694:75697 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R75683:75686 LF.Basics <> incr def
+R75689:75690 LF.Basics <> B1 constr
+R75692:75692 LF.Basics <> Z constr
+R75698:75699 LF.Basics <> B0 constr
+R75702:75703 LF.Basics <> B1 constr
+R75705:75705 LF.Basics <> Z constr
+def 75750:75763 <> test_bin_incr2
+R75767:75767 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R75784:75787 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R75768:75771 LF.Basics <> incr def
+R75774:75775 LF.Basics <> B0 constr
+R75778:75779 LF.Basics <> B1 constr
+R75781:75781 LF.Basics <> Z constr
+R75788:75789 LF.Basics <> B1 constr
+R75792:75793 LF.Basics <> B1 constr
+R75795:75795 LF.Basics <> Z constr
+def 75840:75853 <> test_bin_incr3
+R75857:75857 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R75874:75877 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R75858:75861 LF.Basics <> incr def
+R75864:75865 LF.Basics <> B1 constr
+R75868:75869 LF.Basics <> B1 constr
+R75871:75871 LF.Basics <> Z constr
+R75878:75879 LF.Basics <> B0 constr
+R75882:75883 LF.Basics <> B0 constr
+R75886:75887 LF.Basics <> B1 constr
+R75889:75889 LF.Basics <> Z constr
+def 75935:75948 <> test_bin_incr4
+R75974:75976 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R75952:75961 LF.Basics <> bin_to_nat def
+R75964:75965 LF.Basics <> B0 constr
+R75968:75969 LF.Basics <> B1 constr
+R75971:75971 LF.Basics <> Z constr
+def 76021:76034 <> test_bin_incr5
+R76070:76072 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R76046:76055 LF.Basics <> bin_to_nat def
+R76058:76061 LF.Basics <> incr def
+R76064:76065 LF.Basics <> B1 constr
+R76067:76067 LF.Basics <> Z constr
+R76074:76076 LF.Basics <> ::nat_scope:x_'+'_x not
+R76077:76086 LF.Basics <> bin_to_nat def
+R76089:76090 LF.Basics <> B1 constr
+R76092:76092 LF.Basics <> Z constr
+def 76137:76150 <> test_bin_incr6
+R76193:76195 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R76162:76171 LF.Basics <> bin_to_nat def
+R76174:76177 LF.Basics <> incr def
+R76180:76183 LF.Basics <> incr def
+R76186:76187 LF.Basics <> B1 constr
+R76189:76189 LF.Basics <> Z constr
+R76197:76199 LF.Basics <> ::nat_scope:x_'+'_x not
+R76200:76209 LF.Basics <> bin_to_nat def
+R76212:76213 LF.Basics <> B1 constr
+R76215:76215 LF.Basics <> Z constr
