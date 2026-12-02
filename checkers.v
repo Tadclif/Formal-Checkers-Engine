@@ -1087,9 +1087,440 @@ Definition mirror_gamestate (g : GameState) : GameState :=
 ===============================  *)
 
 
-(* Theorem (OPEN): starting from the quad board, if White always mirrors Black's
-   previous move, then no state reached along the way is a White win.
-   Status: stated, proof not yet complete. Admitted below so the file compiles. *)
+(* ===========================
+     COUNTING PIECES
+===============================  *)
+
+(* Strategy: rather than tracking the whole mirrored board, track piece COUNTS.
+   Invariant: before each Black move, Black and White have the same number of pieces.
+   - Black's legal move keeps Black's count and removes 0 White pieces (step)
+     or 1 White piece (jump).
+   - White's mirrored move has the same geometry, so if it is legal it removes the
+     same number of Black pieces. The counts are equal again.
+   - White just moved, so White still has a piece; by the invariant, so does Black.
+     Hence White's move can never end the game with a White win. *)
+
+(* Does option-piece o belong to player p? *)
+Definition owned (p : Player) (o : option Piece) : bool :=
+  match o with
+  | Some pc => player_eqb (owner pc) p
+  | None => false
+  end.
+
+(* Number of squares holding one of p's pieces. *)
+Definition count_pieces (b : Board) (p : Player) : nat :=
+  List.length (filter (fun c => owned p (b c)) all_coords).
+
+Lemma owned_excl : forall p o, owned p o = true -> owned (flip_player p) o = false.
+Proof. intros [] [[[] t]|]; simpl; congruence. Qed.
+
+Lemma owned_excl' : forall p o, owned (flip_player p) o = true -> owned p o = false.
+Proof. intros [] [[[] t]|]; simpl; congruence. Qed.
+
+(* ---- all_coords lists every square exactly once ---- *)
+
+Lemma row_nat_lt_8 : forall c, row_nat c < 8.
+Proof. intros [[r Hr] [c Hc]]. exact Hr. Qed.
+
+Lemma col_nat_lt_8 : forall c, col_nat c < 8.
+Proof. intros [[r Hr] [c Hc]]. exact Hc. Qed.
+
+(* Number the squares 0..63. *)
+Definition coord_index (c : Coord) : nat := 8 * row_nat c + col_nat c.
+
+Lemma coord_index_inj : forall a b, coord_index a = coord_index b -> a = b.
+Proof.
+  intros a b H. unfold coord_index in H.
+  pose proof (col_nat_lt_8 a). pose proof (col_nat_lt_8 b).
+  apply Coord_eq; lia.
+Qed.
+
+Lemma all_coords_index : map coord_index all_coords = seq 0 64.
+Proof. vm_compute. reflexivity. Qed.
+
+Lemma NoDup_all_coords : NoDup all_coords.
+Proof.
+  apply (NoDup_map_inv coord_index). rewrite all_coords_index. apply seq_NoDup.
+Qed.
+
+Lemma In_all_coords : forall c, In c all_coords.
+Proof.
+  intros c.
+  assert (H : In (coord_index c) (seq 0 64)).
+  { apply in_seq. unfold coord_index.
+    pose proof (row_nat_lt_8 c). pose proof (col_nat_lt_8 c). lia. }
+  rewrite <- all_coords_index in H.
+  apply in_map_iff in H as [c' [Hc' Hin]].
+  apply coord_index_inj in Hc'. subst. exact Hin.
+Qed.
+
+Lemma coord_eq_dec : forall a b : Coord, {a = b} + {a <> b}.
+Proof.
+  intros a b. destruct (Nat.eq_dec (coord_index a) (coord_index b)) as [H|H].
+  - left. apply coord_index_inj. exact H.
+  - right. intros ->. apply H. reflexivity.
+Qed.
+
+(* ---- changing one square changes a count by at most one ---- *)
+
+Lemma filter_update : forall (f g : Coord -> bool) (c : Coord) (l : list Coord),
+  NoDup l -> In c l -> (forall x, x <> c -> f x = g x) ->
+  List.length (filter g l) + (if f c then 1 else 0)
+  = List.length (filter f l) + (if g c then 1 else 0).
+Proof.
+  intros f g c l Hnd. induction Hnd as [| a l Hnin Hnd IH]; intros Hin Hfg.
+  - destruct Hin.
+  - destruct (coord_eq_dec a c) as [-> | Hne].
+    + assert (Hrest : filter g l = filter f l).
+      { apply filter_ext_in. intros x Hx. symmetry. apply Hfg.
+        intros ->. contradiction. }
+      simpl. rewrite Hrest. destruct (f c), (g c); simpl; lia.
+    + destruct Hin as [Hac | Hin]; [contradiction |].
+      specialize (IH Hin Hfg). simpl. rewrite (Hfg a Hne).
+      destruct (g a); simpl; lia.
+Qed.
+
+Lemma count_update : forall b b' c p,
+  (forall x, x <> c -> b' x = b x) ->
+  count_pieces b' p + (if owned p (b c) then 1 else 0)
+  = count_pieces b p + (if owned p (b' c) then 1 else 0).
+Proof.
+  intros b b' c p H. unfold count_pieces.
+  apply (filter_update (fun x => owned p (b x)) (fun x => owned p (b' x)) c).
+  - apply NoDup_all_coords.
+  - apply In_all_coords.
+  - intros x Hx. rewrite H; auto.
+Qed.
+
+Lemma count_positive : forall b p c, owned p (b c) = true -> 0 < count_pieces b p.
+Proof.
+  intros b p c H. unfold count_pieces.
+  assert (Hin : In c (filter (fun x => owned p (b x)) all_coords))
+    by (apply filter_In; split; [apply In_all_coords | exact H]).
+  destruct (filter _ _); [destruct Hin | simpl; lia].
+Qed.
+
+(* ---- facts about the board operations ---- *)
+
+Lemma eqb_coord_refl : forall c, eqb_coord c c = true.
+Proof. intros. unfold eqb_coord. rewrite !Nat.eqb_refl. reflexivity. Qed.
+
+Lemma remove_piece_other : forall b c x, x <> c -> remove_piece b c x = b x.
+Proof.
+  intros b c x H. unfold remove_piece.
+  destruct (eqb_coord x c) eqn:E; [apply eqb_coord_eq in E; contradiction | reflexivity].
+Qed.
+
+Lemma remove_piece_same : forall b c, remove_piece b c c = None.
+Proof. intros. unfold remove_piece. rewrite eqb_coord_refl. reflexivity. Qed.
+
+Lemma place_piece_other : forall b c pc x, x <> c -> place_piece b c pc x = b x.
+Proof.
+  intros b c pc x H. unfold place_piece.
+  destruct (_ && _) eqn:E; [|reflexivity].
+  exfalso. apply H. apply eqb_coord_eq. exact E.
+Qed.
+
+Lemma place_piece_same : forall b c pc, place_piece b c pc c = Some pc.
+Proof. intros. unfold place_piece. rewrite !Nat.eqb_refl. reflexivity. Qed.
+
+(* ---- linking counts to has_piece ---- *)
+
+Lemma mkCoord_checked_coord : forall c, mkCoord_checked (row_nat c) (col_nat c) = Some c.
+Proof.
+  intros c. unfold mkCoord_checked.
+  destruct (lt_dec (row_nat c) 8) as [Hr|Hr]; [| exfalso; apply Hr, row_nat_lt_8].
+  destruct (lt_dec (col_nat c) 8) as [Hc|Hc]; [| exfalso; apply Hc, col_nat_lt_8].
+  f_equal. apply Coord_eq; reflexivity.
+Qed.
+
+Lemma has_piece_of_count : forall b p, 0 < count_pieces b p -> has_piece b p = true.
+Proof.
+  intros b p H. unfold count_pieces in H.
+  destruct (filter (fun x => owned p (b x)) all_coords) as [|c l] eqn:E;
+    [simpl in H; lia |].
+  assert (Hc : In c (filter (fun x => owned p (b x)) all_coords))
+    by (rewrite E; left; reflexivity).
+  apply filter_In in Hc as [_ Hown].
+  unfold has_piece. apply existsb_exists. exists (row_nat c). split.
+  - apply in_seq. pose proof (row_nat_lt_8 c). lia.
+  - apply existsb_exists. exists (col_nat c). split.
+    + apply in_seq. pose proof (col_nat_lt_8 c). lia.
+    + rewrite mkCoord_checked_coord. exact Hown.
+Qed.
+
+(* ===========================
+     WHAT A LEGAL MOVE DOES
+===============================  *)
+
+Definition is_step (src dst : Coord) : Prop :=
+  (row_nat dst = row_nat src + 1 \/ row_nat src = row_nat dst + 1) /\
+  (col_nat dst = col_nat src + 1 \/ col_nat src = col_nat dst + 1).
+
+Definition is_jump (src dst : Coord) : Prop :=
+  (row_nat dst = row_nat src + 2 \/ row_nat src = row_nat dst + 2) /\
+  (col_nat dst = col_nat src + 2 \/ col_nat src = col_nat dst + 2).
+
+Ltac crush_bools :=
+  repeat match goal with
+  | H : (_ && _) = true |- _ => apply andb_true_iff in H; destruct H
+  | H : (_ || _) = true |- _ => apply orb_true_iff in H; destruct H
+  | H : (_ =? _) = true |- _ => apply Nat.eqb_eq in H
+  | H : (_ <? _) = true |- _ => apply Nat.ltb_lt in H
+  end.
+
+(* Everything we need to know about a move that check_LegalMove accepts. *)
+Lemma legal_move_facts : forall b p src dst,
+  check_LegalMove b p src dst = true ->
+  owned p (b src) = true /\ b dst = None /\
+  ( is_step src dst
+  \/ (is_jump src dst /\
+      exists m, mid_coord src dst = Some m /\ owned (flip_player p) (b m) = true)).
+Proof.
+  intros b p src dst H.
+  unfold check_LegalMove, check_LegalManMove, check_LegalManJump,
+         check_LegalKingMove, check_LegalKingJump in H.
+  destruct (b src) as [[o t]|] eqn:Hs; [| simpl in H; discriminate].
+  destruct (b dst) eqn:Hd; [simpl in H; discriminate |].
+  destruct (mid_coord src dst) as [m|] eqn:Hm.
+  - destruct (b m) as [[mo mt]|] eqn:Hbm;
+      destruct p, o, t; simpl in H; crush_bools;
+      repeat split; try discriminate; try reflexivity;
+      try (left; unfold is_step; lia);
+      (right; split; [unfold is_jump; lia | exists m; rewrite Hbm; split; [reflexivity|]];
+       destruct mo; simpl in *; congruence).
+  - destruct p, o, t; simpl in H; crush_bools;
+      repeat split; try discriminate; try reflexivity;
+      left; unfold is_step; lia.
+Qed.
+
+(* How a legal move changes the piece counts. *)
+Lemma apply_move_counts : forall b p src dst,
+  check_LegalMove b p src dst = true ->
+  count_pieces (apply_move b src dst) p = count_pieces b p /\
+  ( (is_step src dst /\
+       count_pieces (apply_move b src dst) (flip_player p) = count_pieces b (flip_player p))
+  \/ (is_jump src dst /\
+       count_pieces (apply_move b src dst) (flip_player p) + 1 = count_pieces b (flip_player p))).
+Proof.
+  intros b p src dst Hlegal.
+  destruct (legal_move_facts _ _ _ _ Hlegal) as [Hsrc [Hdst Hkind]].
+  destruct (b src) as [pc|] eqn:Hbs; [| discriminate].
+  assert (Hne : src <> dst) by (intros ->; congruence).
+  unfold apply_move. rewrite Hbs. cbv zeta.
+  set (promoted := if (match ptype pc with Man => true | King => false end)
+                        && should_promote (owner pc) (row_nat dst)
+                   then {| owner := owner pc; ptype := King |} else pc).
+  assert (Hprom : owner promoted = owner pc)
+    by (unfold promoted; destruct (_ && _); reflexivity).
+  set (b1 := remove_piece b src).
+  set (b3 := place_piece (remove_piece b1 dst) dst promoted).
+  (* b1 differs from b only at src *)
+  assert (C1 : forall q, count_pieces b1 q + (if owned q (b src) then 1 else 0)
+                         = count_pieces b q).
+  { intros q. rewrite (count_update b b1 src q).
+    - unfold b1. rewrite remove_piece_same. simpl. lia.
+    - intros x Hx. unfold b1. apply remove_piece_other. exact Hx. }
+  (* b3 differs from b1 only at dst *)
+  assert (C3 : forall q, count_pieces b3 q
+                         = count_pieces b1 q + (if owned q (Some promoted) then 1 else 0)).
+  { intros q.
+    assert (Hb1d : b1 dst = None)
+      by (unfold b1; rewrite remove_piece_other; [exact Hdst | auto]).
+    assert (Hb3d : b3 dst = Some promoted) by (unfold b3; apply place_piece_same).
+    assert (Hdiff : forall x, x <> dst -> b3 x = b1 x).
+    { intros x Hx. unfold b3. rewrite place_piece_other by exact Hx.
+      apply remove_piece_other. exact Hx. }
+    pose proof (count_update b1 b3 dst q Hdiff) as H.
+    rewrite Hb1d, Hb3d in H. simpl in H |- *. lia. }
+  assert (Hown_p : owned p (Some promoted) = true)
+    by (simpl; rewrite Hprom; exact Hsrc).
+  assert (Hown_o : owned (flip_player p) (Some promoted) = false)
+    by (apply owned_excl; exact Hown_p).
+  assert (Hsrc_o : owned (flip_player p) (b src) = false)
+    by (apply owned_excl; rewrite Hbs; exact Hsrc).
+  assert (Cp : count_pieces b3 p = count_pieces b p).
+  { rewrite C3, Hown_p, <- (C1 p), Hbs, Hsrc. reflexivity. }
+  assert (Co : count_pieces b3 (flip_player p) = count_pieces b (flip_player p)).
+  { rewrite C3, Hown_o, <- (C1 (flip_player p)), Hsrc_o. lia. }
+  destruct Hkind as [Hstep | [Hjump [m [Hm Hmo]]]].
+  - (* a step never triggers the capture branch *)
+    assert (Hb' : match mid_coord src dst with
+                  | Some m =>
+                      if ((if row_nat dst <? row_nat src then row_nat src - row_nat dst
+                           else row_nat dst - row_nat src) =? 2)
+                         && ((if col_nat dst <? col_nat src then col_nat src - col_nat dst
+                              else col_nat dst - col_nat src) =? 2)
+                      then remove_piece b3 m else b3
+                  | None => b3
+                  end = b3).
+    { destruct (mid_coord src dst); [| reflexivity].
+      destruct Hstep as [Hr _].
+      replace ((if row_nat dst <? row_nat src then row_nat src - row_nat dst
+                else row_nat dst - row_nat src) =? 2) with false; [reflexivity |].
+      symmetry. apply Nat.eqb_neq.
+      destruct (row_nat dst <? row_nat src); lia. }
+    rewrite Hb'. split; [exact Cp | left; split; [exact Hstep | exact Co]].
+  - (* a jump removes the captured piece at m *)
+    rewrite Hm.
+    destruct Hjump as [Hr Hc].
+    assert (Hrd : (if row_nat dst <? row_nat src then row_nat src - row_nat dst
+                   else row_nat dst - row_nat src) = 2).
+    { destruct (row_nat dst <? row_nat src) eqn:E;
+        [apply Nat.ltb_lt in E | apply Nat.ltb_ge in E]; lia. }
+    assert (Hcd : (if col_nat dst <? col_nat src then col_nat src - col_nat dst
+                   else col_nat dst - col_nat src) = 2).
+    { destruct (col_nat dst <? col_nat src) eqn:E;
+        [apply Nat.ltb_lt in E | apply Nat.ltb_ge in E]; lia. }
+    rewrite Hrd, Hcd. simpl.
+    assert (Hms : m <> src).
+    { intros ->. rewrite Hbs in Hmo.
+      apply owned_excl in Hsrc. congruence. }
+    assert (Hmd : m <> dst) by (intros ->; rewrite Hdst in Hmo; discriminate).
+    assert (Hb3m : b3 m = b m).
+    { unfold b3. rewrite place_piece_other by exact Hmd.
+      rewrite remove_piece_other by exact Hmd.
+      unfold b1. apply remove_piece_other. exact Hms. }
+    assert (C4 : forall q, count_pieces (remove_piece b3 m) q + (if owned q (b m) then 1 else 0)
+                           = count_pieces b3 q).
+    { intros q. rewrite <- Hb3m. rewrite (count_update b3 (remove_piece b3 m) m q).
+      - rewrite remove_piece_same. simpl. lia.
+      - intros x Hx. apply remove_piece_other. exact Hx. }
+    split.
+    + pose proof (C4 p) as H. rewrite (owned_excl' _ _ Hmo) in H. lia.
+    + right. split; [split; assumption |].
+      pose proof (C4 (flip_player p)) as H. rewrite Hmo in H. lia.
+Qed.
+
+(* ===========================
+     MIRRORING AND GAME STEPS
+===============================  *)
+
+Lemma row_mirror : forall c, row_nat (mirror_coord c) = 7 - row_nat c.
+Proof. reflexivity. Qed.
+
+Lemma col_mirror : forall c, col_nat (mirror_coord c) = 7 - col_nat c.
+Proof. reflexivity. Qed.
+
+(* A step and its mirror image cannot be a jump, and vice versa. *)
+Lemma mirror_step_not_jump : forall src dst,
+  is_step src dst -> is_jump (mirror_coord src) (mirror_coord dst) -> False.
+Proof.
+  unfold is_step, is_jump. intros src dst [Hr _] [Hr' _].
+  rewrite !row_mirror in Hr'.
+  pose proof (row_nat_lt_8 src). pose proof (row_nat_lt_8 dst). lia.
+Qed.
+
+Lemma mirror_jump_not_step : forall src dst,
+  is_jump src dst -> is_step (mirror_coord src) (mirror_coord dst) -> False.
+Proof.
+  unfold is_step, is_jump. intros src dst [Hr _] [Hr' _].
+  rewrite !row_mirror in Hr'.
+  pose proof (row_nat_lt_8 src). pose proof (row_nat_lt_8 dst). lia.
+Qed.
+
+Lemma end_turn_cases : forall b p,
+  end_turn b p = Won p \/ end_turn b p = Draw \/
+  end_turn b p = InProgress b (flip_player p).
+Proof.
+  intros b p. unfold end_turn.
+  destruct (has_piece b (flip_player p)), (has_legal_moves b (flip_player p)); simpl; auto.
+Qed.
+
+(* If the opponent still has a piece, p's move cannot end in a win for p. *)
+Lemma end_turn_has_piece : forall b p,
+  has_piece b (flip_player p) = true ->
+  end_turn b p = Draw \/ end_turn b p = InProgress b (flip_player p).
+Proof.
+  intros b p H. unfold end_turn. rewrite H. simpl.
+  destruct (has_legal_moves b (flip_player p)); simpl; auto.
+Qed.
+
+Lemma game_step_legal : forall b p src dst,
+  check_LegalMove b p src dst = true ->
+  game_step (InProgress b p) src dst = end_turn (apply_move b src dst) p.
+Proof. intros. unfold game_step. rewrite H. reflexivity. Qed.
+
+Lemma convert_cons : forall src dst l,
+  convert_to_moves ((src, dst) :: l) = SingleMove src dst :: convert_to_moves l.
+Proof. reflexivity. Qed.
+
+(* Once the game is over, playing more moves changes nothing. *)
+Lemma validate_finished : forall g moves,
+  (forall b p, g <> InProgress b p) -> validate_move_sequence g moves = [g].
+Proof.
+  intros g moves H. destruct moves; [reflexivity |].
+  destruct g; [exfalso; eapply H; reflexivity | reflexivity..].
+Qed.
+
+(* ===========================
+     THE COPYCAT THEOREM
+===============================  *)
+
+(* Main invariant: from any board where Black is to move and both sides have the
+   same number of pieces, no state reached by a copycat sequence is a White win. *)
+Lemma copycat_invariant : forall moves,
+  copycat_sequence moves ->
+  forall b, count_pieces b Black = count_pieces b White ->
+  forall s, In s (validate_move_sequence (InProgress b Black) (convert_to_moves moves)) ->
+  s <> Won White.
+Proof.
+  intros moves Hcc.
+  induction Hcc as [| [src dst] | [src dst] m2 rest Hm2 Hrest IH];
+    intros b Hcnt s Hin.
+  - (* no moves *)
+    destruct Hin as [<- | []]. discriminate.
+  - (* a single, unanswered Black move *)
+    rewrite convert_cons in Hin. cbn [validate_move_sequence] in Hin.
+    destruct (check_LegalMove b Black src dst) eqn:HL.
+    + rewrite game_step_legal in Hin by exact HL.
+      destruct Hin as [<- | Hin]; [discriminate |].
+      destruct (end_turn_cases (apply_move b src dst) Black) as [E | [E | E]];
+        rewrite E in Hin; destruct Hin as [<- | []]; discriminate.
+    + destruct Hin as [<- | [<- | []]]; discriminate.
+  - (* Black moves, then White mirrors it *)
+    subst m2. unfold mirror_move in *. cbn [fst snd] in *.
+    rewrite !convert_cons in Hin. cbn [validate_move_sequence] in Hin.
+    destruct (check_LegalMove b Black src dst) eqn:HL1;
+      [| destruct Hin as [<- | [<- | []]]; discriminate].
+    rewrite game_step_legal in Hin by exact HL1.
+    destruct Hin as [<- | Hin]; [discriminate |].
+    set (b1 := apply_move b src dst) in *.
+    destruct (end_turn_cases b1 Black) as [E | [E | E]]; rewrite E in Hin.
+    + try (rewrite validate_finished in Hin by discriminate).
+      destruct Hin as [<- | []]. discriminate.
+    + try (rewrite validate_finished in Hin by discriminate).
+      destruct Hin as [<- | []]. discriminate.
+    + cbn [flip_player validate_move_sequence] in Hin.
+      destruct (check_LegalMove b1 White (mirror_coord src) (mirror_coord dst)) eqn:HL2;
+        [| destruct Hin as [<- | [<- | []]]; discriminate].
+      rewrite game_step_legal in Hin by exact HL2.
+      destruct Hin as [<- | Hin]; [discriminate |].
+      set (b2 := apply_move b1 (mirror_coord src) (mirror_coord dst)) in *.
+      destruct (apply_move_counts _ _ _ _ HL1) as [C1p C1o].
+      destruct (apply_move_counts _ _ _ _ HL2) as [C2p C2o].
+      cbn [flip_player] in *. fold b1 in C1p, C1o. fold b2 in C2p, C2o.
+      (* White still has a piece: the one it just moved *)
+      destruct (legal_move_facts _ _ _ _ HL2) as [Hw _].
+      pose proof (count_positive _ _ _ Hw) as Hpos.
+      (* the counts are equal again *)
+      assert (Heq : count_pieces b2 Black = count_pieces b2 White).
+      { destruct C1o as [[Hs1 E1] | [Hj1 E1]]; destruct C2o as [[Hs2 E2] | [Hj2 E2]].
+        - lia.
+        - exfalso. exact (mirror_step_not_jump _ _ Hs1 Hj2).
+        - exfalso. exact (mirror_jump_not_step _ _ Hj1 Hs2).
+        - lia. }
+      assert (HBlack : has_piece b2 Black = true)
+        by (apply has_piece_of_count; lia).
+      destruct (end_turn_has_piece b2 White HBlack) as [E2 | E2];
+        rewrite E2 in Hin.
+      * try (rewrite validate_finished in Hin by discriminate).
+        destruct Hin as [<- | []]. discriminate.
+      * exact (IH b2 Heq s Hin).
+Qed.
+
+(* Theorem: starting from the quad board, if White always mirrors Black's previous
+   move, then no state reached along the way is a White win. *)
 Theorem copycat_cannot_lose :
   forall moves,
     copycat_sequence moves ->
@@ -1099,4 +1530,9 @@ Theorem copycat_cannot_lose :
       | _ => True
       end.
 Proof.
-Admitted.
+  intros moves Hcc s Hin.
+  assert (Hquad : count_pieces quad Black = count_pieces quad White)
+    by (vm_compute; reflexivity).
+  destruct s as [b p | [] | |]; try exact I.
+  exact (copycat_invariant moves Hcc quad Hquad (Won White) Hin eq_refl).
+Qed.
