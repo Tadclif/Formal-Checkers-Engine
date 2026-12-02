@@ -6,7 +6,6 @@ Require Import Coq.Arith.PeanoNat.
 Require Import Coq.Lists.List.
 Require Import Coq.Strings.String.
 Require Import Coq.Strings.Ascii.
-Require Import Coq.Arith.PeanoNat.
 Require Import Coq.Arith.Le.
 Require Import Coq.Arith.Arith.
 Require Import Coq.Arith.Compare_dec.
@@ -21,13 +20,13 @@ Open Scope nat_scope.
 Open Scope bool_scope.
 
 
-(* Players: There are two players, black and white. these are the pieces *)
+(* Players: there are two players, Black and White. *)
 Inductive Player : Type :=
   | Black
   | White.
 
 
-(* used later when checking if the owner of a piece is the correct player *)
+(* Boolean equality on players; used to check a piece's owner. *)
 Definition player_eqb (p1 p2 : Player) : bool :=
   match p1, p2 with
   | White, White => true
@@ -35,7 +34,7 @@ Definition player_eqb (p1 p2 : Player) : bool :=
   | _, _ => false
   end.
 
-(* Switch piece to opposite player. Will help with flipping the board later *)
+(* The opposite player. Used for turn changes and board mirroring. *)
 Definition flip_player (p : Player) : Player :=
   match p with
   | Black => White
@@ -49,7 +48,7 @@ Definition forward_dir (p : Player) : Z :=
   | Black => 1 (* Black moves "up" the board *)
   end.
 
-(* Piece Types: Man is default, they move differently so we need different types *)
+(* Piece types: every piece starts as a Man; Kings move differently. *)
 Inductive PieceType : Type :=
   | Man
   | King.
@@ -60,17 +59,17 @@ Record Piece : Type := {
   ptype : PieceType
 }.
 
-(* All coords are less than 8 so it makes life easier to define Coord this way. This definition is 
-Bounded nat is not just a nat, it is a number paired with a proof that nat is less than 8. *)
+(* A BoundedNat8 is not just a nat: it is a number paired with a proof that it is
+   less than 8. Off-board coordinates therefore cannot be constructed at all. *)
 Definition BoundedNat8 := { n : nat | n < 8 }.
 
-(* Board coordinates: (row, col), where 0 ≤ row, col_nat ≤ 7 because they are bounded nates*)
+(* Board coordinates: (row, col), each a BoundedNat8, so 0 <= row, col <= 7. *)
 Record Coord : Type := {
   row : BoundedNat8;
   col : BoundedNat8
 }.
 
-(* Check if a player should be promoted after landing on final row_nat *)
+(* A Man is promoted when it lands on the opponent's back row. *)
 Definition should_promote (p : Player) (r : nat) : bool :=
   match p with
   | White => r =? 0
@@ -78,12 +77,14 @@ Definition should_promote (p : Player) (r : nat) : bool :=
   end.
 
 
-(* The difference between the two types of move is very important. A sigle move is just from a source coord to a destination coord, but a multijump requires a bit more thought. Later, the way we define a multijump to be legal, is if the first jump is legal, and then there is still another legal jump. Since that would technically mean that a player doing a multijump would be doing 2 turns in one turn. With two types of move, we are able to put the source coord and then a list of coords that denotes the sequence of jumps, all of which happens in ONE TURN. *)
+(* Two kinds of move. A SingleMove goes from a source to a destination. A MultiJump
+   is a source plus the list of squares landed on, all within ONE turn. Without this
+   split, a multi-jump would look like one player taking several turns in a row. *)
 Inductive Move :=
 | SingleMove : Coord -> Coord -> Move
 | MultiJump : Coord -> list Coord -> Move.
 
-(* allows me to use my old moves from before i made the inductive Move Type when doing new moves *)
+(* Converts (src, dst) pairs into SingleMoves. *)
 Definition convert_to_moves (l : list (Coord * Coord)) : list Move :=
   map (fun '(src, dst) => SingleMove src dst) l.
 
@@ -91,14 +92,14 @@ Definition convert_to_moves (l : list (Coord * Coord)) : list Move :=
       FORMATTING BOUNDS
 ===============================  *)
 
-(*creates a proof for any natural number so that it may be a bounded nat. Allows us to make nats into natural numbers *)
+(* Converts a nat into a BoundedNat8 when it is less than 8, building the proof. *)
 Definition to_bounded_nat8 (n : nat) : option BoundedNat8 :=
   match lt_dec n 8 with
   | left pf => Some (exist _ n pf)
   | right _ => None
   end.
 
-(*makes all nats 0-7 into boundedNat8. a pre built list of our possible nats so we can do like 'for all r in all_bounded8' instead of building them each time*)
+(* All BoundedNat8 values 0..7, prebuilt so we can iterate over them. *)
 Definition all_bounded8 : list BoundedNat8 :=
   fold_right (fun n acc =>
     match to_bounded_nat8 n with
@@ -108,7 +109,7 @@ Definition all_bounded8 : list BoundedNat8 :=
   ) [] (seq 0 8).
 
 
-(* Same as all_bounded8 but premakes the list of all coordinate pairs on the board. (0,0)->(7,7) *)
+(* All 64 board coordinates, (0,0) through (7,7). *)
 Definition all_coords : list Coord :=
   List.concat (List.map (fun r =>
     List.map (fun c =>
@@ -127,28 +128,30 @@ Definition all_coords : list Coord :=
 (* ===========================
       THIS IS WHAT A BOARD IS 
 ===============================  *)
-(* We represent the board as a function from coordinates to optional pieces. For all input coords, there is the 'option Piece'. either returns some p (there is a piece there) or None (the space is empty) *)
+(* A board is a function from coordinates to optional pieces:
+   Some p means piece p is there; None means the square is empty. *)
 Definition Board := Coord -> option Piece.
 
-(* Game state. Possible states of what the game can be *)
+(* Game states. *)
 Inductive GameState :=
   | InProgress (b : Board) (next : Player)
   | Won (winner : Player)
   | Draw
   | IllegalMove.
 
-(*  All of the coords where r+c add to even numbers are dark squares, all coords with odd sums are light squares. Checkers is played on the dark squares so all useful coords must fit this bool *)
+(* Squares where row + col is even are dark. Checkers is played only on dark squares. *)
 Definition is_dark_square (r c : nat) : bool :=
   Nat.even (r + c).
 
 
-(* if you prove that r and c is less than 8, it will make a coord (r,c). the proofs are usually dumb, but this is makes our proofs easier. Since we wrap the 'lt8' inside the coordinate, we do not have to prove it later. It is a safe constructor *)
+(* Safe constructor: given proofs that r < 8 and c < 8, builds the coordinate (r, c).
+   The bound proofs travel inside the Coord, so later proofs never re-establish them. *)
 Definition mkCoord (r c : nat) (Hr : r < 8) (Hc : c < 8) : Coord :=
   {| row := exist _ r Hr; col := exist _ c Hc |}.
 
 
-(* even BETTER constructor where you dont need to provide the proofs like before. I still use the other one, since the type of this one is an option Coord, where mkCoord is a coord. 
-more options = more to prove *)
+(* Checked constructor: decides the bounds itself, so it returns an option Coord.
+   mkCoord is still preferred in proofs, since an option adds a case to handle. *)
 Definition mkCoord_checked (r c : nat) : option Coord :=
   match lt_dec r 8, lt_dec c 8 with
   | left Hr, left Hc => Some (mkCoord r c Hr Hc)
@@ -156,7 +159,7 @@ Definition mkCoord_checked (r c : nat) : option Coord :=
   end.
 
 
-(* checks if player p has any piece on the board true if they do false if they dont. pretty cut and dry, butsuper helpful when checking for win-by-taking-all-pieces *)
+(* Whether player p has any piece on the board. Used to detect a win by capture. *)
 Definition has_piece (b : Board) (p : Player) : bool :=
   existsb (fun r =>
     existsb (fun c =>
@@ -172,11 +175,11 @@ Definition has_piece (b : Board) (p : Player) : bool :=
   ) (seq 0 8).
 
 
-(* takes ordered pair of boundedNat8 (r,c) -> just row part or col part as plain nat nums. Good because boundedNat8 ensures that the nats are lt8, but can still use nat arithmetic in proofs *)
+(* Project a coordinate's row or column to a plain nat, for ordinary arithmetic. *)
 Definition row_nat (c : Coord) : nat := proj1_sig (row c).
 Definition col_nat (c : Coord) : nat := proj1_sig (col c).
 
-(*checks if two coords are the same coord. obviously helpful*)
+(* Boolean equality on coordinates. *)
 Definition eqb_coord (c1 c2 : Coord) : bool :=
   Nat.eqb (row_nat c1) (row_nat c2) &&
   Nat.eqb (col_nat c1) (col_nat c2).
@@ -185,7 +188,7 @@ Definition eqb_coord (c1 c2 : Coord) : bool :=
 Definition remove_piece (b : Board) (coord : Coord) : Board :=
   fun c => if eqb_coord c coord then None else b c.
 
-(*midpoint of two coords. makes proving jumps are valid much easier.*)
+(* Midpoint of two coordinates (the square jumped over), when it exists. *)
 Definition mid_coord (src dst : Coord) : option Coord :=
   let r := row_nat src in
   let c := col_nat src in
@@ -197,13 +200,13 @@ Definition mid_coord (src dst : Coord) : option Coord :=
     mkCoord_checked rm cm
   else None.
 
-(* place piece onto a board *)
+(* Place a piece on a board. *)
 Definition place_piece (b : Board) (coord : Coord) (p : Piece) : Board :=
   fun c => if (Nat.eqb (row_nat c) (row_nat coord)) && (Nat.eqb (col_nat c) (col_nat coord))
            then Some p else b c.
 
-(* Apply a move (DOES NOT CHECK LEGALITY)
-Given a board and a move from source to destination, it returns a new board with the move applied. Checks if the piece needs to be promoted and removes captured pieces. Super useful  *)
+(* Apply a move. DOES NOT CHECK LEGALITY.
+   Moves the piece, promotes it if needed, and removes a captured piece on a jump. *)
 Definition apply_move (b : Board) (src dst : Coord) : Board :=
   match b src with
   | None => b
@@ -239,7 +242,7 @@ Definition apply_move (b : Board) (src dst : Coord) : Board :=
 (* ===========================
       making a test board 
 ===============================  *)
-(* this is just a sanity check of what making a board looks like *)
+(* An empty board. *)
 Definition test_empty_board : Board := fun _ => None.
 (* =========================== *)
 
@@ -248,7 +251,7 @@ Definition test_empty_board : Board := fun _ => None.
       CHECKER MAN LOGIC 
 ===============================  *)
 
-(* now this is where it gets fun. it is the inductive type of what a legal move is. comments in the block show what things we are checking to ensure a move is allowed. *)
+(* Specification of a legal (non-capturing) step by a Man. *)
 Inductive LegalManMove : Board -> Player -> Coord -> Coord -> Prop :=
 | LM_DiagStep : forall (b : Board) (pl : Player)
                        (r c r' c' : nat)
@@ -261,16 +264,17 @@ Inductive LegalManMove : Board -> Player -> Coord -> Coord -> Prop :=
     (* Destination must be empty *)
     b dst = None ->
     (* Must move forward diagonally, depending on player *)
+    (* Written as additions, so nat subtraction cannot truncate at 0 *)
     (match pl with
-     | White => r' = r - 1
+     | White => r = r' + 1
      | Black => r' = r + 1
      end) ->
-    (c' = c + 1 \/ c' = c - 1) ->
+    (c' = c + 1 \/ c = c' + 1) ->
     (* Must land on a dark square *)
     Nat.even (r' + c') = true ->
     LegalManMove b pl src dst.
 
-(*making a test board and placing a piece at 2,2 so that i can move it and see if it works *)
+(* Example: a single Black man at (2,2). *)
 Definition test_board : Board :=
   fun coord =>
     if (row_nat coord =? 2) && (col_nat coord =? 2) then
@@ -278,13 +282,13 @@ Definition test_board : Board :=
     else
       None.
 
-(*source and destintion for the first test*)
 Definition src_test1 : Coord := mkCoord 2 2 ltac:(lia) ltac:(lia).
-Definition dst_test1 : Coord := mkCoord 3 3 ltac:(lia) ltac:(lia). (* Forward-right for White *)
+Definition dst_test1 : Coord := mkCoord 3 3 ltac:(lia) ltac:(lia). (* Forward-right for Black *)
 
-(* silly test case to make sure that movement of pieces works *)
+(* Example: a Black man at (2,2) may step to (3,3). *)
 Lemma black_man_can_move_forward_right :
   LegalManMove test_board Black src_test1 dst_test1.
+Proof.
   unfold src_test1, dst_test1, test_board.
   apply LM_DiagStep with (r := 2) (c := 2) (r' := 3) (c' := 3).
   - simpl. reflexivity. 
@@ -294,7 +298,7 @@ Lemma black_man_can_move_forward_right :
   - reflexivity.
 Qed.
 
-(*logic here gets pretty repetitive with tiny differences. same as a legal move but a lil different*)
+(* Specification of a legal capture by a Man. *)
 Inductive LegalManJump : Board -> Player -> Coord -> Coord -> Prop :=
 | LMJ_Jump : forall (b : Board) (pl : Player)
                     (r c r' c' : nat)
@@ -311,11 +315,11 @@ Inductive LegalManJump : Board -> Player -> Coord -> Coord -> Prop :=
     b dst = None ->
     (* Jump must be forward 2 rows (depends on player) *)
     (match pl with
-     | White => r' = r - 2
+     | White => r = r' + 2
      | Black => r' = r + 2
      end) ->
     (* Jump must be 2 columns diagonally *)
-    (c' = c + 2 \/ c' = c - 2) ->
+    (c' = c + 2 \/ c = c' + 2) ->
     (* Middle square must contain an opponent's piece *)
     (b mid = Some {| owner := match pl with | White => Black | Black => White end; ptype := Man |}
   \/ b mid = Some {| owner := match pl with | White => Black | Black => White end; ptype := King |}) ->
@@ -323,7 +327,7 @@ Inductive LegalManJump : Board -> Player -> Coord -> Coord -> Prop :=
     Nat.even (r' + c') = true ->
     LegalManJump b pl src dst.
 
-(*i wrote this before i changed to the BoundedNat but dont to change it. literally only used to check if the jump logic works *)
+(* Bound proofs for small constants, used in the jump example below. *)
 Definition lt_n_8 (n : nat) (H : n < 8) : n < 8 := H.
 Definition lt_2_8 := lt_n_8 2 ltac:(repeat constructor).
 Definition lt_3_8 := lt_n_8 3 ltac:(repeat constructor).
@@ -342,7 +346,7 @@ Definition board1 : Board :=
     {| owner := White; ptype := Man |}.
 
 
-(* stupid test case to be like yo this is a jump yes it works *)
+(* Example: a Black man at (2,2) may capture a White man at (3,3), landing on (4,4). *)
 Lemma black_man_jump_valid : LegalManJump board1 Black src1 dst1.
 Proof.
   apply LMJ_Jump with
@@ -354,8 +358,7 @@ Proof.
 Qed.
 
 
-(*MULTI JUMP SUPPORT*)
-(*same logic as before but now for multijumps. multi jumps are just several legal jumps in a row*)
+(* Multi-jumps: a sequence of legal jumps, each on the board left by the previous one. *)
 Inductive LegalManMultiJump : Board -> Player -> Coord -> Coord -> list Coord -> Prop :=
 | LMMJ_Single : forall b p src dst,
     LegalManJump b p src dst ->
@@ -373,10 +376,10 @@ Inductive LegalManMultiJump : Board -> Player -> Coord -> Coord -> list Coord ->
 
 
 (* ===========================
-      end CHECKER KING LOGIC
+      CHECKER KING LOGIC
 ===============================  *)
 
-(*This ENTIRE section is the Man Logic repeater but with King rules not Man rules. not gonna explain it all because its the same *)
+(* Same structure as the Man rules, except Kings may move in both row directions. *)
 
 Inductive LegalKingMove : Board -> Player -> Coord -> Coord -> Prop :=
 | LKM_DiagStep :
@@ -388,8 +391,8 @@ Inductive LegalKingMove : Board -> Player -> Coord -> Coord -> Prop :=
       let c := col_nat src in
       let r' := row_nat dst in
       let c' := col_nat dst in
-      (r' = r + 1 \/ r' = r - 1) ->
-      (c' = c + 1 \/ c' = c - 1) ->
+      (r' = r + 1 \/ r = r' + 1) ->
+      (c' = c + 1 \/ c = c' + 1) ->
       Nat.even (r' + c') = true ->
       LegalKingMove b pl src dst.
 
@@ -401,15 +404,15 @@ Inductive LegalKingJump : Board -> Player -> Coord -> Coord -> Prop :=
       col_nat mid = (col_nat src + col_nat dst) / 2 ->
       b src = Some {| owner := pl; ptype := King |} ->
       b dst = None ->
-      (row_nat dst = row_nat src + 2 \/ row_nat dst = row_nat src - 2) ->
-      (col_nat dst = col_nat src + 2 \/ col_nat dst = col_nat src - 2) ->
+      (row_nat dst = row_nat src + 2 \/ row_nat src = row_nat dst + 2) ->
+      (col_nat dst = col_nat src + 2 \/ col_nat src = col_nat dst + 2) ->
       (b mid = Some {| owner := flip_player pl; ptype := Man |}
        \/ b mid = Some {| owner := flip_player pl; ptype := King |}) ->
       Nat.even (row_nat dst + col_nat dst) = true ->
       LegalKingJump b pl src dst.
     
 
-(*tests for king jumps and king moves*)
+(* Example: a White king at (3,3) captures a Black man at (2,2). *)
 Definition src_k := mkCoord 3 3 ltac:(repeat constructor) ltac:(repeat constructor).
 Definition dst_k := mkCoord 1 1 ltac:(repeat constructor) ltac:(repeat constructor).
 Definition mid_k := mkCoord 2 2 ltac:(repeat constructor) ltac:(repeat constructor).
@@ -429,13 +432,13 @@ Proof.
   - simpl. reflexivity. (* col_nat mid = (col_nat src + col_nat dst) / 2 *)
   - simpl. repeat rewrite Nat.eqb_refl. reflexivity.
   - simpl. reflexivity.
-  - simpl. (* Is row_nat dst = row_nat src + 2 \/ row_nat dst = row_nat src - 2 *)
+  - simpl. (* 3 = 1 + 2 *)
     right. reflexivity.
-  - simpl. (* Is col_nat dst = col_nat src + 2 \/ col_nat dst = col_nat src - 2 *)
+  - simpl. (* 3 = 1 + 2 *)
     right. reflexivity.
   - simpl. (* middle piece is Black *)
     left. simpl. repeat rewrite Nat.eqb_refl. reflexivity.
-  - simpl. reflexivity. (* parity odd *)
+  - simpl. reflexivity. (* destination is a dark square *)
 Qed.
 (* ===========================
       end CHECKER KING LOGIC
@@ -447,8 +450,7 @@ Qed.
 (* ===========================
       Legality Validation
 ===============================  *)
-(* General Legal Move *)
-(* Wrapping all legal move types into one so that we can say any move is a legalMove, regardless of what type of legal move it is. Useful in proofs later. makes it so i dont have to say legalJump or Legalmove or legalking or legal etc *)
+(* Any legal single move: a Man step or jump, or a King step or jump. *)
 Inductive LegalMove : Board -> Player -> Coord -> Coord -> Prop :=
   | Move_ManStep : forall b p src dst,
       LegalManMove b p src dst -> LegalMove b p src dst
@@ -461,7 +463,7 @@ Inductive LegalMove : Board -> Player -> Coord -> Coord -> Prop :=
 
 
 
-(* New computable legal move check functions. useful in debugging logic, lets us check if a specific move we do is legal, so we can check whats wrong in the broader context *)
+(* Executable (boolean) versions of the legality specifications above. *)
 Definition check_LegalManMove (b : Board) (p : Player) (src dst : Coord) : bool :=
   match (b src, b dst) with
   | (Some pc, None) =>
@@ -469,10 +471,10 @@ Definition check_LegalManMove (b : Board) (p : Player) (src dst : Coord) : bool 
     | {| owner := pl; ptype := Man |} =>
       player_eqb pl p
       && ((match p with
-          | White => row_nat dst =? row_nat src - 1
+          | White => row_nat src =? row_nat dst + 1
           | Black => row_nat dst =? row_nat src + 1
           end)
-          && ((col_nat dst =? col_nat src + 1) || (col_nat dst =? col_nat src - 1)))
+          && ((col_nat dst =? col_nat src + 1) || (col_nat src =? col_nat dst + 1)))
       && (row_nat dst <? 8) && (col_nat dst <? 8)
       && (Nat.even (row_nat dst + col_nat dst))
     | _ => false
@@ -480,7 +482,7 @@ Definition check_LegalManMove (b : Board) (p : Player) (src dst : Coord) : bool 
   | _ => false
   end.
 
-(*same thing as above but for jumps*)
+(* Executable check for a Man capture. *)
 Definition check_LegalManJump (b : Board) (p : Player) (src dst : Coord) : bool :=
   match (b src, b dst, mid_coord src dst) with
   | (Some pc, None, Some mid) =>
@@ -488,10 +490,10 @@ Definition check_LegalManJump (b : Board) (p : Player) (src dst : Coord) : bool 
     | {| owner := pl; ptype := Man |} =>
       player_eqb pl p
       && ((match p with
-            | White => row_nat dst =? row_nat src - 2
+            | White => row_nat src =? row_nat dst + 2
             | Black => row_nat dst =? row_nat src + 2
           end)
-          && ((col_nat dst =? col_nat src + 2) || (col_nat dst =? col_nat src - 2)))
+          && ((col_nat dst =? col_nat src + 2) || (col_nat src =? col_nat dst + 2)))
       && (match b mid with
           | Some midp => negb (player_eqb (owner midp) p)
           | None => false
@@ -503,15 +505,15 @@ Definition check_LegalManJump (b : Board) (p : Player) (src dst : Coord) : bool 
   | _ => false
   end.
 
-(*same thing as above but for King moves*)
+(* Executable check for a King step. *)
 Definition check_LegalKingMove (b : Board) (p : Player) (src dst : Coord) : bool :=
   match (b src, b dst) with
   | (Some pc, None) =>
     match pc with
     | {| owner := pl; ptype := King |} =>
       player_eqb pl p
-      && ((row_nat dst =? row_nat src + 1) || (row_nat dst =? row_nat src - 1))
-      && ((col_nat dst =? col_nat src + 1) || (col_nat dst =? col_nat src - 1))
+      && ((row_nat dst =? row_nat src + 1) || (row_nat src =? row_nat dst + 1))
+      && ((col_nat dst =? col_nat src + 1) || (col_nat src =? col_nat dst + 1))
       && (row_nat dst <? 8) && (col_nat dst <? 8)
       && (Nat.even (row_nat dst + col_nat dst))
     | _ => false
@@ -519,15 +521,15 @@ Definition check_LegalKingMove (b : Board) (p : Player) (src dst : Coord) : bool
   | _ => false
   end.
 
-(*same thing as above but for King jumps*)
+(* Executable check for a King capture. *)
 Definition check_LegalKingJump (b : Board) (p : Player) (src dst : Coord) : bool :=
   match (b src, b dst, mid_coord src dst) with
   | (Some pc, None, Some mid) =>
     match pc with
     | {| owner := pl; ptype := King |} =>
       player_eqb pl p
-      && ((row_nat dst =? row_nat src + 2) || (row_nat dst =? row_nat src - 2))
-      && ((col_nat dst =? col_nat src + 2) || (col_nat dst =? col_nat src - 2))
+      && ((row_nat dst =? row_nat src + 2) || (row_nat src =? row_nat dst + 2))
+      && ((col_nat dst =? col_nat src + 2) || (col_nat src =? col_nat dst + 2))
       && (match b mid with
           | Some midp => negb (player_eqb (owner midp) p)
           | None => false
@@ -539,7 +541,7 @@ Definition check_LegalKingJump (b : Board) (p : Player) (src dst : Coord) : bool
   | _ => false
   end.
 
-(*this is important for debugging as well. computes whether a move is legal*)
+(* Executable check for any legal single move. *)
 Definition check_LegalMove (b : Board) (p : Player) (src dst : Coord) : bool :=
   check_LegalManMove b p src dst
   || check_LegalManJump b p src dst
@@ -552,30 +554,32 @@ Definition has_legal_moves (b : Board) (p : Player) : bool :=
     match b src with
     | Some pc =>
         if player_eqb (owner pc) p then
-          existsb (fun dst =>
-            match LegalMove b p src dst with
-            | _ => true
-            end) all_coords
+          existsb (fun dst => check_LegalMove b p src dst) all_coords
         else false
     | None => false
     end) all_coords.
 
-(* Advance game step: returns a new game state if the move is valid, illegal move if it is not, and win or draw if it ends the game *)
+(* End player p's turn on board b: p wins if the opponent has no pieces left, the game
+   is a draw if the opponent has no legal move, and otherwise the opponent moves next. *)
+Definition end_turn (b : Board) (p : Player) : GameState :=
+  let opponent := flip_player p in
+  if negb (has_piece b opponent) then Won p
+  else if negb (has_legal_moves b opponent) then Draw
+  else InProgress b opponent.
+
+(* Advance the game by one single move: the next state if the move is legal,
+   IllegalMove otherwise. *)
 Definition game_step (g : GameState) (src dst : Coord) : GameState :=
   match g with
   | InProgress b p =>
-    if check_LegalMove b p src dst then
-      let b' := apply_move b src dst in
-      let opponent := flip_player p in
-      if negb (has_piece b' opponent) then Won p
-      else if negb (has_legal_moves b' opponent) then Draw
-      else InProgress b' opponent
+    if check_LegalMove b p src dst then end_turn (apply_move b src dst) p
     else IllegalMove
   | _ => g
   end.
 
 
-(*checks if the sequence of jumps is a legal multijump. *)
+(* Executable check that a list of landing squares is a legal Man multi-jump.
+   n is fuel to guarantee termination. *)
 Fixpoint check_LegalManMultiJump (n : nat) (b : Board) (p : Player) (src : Coord) (jumps : list Coord) : bool :=
   match n with
   | 0 => false
@@ -594,7 +598,8 @@ Fixpoint check_LegalManMultiJump (n : nat) (b : Board) (p : Player) (src : Coord
   end.
 
 
-(*checks if a list of moves in a jump sequence are all valid moves. allows us to make a multijump in ONE MOVE. this is why we did the inductive move split *)
+(* Plays out a Man multi-jump one hop at a time, returning each intermediate state.
+   The turn does not change between hops; validate_move_sequence ends the turn afterwards. *)
 Fixpoint validate_jump_sequence (g : GameState) (start : Coord) (jumps : list Coord) : list GameState :=
   match jumps with
   | nil => [g]
@@ -611,7 +616,7 @@ Fixpoint validate_jump_sequence (g : GameState) (start : Coord) (jumps : list Co
   end.
 
 
-(* Same as above but for kings *)
+(* King version of check_LegalManMultiJump. *)
 Fixpoint check_LegalKingMultiJump (n : nat) (b : Board) (p : Player) (src : Coord) (jumps : list Coord) : bool :=
   match n with
   | 0 => false
@@ -629,7 +634,7 @@ Fixpoint check_LegalKingMultiJump (n : nat) (b : Board) (p : Player) (src : Coor
       end
   end.
 
-(* Same as above but for kings *)
+(* King version of check_LegalManMultiJump. *)
 Fixpoint validate_king_jump_sequence (g : GameState) (start : Coord) (jumps : list Coord) : list GameState :=
   match jumps with
   | nil => [g]
@@ -653,7 +658,14 @@ Fixpoint validate_king_jump_sequence (g : GameState) (start : Coord) (jumps : li
       end
   end.
 
-(* Apply a sequence of moves and validate each step *)
+(* After the last hop of a multi-jump, end the turn (pass play, or detect a win/draw). *)
+Definition finish_multijump (g : GameState) : GameState :=
+  match g with
+  | InProgress b p => end_turn b p
+  | _ => g
+  end.
+
+(* Apply a sequence of moves, validating each one; returns every state along the way. *)
 Fixpoint validate_move_sequence (g : GameState) (moves : list Move) : list GameState :=
   match moves with
   | nil => [g]
@@ -676,14 +688,14 @@ Fixpoint validate_move_sequence (g : GameState) (moves : list Move) : list GameS
                     | Man =>
                         if check_LegalManMultiJump 20 b p start jumps then
                           let states := validate_jump_sequence g start jumps in
-                          let last_state := last states g in
-                          g :: validate_move_sequence last_state rest
+                          let next := finish_multijump (last states g) in
+                          g :: validate_move_sequence next rest
                         else g :: [IllegalMove]
                     | King =>
                         if check_LegalKingMultiJump 20 b p start jumps then
                           let states := validate_king_jump_sequence g start jumps in
-                          let last_state := last states g in
-                          g :: validate_move_sequence last_state rest
+                          let next := finish_multijump (last states g) in
+                          g :: validate_move_sequence next rest
                         else g :: [IllegalMove]
                     end
                   else g :: [IllegalMove]
@@ -704,9 +716,10 @@ Fixpoint validate_move_sequence (g : GameState) (moves : list Move) : list GameS
       Board Render Stuff and Traces
 ===============================  *)
 
-(*At this point in the process, we wanted to have a way to see what Coq was seeing, but that meant translating from Coqs abstract numerical understanding of checkers to a board that we can easily understand. we decided to make 'Traces' of the moves so we could visualize games easier *)
+(* Rendering: turns boards and move sequences into text traces, so games can be
+   inspected with Compute. *)
 
-(* Helper to render a piece as string. Turns the white pieces in 'w' and black pieces into 'b' and uppercase if it is a king. *)
+(* w/b for men, W/B for kings. *)
 Definition show_piece (p : Piece) : string :=
   match p.(owner), p.(ptype) with
   | White, Man => "w"
@@ -715,7 +728,7 @@ Definition show_piece (p : Piece) : string :=
   | Black, King => "B"
   end.
 
-(* Render a cell. at each coord, places a . if it is empty and the letter from above if there is a piece  *)
+(* One square: its piece, or '.' if empty. *)
 Definition show_cell (b : Board) (r c : nat) : string :=
   match mkCoord_checked r c with
   | Some coord =>
@@ -726,20 +739,20 @@ Definition show_cell (b : Board) (r c : nat) : string :=
   | None => "?"  
   end.
 
-(* Render a full board as a list of strings per row_nat. uses show_cell to place the correct piece or . *)
+(* A whole board as one string per row, top row first. *)
 Definition show_board (b : Board) : list string :=
   map (fun r =>
     String.concat " " (map (show_cell b (7 - r) ) (seq 0 8))
   ) (seq 0 8).
 
-(*this is super weird. the Ascii thing is just binary representations of the character i want *)
-Definition W := String (Ascii false true true false true true true false) EmptyString.
-Definition B := String (Ascii false false true false false true true false) EmptyString.
-Definition D := String (Ascii false false true false false true true false) EmptyString.
-Definition ILLEGAL : string := "ILLEGAL MOVE"%string.
+(* Result markers for finished games. *)
+Definition W : string := "WHITE WINS".
+Definition B : string := "BLACK WINS".
+Definition D : string := "DRAW".
+Definition ILLEGAL : string := "ILLEGAL MOVE".
 
 
-(*shows the gamestate. if white wins, print W, if black wins, print B. if there is an illegal move, rpint 'ILLEGAL MOVE'. if there is a draw print D. *)
+(* Render a game state: the board, or a result marker. *)
 Definition show_gamestate (g : GameState) : list string :=
   match g with
   | InProgress b p => show_board b
@@ -751,7 +764,7 @@ Definition show_gamestate (g : GameState) : list string :=
   | IllegalMove => ILLEGAL :: nil
   end.
 
-(*takes a gamestate and list of moves and spits out a list of board displays in order of the moves*)
+(* Render every state reached by playing a list of moves. *)
 Definition trace_game_boards (g : GameState) (moves : list Move) : list (list string) :=
   map show_gamestate (validate_move_sequence g moves).
 (* ===========================
@@ -766,15 +779,15 @@ Definition trace_game_boards (g : GameState) (moves : list Move) : list (list st
       Trace stuff (translates renders into a way we can read nicely)
 ===============================  *)
 
-(*makes it easier to read the Trace by making it one string and separating the boards by blank lines *)
+(* Flatten a trace into lines, with a separator line between boards. *)
 Definition flatten_traces (traces : list (list string)) : list string :=
   flat_map (fun board => app board (String (Ascii true false false false false false false false) EmptyString :: nil)) traces.
 
-(*defines a newline*)
+(* A newline character. *)
 Definition newline : string :=
   String (Ascii.ascii_of_nat 10) EmptyString.
 
-(*adds the newlines into the flattened trace*)
+(* A trace as a single printable string. *)
 Definition show_trace (traces : list (list string)) : string :=
   newline ++ String.concat newline (flatten_traces traces).
 
@@ -788,7 +801,7 @@ Definition show_trace (traces : list (list string)) : string :=
 (* ===========================
       Helpful Boards to use when Testing
 ===============================  *)
-(* Quad board: each player has four pieces on their respective home rows, on dark squares *)
+(* Quad board: each player has four men on their home row. *)
 Definition quad : Board :=
   fun coord =>
     let r := row_nat coord in
@@ -862,22 +875,18 @@ Definition moves3j : list Move :=
                (mkCoord 5 5 ltac:(repeat constructor) ltac:(repeat constructor))
   ].
 
-Compute show_trace [show_board starting_board].
-
 Compute show_trace (trace_game_boards initial_state moves3j).
 
-(* multijump attempt *)
+(* Multi-jump example on the quad board *)
 Compute show_trace [show_board quad].
 
-(*i dont like the notation stuff but want to show i know how to do it so i am making it local lol*)
+(* Local notations for writing move lists compactly; scoped to this section only. *)
 Section LocalNotations.
 
-(*Some notation quirks to make defining new coords much easier*)
 Notation "'(' r ',' c ')'" := (mkCoord r c ltac:(lia) ltac:(lia)) (at level 0).
 Notation "src -->> dst" := (SingleMove src dst) (at level 50).
 Notation "src ==>> [ dst1 ; dst2 ]" := (MultiJump src [dst1; dst2]) (at level 50).
 
-(* i only use the notation stuff here to prove i know what it is and how it works, i prefer the long way for better visuals *)
 Definition movesMJ1 : list Move :=
   [ (0,0) -->> (1,1);
     (7,1) -->> (6,0);
@@ -892,7 +901,6 @@ Definition movesMJ1 : list Move :=
     (3,1) ==>> [ (5,3) ; (7,5) ]
   ].
 
-(*end this so the (a,b) doesnt ruin everything later*)
 End LocalNotations.
 
 Compute show_trace (trace_game_boards quad_state movesMJ1).
@@ -936,22 +944,20 @@ Compute show_trace (trace_game_boards kingMJ_state moves1kMJ).
 ================================================================================================== *)
 
 
-(* Theorem: If Player 2 always copies Player 1’s moves (with roles reversed), then either the game reaches a draw or does not terminate. *)
-
-
-(*after this is all my bs attempts to prove copy cat *)
-
+(* Goal: if the second player always mirrors the first player's move, the second
+   player can never win. The final theorem is stated below; its proof is open. *)
 
 (* HELPER LEMMAS *)
 
-(*this 7 - (7 - r) = r appears all the time so i made a helper lemma to get rid of it*)
+(* 7 - (7 - r) = r, which appears whenever a coordinate is mirrored twice. *)
 Lemma nat_sub_sub :
   forall r, r <= 7 -> 7 - (7 - r) = r.
 Proof.
   intros. lia.
 Qed.
 
-(*since the bounded nats are nats WITH a proof that its lt8, this lets us prove that two of the same nats with two different proofs are still the same*)
+(* Two BoundedNat8s with the same number are equal, whatever their bound proofs
+   (by proof irrelevance). *)
 Lemma eq_bounded_nat8 :
   forall (n : nat) (p1 p2 : n < 8),
     exist (fun n => n < 8) n p1 = exist _ n p2.
@@ -959,7 +965,7 @@ Proof.
   intros. apply f_equal. apply proof_irrelevance.
 Qed.
 
-(*if coords have the same r and c they are the same coord. trivial but helpful*)
+(* Coordinates with equal row and column are equal. *)
 Lemma Coord_eq :
   forall (c1 c2 : Coord),
     row_nat c1 = row_nat c2 ->
@@ -984,29 +990,28 @@ Qed.
      FLIP BOARD
 ===============================  *)
 
-(*Board flip stuff*)
 Lemma lt_7_sub (n : nat) (H : n < 8) : 7 - n < 8.
 Proof. lia. Qed.
 
-(*the 'mirror coord' is just 7 - old row and 7 - old col *)
+(* Mirroring a coordinate: (r, c) maps to (7 - r, 7 - c). *)
 Definition mirror_coord (c : Coord) : Coord :=
   let r := row_nat c in
   let co := col_nat c in
   mkCoord (7 - r) (7 - co) (lt_7_sub r (proj2_sig (row c))) (lt_7_sub co (proj2_sig (col c))).
 
-(* a mirrored move is just mirrored coords of everything in the move*)
+(* Mirror both ends of a move. *)
 Definition mirror_move (m : Coord * Coord) : Coord * Coord :=
   (mirror_coord (fst m), mirror_coord (snd m)).
 
 
-(*flip the owner and keeps the piece type*)
+(* Mirror a piece: swap its owner, keep its type. *)
 Definition mirror_piece (p : Piece) : Piece :=
   {|
     owner := flip_player (owner p);
     ptype := ptype p
   |}.
 
-(*an empty sequence is a copycat, one move is a copycat if it is, and inductive step *)
+(* A copycat sequence: every second move mirrors the move just before it. *)
 Inductive copycat_sequence : list (Coord * Coord) -> Prop :=
   | copycat_nil : copycat_sequence []
   | copycat_one : forall m, copycat_sequence [m]
@@ -1016,7 +1021,7 @@ Inductive copycat_sequence : list (Coord * Coord) -> Prop :=
       copycat_sequence (m1 :: m2 :: rest).
 
 
-(* Mirror an entire Board: just flip every piece from one player to the other *)
+(* Mirror a board: rotate it 180 degrees and swap every piece's owner. *)
 Definition mirror_board (b : Board) : Board :=
   fun c =>
     match b (mirror_coord c) with
@@ -1024,7 +1029,7 @@ Definition mirror_board (b : Board) : Board :=
     | None => None
     end.
 
-(*mirroring a coord twice is just the coord*)
+(* Mirroring is an involution. *)
 Lemma mirror_coord_involutive :
   forall c, row_nat c <= 7 -> col_nat c <= 7 ->
             mirror_coord (mirror_coord c) = c.
@@ -1082,7 +1087,9 @@ Definition mirror_gamestate (g : GameState) : GameState :=
 ===============================  *)
 
 
-(* Theorem: If Player 2 always copies Player 1’s moves (with roles reversed), then either the game reaches a draw or does not terminate. *)
+(* Theorem (OPEN): starting from the quad board, if White always mirrors Black's
+   previous move, then no state reached along the way is a White win.
+   Status: stated, proof not yet complete. Admitted below so the file compiles. *)
 Theorem copycat_cannot_lose :
   forall moves,
     copycat_sequence moves ->
@@ -1092,3 +1099,4 @@ Theorem copycat_cannot_lose :
       | _ => True
       end.
 Proof.
+Admitted.
